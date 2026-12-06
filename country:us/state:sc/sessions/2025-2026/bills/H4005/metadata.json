@@ -1,0 +1,183 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 4005",
+  "title": "Driving under the influence",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 56-5-2930, RELATING TO OPERATING MOTOR VEHICLES WHILE UNDER THE INFLUENCE OF ALCOHOL OR DRUGS, SO AS TO AMEND THE PENALTY PROVISIONS TO PERMIT SENTENCES OF BOTH FINES AND INCARCERATION AND TO REQUIRE CONVICTED PERSONS TO ATTEND DUI VICTIM IMPACT PANELS; BY AMENDING SECTION 56-5-2933, RELATING TO DRIVING WITH UNLAWFUL ALCOHOL CONCENTRATIONS, SO AS TO PERMIT SENTENCES OF BOTH FINES AND INCARCERATION AND TO REQUIRE CONVICTED PERSONS TO ATTEND DUI VICTIM IMPACT PANELS; BY AMENDING SECTION 56-5-2941, RELATING TO IGNITION INTERLOCK DEVICES, SO AS TO DELETE THE PROVISION THAT PROVIDES NOTHING IN THE SECTION REQUIRES INSTALLATION OF IGNITION INTERLOCK DEVICES PRIOR TO CONTESTED CASE HEARINGS; BY AMENDING SECTION 56-5-2945, RELATING TO THE OFFENSE OF FELONY DRIVING UNDER THE INFLUENCE, SO AS TO CREATE THE OFFENSE OF FELONY DRIVING UNDER THE INFLUENCE SECOND DEGREE, ESTABLISH PENALTIES, AND DEFINE THE TERM \"MODERATE BODILY INJURY\"; BY AMENDING SECTION 56-5-2947, RELATING TO CHILD ENDANGERMENT, SO AS TO INCLUDE THE OFFENSES OF RECKLESS VEHICULAR HOMICIDE AND RECKLESS DRIVING AS VIOLATIONS SUBJECT TO A CHARGE OF CHILD ENDANGERMENT; BY AMENDING SECTION 56-5-2950, RELATING TO IMPLIED CONSENT TO TESTING FOR ALCOHOL OR DRUGS, SO AS TO REVISE THE CIRCUMSTANCES, PROCEDURES TO BE FOLLOWED, AND TEST SITES THAT CAN BE USED WHEN PERSONS ARE SUBJECTED TO TESTS FOR ALCOHOL OR DRUGS, TO PROVIDE THAT LABORATORY TECHNICIANS, PHLEBOTOMISTS, AND EMERGENCY MEDICAL TECHNICIANS MAY OBTAIN BLOOD OR URINE SAMPLES, TO REVISE THE PERIOD OF SUSPENSIONS OF DRIVING PRIVILEGES THAT MUST BE IMPOSED FOR FAILURE IF PERSONS REFUSE TO BE TESTED AND IF PERSONS HAVE CERTAIN ALCOHOL CONCENTRATIONS, TO REVISE THE PROVISION THAT ESTABLISHES ALCOHOL CONCENTRATIONS, AND TO DELETE THE PROVISION RELATING TO PERSONS INCAPABLE OF REFUSING TO CONSENT TO TESTS; BY AMENDING SECTION 56-5-2951, RELATING TO SUSPENSION OF LICENSES FOR REFUSAL TO SUBMIT TO TESTING OR FOR CERTAIN LEVELS OF ALCOHOL CONCENTRATIONS, SO AS TO PROVIDE THAT PERSONS ISSUED LICENSE SUSPENSIONS MAY INSTALL IGNITION INTERLOCK DEVICES WITHIN THIRTY DAYS AND OBTAIN TEMPORARY DRIVERS' LICENSES WITH IGNITION INTERLOCK RESTRICTIONS, AND TO PROVIDE THAT PERSONS WHO REFUSE TO SUBMIT TO CHEMICAL TESTS MUST HAVE THEIR DRIVERS' LICENSES SUSPENDED FOR ONE YEAR FOR A FIRST OFFENSE, AND TO PROVIDE INCREASED SUSPENSIONS FOR SUBSEQUENT OFFENSES, OR IF PERSONS TAKE THE TESTS AND REGISTER ALCOHOL CONCENTRATIONS OF OVER FIFTEEN ONE-HUNDREDTH OF ONE PERCENT OR MORE, THAT THEIR LICENSES ARE SUSPENDED FOR TWO MONTHS; BY AMENDING SECTION 56-5-2953, RELATING TO INCIDENT SITES AND BREATH TEST SITES FOR VIDEO RECORDING, SO AS TO PROVIDE THAT NOTHING IN THIS SECTION MAY BE CONSTRUED TO COMPEL OR AUTHORIZE A DISMISSAL OF A DUI OFFENSE IF THE OFFICERS SUBSTANTIALLY COMPLY WITH THE STATUTE AND THAT MOTIONS FOR SUPPRESSION OF EVIDENCE UNDER THE STATUTE MUST BE MADE PRIOR TO JEOPARDY ATTACHING; BY AMENDING SECTION 56-5-2920, RELATING TO RECKLESS DRIVING, SO AS TO CREATE THE OFFENSES OF FELONY RECKLESS DRIVING WITH GREAT BODILY INJURY AND RECKLESS DRIVING RESULTING IN MODERATE BODILY INJURY AND TO ESTABLISH PENALTIES; BY ADDING SECTION 56-5-2960 SO AS TO PROVIDE THAT PERSONS CONVICTED OF FELONY DRIVING UNDER THE INFLUENCE CAUSING THE DEATH OR DISABILITY OF PARENTS OR GUARDIANS MAY BE ORDERED TO PAY CHILD SUPPORT AS RESTITUTION FOR THE DURATION OF ANY PROBATION ORDERED, PERFORM COMMUNITY SERVICE, OR BOTH; BY AMENDING SECTION 56-1-286, RELATING TO THE SUSPENSION OF LICENSES OR PERMITS OR THE DENIAL OF ISSUANCE OF LICENSES OR PERMITS TO PERSONS UNDER THE AGE OF TWENTY-ONE WHO DRIVE MOTOR VEHICLES WITH CERTAIN ALCOHOL CONCENTRATIONS, SO AS TO PROVIDE THAT PERSONS ISSUED NOTICES OF SUSPENSIONS MAY OBTAIN TEMPORARY LICENSES WITH IGNITION INTERLOCK RESTRICTIONS; AND BY AMENDING SECTION 56-1-400, RELATING TO THE SURRENDER OF LICENSES, SO AS TO REMOVE THE PROVISION THAT NOTHING IN THIS SECTION REQUIRES PERSONS OBTAIN IGNITION INTERLOCKS UNLESS THE OFFENSES ARE ALCOHOL RELATED."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h4005"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-02-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:26Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-02-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:26Z"
+      }
+    },
+    {
+      "description": "Member(s) request name added as sponsor: Hartnett, Teeple",
+      "date": "2025-03-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:26Z"
+      }
+    },
+    {
+      "description": "Member(s) request name added as sponsor: Wickensimer",
+      "date": "2025-03-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:26Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Pope",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Pope\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gilliam",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Gilliam\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Crawford",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Crawford\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Long",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Long\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Hixon",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Hixon\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Hartnett",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Hartnett\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Teeple",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Teeple\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Wickensimer",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Wickensimer\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "02/13/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/4005_20250213.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4005.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4005.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4005&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:26Z",
+    "text_extraction_latest_update": "2026-07-22T00:43:25.558669Z"
+  }
+}

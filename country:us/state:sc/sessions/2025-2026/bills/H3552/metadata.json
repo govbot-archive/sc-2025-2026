@@ -1,0 +1,165 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 3552",
+  "title": "Abolish runoff elections",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 7-13-42 SO AS TO PROVIDE THAT THE CANDIDATE WHO RECEIVES THE LARGEST NUMBER OF VOTES CAST FOR A GIVEN OFFICE IN THE PRIMARY OF A POLITICAL PARTY IS CONSIDERED NOMINATED; BY AMENDING SECTIONS 7-5-150 AND 7-5-220, BOTH RELATING TO THE VOTER REGISTRATION DEADLINE PRECEDING AN ELECTION, BOTH SO AS TO REMOVE REFERENCES TO RUNOFF ELECTIONS; BY AMENDING SECTION 7-11-55, RELATING TO SPECIAL PRIMARY ELECTIONS TO REPLACE A PARTY NOMINEE, SO AS TO MAKE CONFORMING CHANGES; BY AMENDING SECTIONS 7-13-25, 7-13-40, AND 7-13-190, RELATING TO EARLY VOTING, THE DATE OF PRIMARY PARTY ELECTIONS, AND SPECIAL ELECTIONS TO FILL VACANCIES IN OFFICE, RESPECTIVELY, ALL SO AS TO MAKE CONFORMING CHANGES; BY AMENDING SECTION 7-17-280, RELATING TO MANDATORY RECOUNTS, SO AS TO MAKE CONFORMING CHANGES; BY AMENDING SECTION 7-17-510, RELATING TO CANVASS AND CERTIFICATION OF PRIMARY RESULTS, SO AS TO MAKE CONFORMING CHANGES; BY REPEALING SECTIONS 7-13-50, 7-17-600, AND 7-17-610 RELATING TO SECOND PRIMARIES OR RUNOFFS, THE REQUIREMENT THAT A CANDIDATE RECEIVE A MAJORITY OF VOTES CAST IN A FIRST PRIMARY TO BE DECLARED NOMINATED, AND METHODS OF DETERMINING WHAT CONSTITUTES A MAJORITY VOTE FOR A PARTICULAR OFFICE, RESPECTIVELY."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h3552"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2024-12-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2024-12-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Member(s) request name added as sponsor: Guest, Crawford",
+      "date": "2025-02-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "B. Newton",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B. Newton\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Taylor",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Taylor\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Guest",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Guest\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Crawford",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Crawford\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/05/2024",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3552_20241205.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3552.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3552.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3552&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:26Z",
+    "text_extraction_latest_update": "2026-07-21T21:42:37.984135Z"
+  }
+}

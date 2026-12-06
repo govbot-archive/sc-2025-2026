@@ -1,0 +1,131 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "S 27",
+  "title": "Reproductive Rights",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 44-140-10 SO AS TO PROVIDE THAT A WOMAN MAY HAVE AN ABORTION PRIOR TO THE VIABILITY OF HER EMBRYO OR FETUS, TO PROVIDE FOR THE CIRCUMSTANCES IN WHICH A WOMAN MAY HAVE AN ABORTION AFTER THE VIABILITY OF HER FETUS, TO PROVIDE FOR THE PROCESS THROUGH WHICH A MINOR MAY HAVE AN ABORTION, TO PROVIDE THAT ASSISTIVE REPRODUCTIVE TECHNOLOGIES AND CONTRACEPTIVES SHALL BE AVAILABLE IN SOUTH CAROLINA, TO PROVIDE THAT PREGNANT WOMEN ARE ENTITLED TO QUALITY PRENATAL AND POSTNATAL HEALTHCARE, AND TO EXPAND MEDICAID TO FACILITATE THE DELIVERY OF QUALITY PRENATAL AND POSTNATAL HEALTHCARE; BY AMENDING SECTION 40-47-37, RELATING TO THE PRACTICE OF TELEMEDICINE, SO AS TO PERMIT DOCTORS TO PRESCRIBE ABORTION INDUCING DRUGS VIA TELEMEDICINE; BY ADDING SECTION 38-71-48 SO AS TO PROVIDE THAT HEALTH INSURANCE POLICIES THAT PROVIDE PREGNANCY AND CHILD BIRTH COVERAGE MUST ALSO OFFER COVERAGE FOR ABORTIONS AND RELATED SERVICES AND MEDICAL PROCEDURES INTENDED TO PERMANENTLY PREVENT PREGNANCY INCLUDING, BUT NOT LIMITED TO, TUBAL LIGATION, HYSTERECTOMY, AND VASECTOMY; BY ADDING SECTION 38-71-49 SO AS TO PROVIDE THAT HEALTH INSURANCE POLICIES MUST OFFER COVERAGE FOR ASSISTIVE REPRODUCTIVE TECHNOLOGIES; BY AMENDING SECTION 59-32-10, RELATING TO DEFINITIONS, SO AS TO PROVIDE THAT REPRODUCTIVE HEALTH EDUCATION MEANS AGE APPROPRIATE, UNBIASED, COMPREHENSIVE, AND MEDICALLY ACCURATE INSTRUCTION, AND TO FURTHER PROVIDE THAT ABSTINENCE EDUCATION CAN BE TAUGHT BUT NOT TAUGHT AS THE PRIMARY OR ONLY WAY TO PREVENT PREGNANCY; BY AMENDING SECTION 59-32-10, RELATING TO DEFINITIONS, SO AS TO PROVIDE THAT ABSTINENCE FROM SEX BEFORE MARRIAGE CAN BE ENCOURAGED AS A WAY TO PREVENT PREGNANCY; AND TO REPEAL CHAPTER 41, TITLE 44 OF THE SOUTH CAROLINA CODE, RELATING TO ABORTION."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-s27"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2024-12-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Medical Affairs",
+      "date": "2024-12-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Medical Affairs",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hutto",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Hutto\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/11/2024",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/27_20241211.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/27.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/27.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=27&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:24Z",
+    "text_extraction_latest_update": "2026-07-22T00:12:48.696113Z"
+  }
+}

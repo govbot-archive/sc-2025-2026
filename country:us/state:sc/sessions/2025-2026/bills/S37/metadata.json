@@ -1,0 +1,162 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "S 37",
+  "title": "Municipal Elections",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 5-15-45 SO AS TO PROVIDE FOR THE EXPIRATION OF THE TERMS OF OFFICE FOR CERTAIN MUNICIPAL OFFICEHOLDERS; BY AMENDING SECTION 5-15-50, RELATING TO THE TIME FOR MUNICIPAL GENERAL ELECTIONS, SO AS TO REQUIRE THAT MUNICIPAL GENERAL ELECTIONS BE HELD ONLY ON CERTAIN ENUMERATED DATES; BY AMENDING SECTION 5-15-100, RELATING TO THE FUNCTIONS, POWERS, AND DUTIES OF MUNICIPAL ELECTION COMMISSIONS, SO AS TO REQUIRE MUNICIPAL ELECTION COMMISSIONS CERTIFY RESULTS NOT LATER THAN THREE DAYS FOLLOWING AN ELECTION; BY AMENDING SECTION 5-15-120, RELATING TO MUNICIPAL ELECTION RESULTS, SO AS TO PROVIDE A CANDIDATE WHO IS DECLARED ELECTED BY CERTIFICATION OF THE ELECTION RESULTS HAS THE RIGHT TO TAKE THE OATH OF OFFICE AND TO PERFORM THE DUTIES OF THE OFFICE PENDING THE OUTCOME OF A CONTEST; BY AMENDING SECTION 5-15-130, RELATING TO PROCEDURES FOR CONTESTING THE RESULTS OF AN ELECTION, SO AS TO REVISE THE DATE IN WHICH A WRITTEN NOTICE OF CONTEST MUST BE PROVIDED; BY AMENDING SECTION 5-15-140, RELATING TO APPEALS FROM DECISIONS OF MUNICIPAL ELECTION COMMISSIONS, SO AS TO REQUIRE APPEALS BE GRANTED FIRST PRIORITY OF CONSIDERATION BY THE COURT; BY AMENDING SECTION 5-15-145, RELATING TO THE TRANSFER OF AUTHORITY TO CONDUCT MUNICIPAL ELECTIONS, SO AS TO UPDATE TERMS; BY AMENDING SECTION 7-3-25, RELATING TO THE DUTY OF THE STATE ELECTION COMMISSION TO DETERMINE AND CERTIFY THE OUTCOME OF CERTAIN ELECTIONS, SO AS TO REQUIRE THE STATE ELECTION COMMISSION TO DETERMINE AND CERTIFY THE OUTCOME OF CERTAIN MUNICIPAL ELECTIONS; BY AMENDING SECTION 7-13-1160, RELATING TO THE REPORTING OF ELECTION RESULTS TO THE STATE ELECTION COMMISSION, SO AS TO REQUIRE ELECTION RESULTS TO BE REPORTED CONTINUOUSLY AND WITHOUT UNDUE DELAY; AND BY AMENDING SECTION 7-15-420, RELATING TO THE TABULATION OF ABSENTEE BALLOTS, SO AS TO AUTHORIZE EARLY VOTING TABULATION DATA TO BE LOADED INTO THE ELECTION MANAGEMENT SYSTEM AT THE SAME TIME AS ABSENTEE BALLOT TABULATION DATA."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-s37"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2024-12-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2024-12-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-01-15",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Referred to Subcommittee: Campsen (ch), Johnson, Kimbrell, Devine, Blackmon, Sutton, Zell",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Campsen",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Campsen\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/11/2024",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/37_20241211.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "01/15/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/37_20250115.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/37.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/37.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=37&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:22Z",
+    "text_extraction_latest_update": "2026-07-22T01:00:40.839526Z"
+  }
+}

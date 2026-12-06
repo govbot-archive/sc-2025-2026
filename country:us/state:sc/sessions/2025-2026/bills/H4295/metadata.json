@@ -1,0 +1,199 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 4295",
+  "title": "Gold Standard Elections Act",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ENACTING THE \"GOLD STANDARD ELECTIONS ACT\" BY AMENDING SECTION 7-3-20, RELATING TO THE DUTIES OF THE STATE ELECTION COMMISSION EXECUTIVE DIRECTOR, SO AS TO REQUIRE SEPARATE LISTS FOR ACTIVE, INACTIVE, AND ARCHIVED VOTER REGISTRATIONS, TO UTILIZE U.S. CITIZENSHIP AND IMMIGRATION SERVICES' SAVE SERVICES TO IDENTIFY AND REMOVE NON-U.S. CITIZENS FROM THE VOTER REGISTRATION LIST AND MAINTAIN A PUBLICLY AVAILABLE LIST OF THOSE INDIVIDUALS, AND TO COMPARE THE VOTER REGISTRATION LIST WITH CERTAIN FEDERAL LISTS ON A MONTHLY BASIS; BY AMENDING SECTION 7-5-160, RELATING TO VOTER REGISTRATION, SO AS TO PROVIDE FOR A VOTER REGISTRATION PERIOD OF TEN YEARS, REQUIRE VALID IDENTIFICATION TO REGISTER TO VOTE, AND FOR THE COUNTY BOARD OF VOTER REGISTRATION AND ELECTIONS TO ISSUE A VOTER IDENTIFICATION CARD FOR EACH REGISTRATION; BY ADDING SECTION 7-5-200 SO AS TO PERMIT ONLY PAPER POLL BOOKS AT VOTING LOCATIONS; BY ADDING SECTION 7-7-715 SO AS TO PROVIDE FOR THE MAXIMUM POPULATION OF EACH PRECINCT, REQUIRE A NEW PRECINCT WITHIN ONE YEAR OF POPULATION EXCEEDING THE MAXIMUM AMOUNT AND PROVIDE FOR A PENALTY FOR VIOLATION; BY AMENDING SECTION 7-13-72, RELATING TO MANAGERS OF ELECTIONS, SO AS TO REQUIRE FOUR ELECTION MANAGERS FOR EACH TWO HUNDRED FIFTY REGISTERED VOTERS; BY ADDING SECTION 7-13-700 SO AS TO REQUIRE ONLY QUALIFIED ELECTORS WHO COMPLY WITH ALL CONSTITUTIONAL AND STATUTORY REQUIREMENTS TO VOTE IN AN ELECTION; BY AMENDING SECTION 7-13-730, RELATING TO THE DELIVERY, MARKING, AND DEPOSIT OF BALLOTS, SO AS TO REQUIRE THE INITIALS OF TWO POLL MANAGERS ON EACH BALLOT; BY ADDING SECTION 7-13-870 SO AS TO PROVIDE REQUIREMENTS FOR PAPER BALLOTS AND THE HAND COUNT OF THOSE BALLOTS; BY ADDING SECTION 7-13-880 SO AS TO REQUIRE CHAIN OF CUSTODY REQUIREMENTS FOR ALL VOTING SYSTEM COMPONENTS; BY AMENDING SECTION 7-13-1110, RELATING TO COUNTING BALLOTS AND RESULT DECLARATIONS, SO AS TO PROVIDE THE PUBLIC HAS ACCESS TO VIEW THE BALLOT COUNT PROCESS PROVIDED THERE IS NO INTERFERENCE WITH THE PROCESS; BY AMENDING SECTION 7-13-1160, RELATING TO COUNTY REPORTING OF ELECTION RESULTS TO THE STATE ELECTION COMMISSION, SO AS TO REQUIRE EACH COUNTY BOARD OF VOTER REGISTRATION AND ELECTIONS TO POST ITS ELECTION RESULTS BEFORE NOTIFICATION OF UNOFFICIAL RESULTS TO THE STATE ELECTION COMMISSION; BY AMENDING SECTION 7-15-320, RELATING TO PERSONS QUALIFIED TO VOTE BY ABSENTEE BALLOT, SO AS TO REQUIRE ONLY U.S. CITIZENS WITH A CURRENT AND VALID VOTER REGISTRATION BE PERMITTED TO VOTE AND AMEND CIRCUMSTANCES FOR WHICH A PERSON MAY VOTE ABSENTEE; BY AMENDING SECTION 7-15-330, RELATING TO ABSENTEE BALLOT APPLICATIONS, SO AS TO REQUIRE AN APPLICATION REQUEST TO INCLUDE THE SIGNATURE OF THE REQUESTOR AND A WITNESS; BY AMENDING SECTION 7-15-420, RELATING TO RECEIPT, TABULATION, AND REPORTING OF ABSENTEE BALLOTS, SO AS TO REQUIRE ABSENTEE BALLOTS BE TRANSPORTED TO THE PRECINCT ON ELECTION DAY, PERMIT ABSENTEE BALLOT COUNTS AFTER THE POLLS CLOSE, AND RENDER AN ABSENTEE BALLOT NULL AND VOID IF THE VOTER VOTED IN-PERSON FOR THAT ELECTION; BY ADDING SECTION 7-19-130 SO AS TO PROHIBIT A STATE ELECTOR IN A FEDERAL ELECTION PROCESS FROM VOTING FOR ANY CANDIDATE AND OBJECT TO THE FEDERAL ELECTION PROCESS IN CERTAIN CIRCUMSTANCES; AND BY AMENDING SECTION 53-5-10, RELATING TO LEGAL HOLIDAYS, SO AS TO ADD GENERAL ELECTION DAY AS A LEGAL HOLIDAY."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h4295"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-04-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-04-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Member(s) request name added as sponsor: Kilmartin, White",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Member(s) request name added as sponsor: Magnuson, Edgerton, Frank, Pace, Gilreath, Cromer, Long",
+      "date": "2026-02-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Harris",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Harris\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kilmartin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kilmartin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "White",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"White\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Magnuson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Magnuson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Edgerton",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Edgerton\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Frank",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Frank\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Pace",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Pace\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gilreath",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Gilreath\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Cromer",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Cromer\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Long",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Long\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "04/03/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/4295_20250403.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4295.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4295.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4295&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:25Z",
+    "text_extraction_latest_update": "2026-07-22T02:06:02.416579Z"
+  }
+}

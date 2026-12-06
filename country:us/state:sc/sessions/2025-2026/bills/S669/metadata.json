@@ -1,0 +1,128 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "S 669",
+  "title": "Team Based Health Care Act",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS SO AS TO ENACT THE \"TEAM BASED HEALTHCARE ACT\"; AND BY ADDING CHAPTER 48 TO TITLE 40, SO AS TO PROVIDE DEFINITIONS RELATED TO THE TEAM BASED HEALTHCARE ACT; TO REQUIRE APRNS, PAS, AND AAS TO PRACTICE AS A PART OF A PATIENT CARE TEAM, REGARDLESS OF PRACTICE SETTING, AND TO PROVIDE GUIDELINES FOR THE CARE TEAM; TO CREATE THE TEAM BASED HEALTHCARE COMMITTEE AS A COMMITTEE TO ASSIST THE BOARD OF MEDICAL EXAMINERS AND THE BOARD OF NURSING ON MATTERS RELATED TO TEAM-BASED HEALTHCARE IN THIS STATE AND TO PROVIDE FOR HOW THE COMMITTEE WILL BE STRUCTURED; AND TO PROVIDE THAT THE SOUTH CAROLINA DEPARTMENT OF HEALTH AND HUMAN SERVICES (DEPARTMENT), IN COLLABORATION WITH THE SOUTH CAROLINA BOARD OF MEDICAL EXAMINERS, THE SOUTH CAROLINA BOARD OF NURSING, AND THE SOUTH CAROLINA DEPARTMENT OF PUBLIC HEALTH, MUST ISSUE A REPORT WITH RECOMMENDATIONS REGARDING PROPOSED INCENTIVES FOR APRNS, PAS, AND PHYSICIANS TO PRACTICE AS A PART OF A PATIENT CARE TEAM."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-s669"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-05-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:20Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Medical Affairs",
+      "date": "2025-05-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:20Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-05-16",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:20Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Verdin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Verdin\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "05/08/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/669_20250508.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "05/16/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/669_20250516.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/669.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/669.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=669&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:20Z",
+    "text_extraction_latest_update": "2026-07-21T22:33:30.703572Z"
+  }
+}

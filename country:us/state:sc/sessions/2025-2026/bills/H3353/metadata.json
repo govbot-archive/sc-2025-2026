@@ -1,0 +1,139 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 3353",
+  "title": "Constitutional amendment, gambling and gaming",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A JOINT RESOLUTION PROPOSING AN AMENDMENT TO ARTICLE XVII OF THE CONSTITUTION OF SOUTH CAROLINA, RELATING TO MISCELLANEOUS MATTERS, BY ADDING SECTION 16 SO AS TO PROVIDE THAT THE GENERAL ASSEMBLY BY LAW, IN SPECIFIED AREAS OF THE STATE, MAY PROVIDE FOR THE CONDUCT OF GAMBLING AND GAMING ACTIVITIES ON WHICH BETS ARE MADE TO INCLUDE PARI MUTUEL BETTING ON HORSE RACING, SPORTS BETTING ON PROFESSIONAL SPORTS, CASINO ACTIVITIES, SUCH AS CARD AND DICE GAMES WHERE THE SKILL OF THE PLAYER IS INVOLVED IN THE OUTCOME, AND GAMES OF CHANCE WITH THE USE OF ELECTRONIC DEVICES OR GAMING TABLES, ALL OF WHICH STRICTLY MUST BE REGULATED AND MAY BE CONDUCTED IN ONE LOCATION OR IN SEPARATE LOCATIONS WITHIN THE SPECIFIED AREA SUBJECT TO SPECIAL LAWS, INCLUDING CRIMINAL LAWS, ENACTED BY THE GENERAL ASSEMBLY, APPLICABLE ONLY IN THE SPECIFIED AREA, WITH THE REVENUE REALIZED BY THE STATE AND LOCAL JURISDICTIONS TO BE USED FOR HIGHWAY, ROAD, AND BRIDGE MAINTENANCE, CONSTRUCTION, AND REPAIR; AND BY PROPOSING AN AMENDMENT TO SECTION 8, ARTICLE XVII OF THE CONSTITUTION OF SOUTH CAROLINA, RELATING TO MISCELLANEOUS MATTERS, BY DELETING SECTION 8 WHICH MAKES IT UNLAWFUL FOR A PERSON HOLDING AN OFFICE OF HONOR, TRUST, OR PROFIT TO ENGAGE IN GAMBLING OR BETTING ON GAMES OF CHANCE, AND REQUIRES THE OFFICER'S REMOVAL FROM OFFICE UPON CONVICTION FOR A GAMBLING OFFENSE."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h3353"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2024-12-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:23Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2024-12-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:23Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:23Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rutherford",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Rutherford\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Grant",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Grant\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/05/2024",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3353_20241205.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3353.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3353.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3353&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:27Z",
+    "text_extraction_latest_update": "2026-07-21T22:19:38.015266Z"
+  }
+}

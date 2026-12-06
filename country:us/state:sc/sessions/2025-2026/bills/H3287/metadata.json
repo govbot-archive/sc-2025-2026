@@ -1,0 +1,157 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 3287",
+  "title": "Driving and boating under the influence",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 56-5-2937 SO AS TO PROVIDE PERSONS CONVICTED OF RECKLESS VEHICULAR HOMICIDE WHILE UNDER THE INFLUENCE OF ALCOHOL OR ANY OTHER DRUG OR COMBINATION OF DRUGS, OR CONVICTED OF RECKLESS VEHICULAR HOMICIDE AND HAD AT LEAST ONE PRIOR CONVICTION FOR DRIVING MOTOR VEHICLES UNDER THE INFLUENCE OF ALCOHOL, ANY OTHER DRUG, OR A COMBINATION OF OTHER DRUGS OR SUBSTANCES, OR DRIVING MOTOR VEHICLES WITH AN UNLAWFUL ALCOHOL CONCENTRATION AND WHOSE VICTIMS WERE PARENTS OF MINOR CHILDREN, MUST PAY RESTITUTION IN THE FORM OF CHILD MAINTENANCE TO EACH OF THE VICTIMS' CHILDREN UNTIL EACH CHILD REACHES EIGHTEEN YEARS OF AGE AND HAS GRADUATED FROM HIGH SCHOOL; AND BY ADDING SECTION 50-21-118 SO AS TO PROVIDE PERSONS CONVICTED OF OPERATING MOVING WATER DEVICES WHILE UNDER THE INFLUENCE OF ALCOHOL OR DRUGS WHEN DEATH RESULTS, OR RECKLESS HOMICIDE WHILE UNDER THE INFLUENCE OF ALCOHOL OR DRUGS AND WHOSE VICTIMS WERE PARENTS OF MINOR CHILDREN, MUST PAY RESTITUTION IN THE FORM OF CHILD MAINTENANCE TO EACH OF THE VICTIMS' CHILDREN UNTIL EACH CHILD REACHES EIGHTEEN YEARS OF AGE AND HAS GRADUATED FROM HIGH SCHOOL."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h3287"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2024-12-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2024-12-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Member(s) request name added as sponsor: McGinnis",
+      "date": "2025-02-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "J.L. Johnson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.L. Johnson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "W. Newton",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "organization_id": null
+    },
+    {
+      "name": "McGinnis",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"McGinnis\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/05/2024",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3287_20241205.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3287.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3287.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3287&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:25Z",
+    "text_extraction_latest_update": "2026-07-22T02:27:56.957486Z"
+  }
+}

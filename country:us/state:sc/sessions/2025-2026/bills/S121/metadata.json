@@ -1,0 +1,341 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "S 121",
+  "title": "Adoption",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 63-7-40(B), RELATING TO SAFE HAVEN FOR ABANDONED BABIES, SO AS TO PROVIDE THAT THE SAFE HAVEN MUST OFFER THE PERSON LEAVING THE INFANT INFORMATION PREPARED BY THE DEPARTMENT CONCERNING THE LEGAL EFFECT OF LEAVING THE INFANT WITH THE SAFE HAVEN; BY AMENDING SECTION 63-7-1700(A), RELATING TO PERMANENCY PLANNING, SO AS TO DECREASE THE TIME IN WHICH A PERMANENCY PLANNING HEARING MUST BE HELD FROM NO LATER THAN ONE YEAR TO NO LATER THAN NINE MONTHS AFTER THE CHILD IS FIRST PLACED IN FOSTER CARE; BY AMENDING SECTION 63-7-1700(E), RELATING TO THE FILING OF A PETITION TO TERMINATE PARENTAL RIGHTS, SO AS TO REQUIRE THE DEPARTMENT TO COMPLETE AND FILE WITH THE COURT A BACKGROUND INVESTIGATION AND REPORT REGARDING THE CHILD WITHIN SIXTY DAYS OF THE FILING OF A PETITION TO TERMINATE PARENTAL RIGHTS; BY AMENDING SECTION 63-7-1700(F) AND SECTION 63-7-1700(H), RELATING TO AN EXTENSION FOR REUNIFICATION, SO AS TO DECREASE THE TIME IN WHICH AN EXTENSION MAY BE GRANTED FOR REUNIFICATION EFFORTS FROM EIGHTEEN MONTHS TO FIFTEEN MONTHS; BY AMENDING SECTION 63-7-1700(I), RELATING TO PERMANENCY PLANNING HEARINGS, BY PROVIDING THAT A TERMINATION OF PARENTAL RIGHTS HEARING MAY SERVE AS THE NEXT PERMANENCY PLANNING HEARING ONLY IF IT IS HELD NO LATER THAN NINE MONTHS FROM THE DATE OF THE PREVIOUS PERMANENCY PLANNING HEARING, AND SO AS TO PROVIDE THAT A PERMANENCY PLANNING HEARING MUST BE HELD QUARTERLY INSTEAD OF ANNUALLY AFTER THE TERMINATION OF PARENTAL RIGHTS HEARING; BY AMENDING SECTION 63-7-1710, RELATING TO TERMINATION OF PARENTAL RIGHTS, SO AS TO REQUIRE THE DEPARTMENT TO COMPLETE AND FILE WITH THE COURT A BACKGROUND INVESTIGATION AND REPORT REGARDING THE CHILD WITHIN SIXTY DAYS OF THE FILING OF A PETITION TO TERMINATE PARENTAL RIGHTS; BY AMENDING SECTION 63-7-2550, RELATING TO SERVICE OF PETITION, SO AS TO PROVIDE THAT AN UNMARRIED BIOLOGICAL FATHER MUST RECEIVE SERVICE OF A TERMINATION OF PARENTAL RIGHTS ACTION; BY AMENDING SECTION 63-7-2570, RELATING TO GROUNDS, SO AS TO PROVIDE THAT WHEN FINDING THAT TERMINATION OF PARENTAL RIGHTS IS IN THE BEST INTEREST OF A CHILD, THE COURT MUST FIND THAT THE HOME OF THE CHILD'S PARENTS IS NOT SAFE FOR THE RETURN OF THE CHILD AT THE TIME OF THE TERMINATION OF PARENTAL RIGHTS HEARING; BY AMENDING SECTION 63-9-730, RELATING TO NOTICE OF ADOPTION PROCEEDINGS, SO AS TO PROVIDE THAT IF NOTICE OF AN ADOPTION PROCEEDING CANNOT BE EFFECTED BY PERSONAL SERVICE, THEN NOTICE MAY BE GIVEN BY PUBLICATION OF THE SUMMONS IN WHICH THE REQUESTED RELIEF OF TERMINATION OF PARENTAL RIGHTS, OR ADOPTION, OR BOTH, IS SET FORTH; BY AMENDING SECTION 63-9-760, RELATING TO THE EFFECT OF A FINAL ADOPTION DECREE, SO AS TO PROVIDE THAT THE FINAL DECREE IS NOT AFFECTED BY A POSTADOPTION AGREEMENT ENTERED INTO BEFORE OR AFTER THE ADOPTION; BY ADDING SECTION 63-9-765, SO AS TO PROVIDE FOR POSTADOPTION CONTACT AGREEMENTS TO BE ENFORCEABLE IF AGREED TO BY THE PARTIES; BY AMENDING SECTION 63-7-820, RELATING TO THE PUTATIVE FATHER REGISTRY, SO AS TO PROVIDE THAT A REGISTRANT MUST INCLUDE ANY ALIASES WHEN HE REGISTERS; AND BY ADDING SECTION 12-6-3595, SO AS TO PROVIDE FOR A TAX CREDIT FOR ANY RESIDENT TAXPAYER THAT CLAIMS THE FEDERAL TAX CREDIT FOR QUALIFIED ADOPTION EXPENSES RELATED TO A DOMESTIC ADOPTION."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-s121"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2024-12-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Family and Veterans' Services",
+      "date": "2024-12-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Family and Veterans' Services",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Committee report: Favorable with amendment Family and Veterans' Services",
+      "date": "2025-04-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-04-22",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Committee Amendment Adopted",
+      "date": "2025-04-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-04-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2025-04-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Roll call Ayes-42  Nays-0",
+      "date": "2025-04-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-05-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Read third time and sent to House",
+      "date": "2025-05-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Roll call Ayes-45  Nays-0",
+      "date": "2025-05-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Garrett",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Garrett\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Cash",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Cash\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Campsen",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Campsen\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/11/2024",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/121_20241211.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "12/11/2024-A",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/121_20241211a.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "04/16/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/121_20250416.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "04/22/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/121_20250422.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "04/22/2025-A",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/121_20250422a.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "04/29/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/121_20250429.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "05/08/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/121_20250508.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/121.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/121.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=121&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:26Z",
+    "text_extraction_latest_update": "2026-07-22T02:27:17.581841Z"
+  }
+}

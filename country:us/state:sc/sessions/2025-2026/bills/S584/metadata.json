@@ -1,0 +1,128 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "S 584",
+  "title": "The CROWN Act",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS SO AS TO ENACT THE \"CROWN ACT\"; BY AMENDING SECTION 1-13-30, RELATING TO DEFINITIONS PERTAINING TO THE STATE HUMAN AFFAIRS COMMISSION SO AS TO DEFINE TRAITS HISTORICALLY ASSOCIATED WITH RACE, COLOR, OR NATIONAL ORIGIN AND TO PROVIDE THAT IT IS ILLEGAL TO DISCRIMINATE AGAINST AN INDIVIDUAL ON THE BASIS OF THESE CHARACTERISTICS; BY AMENDING SECTION 1-13-80, RELATING TO UNLAWFUL EMPLOYMENT PRACTICES, SO AS TO PROHIBIT A COVERED EMPLOYER FROM DISCRIMINATING AGAINST AN INDIVIDUAL ON THE BASIS OF RACE, COLOR, OR NATIONAL ORIGIN; BY ADDING SECTION 31-21-65 SO AS TO PROVIDE THAT IT IS UNLAWFUL TO DISCRIMINATE IN THE SALE, RENTAL, OR FINANCING OF HOUSING, OR IN HOUSING-RELATED SERVICES ON THE BASIS OF RACE, COLOR, OR NATIONAL ORIGIN; BY ADDING SECTION 45-9-11 SO AS TO PROVIDE THAT IS UNLAWFUL FOR ANY OWNER, OPERATOR, OR EMPLOYEE OF A PLACE OF PUBLIC ACCOMMODATION TO DENY ACCESS OR SERVICE ON THE BASIS OF RACE, COLOR, OR NATIONAL ORIGIN; AND BY AMENDING SECTION 59-63-40, RELATING TO DISCRIMINATION ON ACCOUNT OF RACE, CREED, COLOR, OR NATIONAL ORIGIN, SO AS TO PROVIDE THAT A PUBLIC OR CHARTER SCHOOL MAY NOT IMPLEMENT POLICIES OR PRACTICES THAT DISCRIMINATE AGAINST STUDENTS BASED ON THE BASIS OF RACE, COLOR, OR NATIONAL ORIGIN."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-s584"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-04-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-04-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-04-23",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Devine",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Devine\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "04/16/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/584_20250416.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "04/23/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/584_20250423.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/584.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/584.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=584&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:24Z",
+    "text_extraction_latest_update": "2026-07-22T06:48:47.830487Z"
+  }
+}

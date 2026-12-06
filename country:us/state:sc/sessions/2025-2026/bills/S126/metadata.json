@@ -1,0 +1,430 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "S 126",
+  "title": "Law Enforcement Personal Privacy Protection and Judicial Personal Privacy Protection",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "AN ACT TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 30-2-500, RELATING TO DEFINITIONS IN THE LAW ENFORCEMENT PERSONAL PRIVACY PROTECTION ACT, SO AS TO REVISE THE DEFINITON OF \"PERSONAL CONTACT INFORMATION\" AND TO DEFINE \"DISCLOSED RECORDS\"; BY AMENDING SECTION 30-2-510, RELATING TO THE MEANS FOR ACTIVE AND FORMER LAW ENFORCEMENT OFFICERS TO MAKE THEIR PERSONAL CONTACT INFORMATION CONFIDENTIAL AND NOT SUBJECT TO PUBLIC DISCLOSURE, SO AS TO PROVIDE ADDITIONAL MEANS FOR MAKING SUCH INFORMATION IN DISCLOSED RECORDS RESTRICTED FROM PUBLICLY AVAILABLE INTERNET WEBSITES OF STATE AND LOCAL GOVERNMENTS UPON REQUEST AND TO MAKE PROVISIONS FOR HOME ADDRESSES OR TAX MAP NUMBERS THAT CANNOT BE RESTRICTED FROM A DISCLOSED RECORD WITHIN AN INDEX OR FROM BEING DISPLAYED ON AN IMAGE OF AN OFFICIAL RECORD, TO PROVIDE SUCH INFORMATION MUST REMAIN WITHIN THE OFFICIAL RECORD HELD OR MAINTAINED BY THE STATE OR LOCAL GOVERNMENT AGENCY, AND TO ALLOW DISCLOSURE TO CERTAIN INDIVIDUALS OR ENTITIES, AMONG OTHER THINGS; BY ADDING SECTION 30-2-515 SO AS TO PROVIDE ACTIVE AND FORMER LAW ENFORCEMENT OFFICERS MAY SEEK CERTAIN JUDICIAL RELIEF FOR NONCOMPLIANCE AND TO PREVENT LIABILITY FROM ACCRUING TO STATE OR LOCAL GOVERNMENT EMPLOYEES OR AGENTS FOR CLAIMS OR DAMAGES THAT ARISE FROM PERSONAL CONTACT INFORMATION ON THE PUBLIC RECORD; BY AMENDING SECTION 30-2-700, RELATING TO DEFINITIONS IN THE JUDICIAL PERSONAL PRIVACY PROTECTION ACT, SO AS TO INCLUDE ADDITIONAL INFORMATION IN THE DEFINITION OF \"PERSONAL CONTACT INFORMATION\" AND TO DEFINE \"DISCLOSED RECORDS\"; BY AMENDING SECTION 30-2-710, RELATING TO THE MEANS FOR ACTIVE AND FORMER JUDGES TO MAKE THEIR PERSONAL CONTACT INFORMATION CONFIDENTIAL AND NOT SUBJECT TO PUBLIC DISCLOSURE, SO AS TO PROVIDE MEANS TO RESTRICT SUCH INFORMATION IN DISCLOSED RECORDS RESTRICTED FROM PUBLICLY AVAILABLE INTERNET WEBSITES OF STATE AND LOCAL GOVERNMENTS UPON REQUEST AND TO MAKE PROVISIONS FOR HOME ADDRESSES OR TAX MAP NUMBERS THAT CANNOT BE RESTRICTED FROM A DISCLOSED RECORD WITHIN AN INDEX OR FROM BEING DISPLAYED ON AN IMAGE OF AN OFFICIAL RECORD, TO PROVIDE SUCH INFORMATION MUST REMAIN WITHIN THE OFFICIAL RECORD HELD OR MAINTAINED BY THE STATE OR LOCAL GOVERNMENT AGENCY, AND TO ALLOW DISCLOSURE TO CERTAIN INDIVIDUALS OR ENTITIES, AMONG OTHER THINGS; BY ADDING SECTION 30-2-715 SO AS TO PROVIDE ACTIVE AND FORMER JUDGES MAY SEEK CERTAIN JUDICIAL RELIEF FOR NONCOMPLIANCE AND TO PREVENT LIABILITY FROM ACCRUING TO STATE OR LOCAL GOVERNMENT EMPLOYEES OR AGENTS FOR CLAIMS OR DAMAGES THAT ARISE FROM PERSONAL CONTACT INFORMATION ON THE PUBLIC RECORD; TO DELAY THE EFFECTIVE DATE OF ACT 56 OF 2023, WHICH ENACTED THE \"LAW ENFORCEMENT PERSONAL PRIVACY PROTECTION ACT\" AND THE \"JUDICIAL PERSONAL PRIVACY PROTECTION ACT,\" FROM JULY 1, 2025, UNTIL JANUARY 1, 2026; AND TO DIRECT THE OFFICE OF COURT ADMINISTRATION AND THE SOUTH CAROLINA CRIMINAL JUSTICE ACADEMY TO COLLABORATE AND CREATE THE DESIGNATED FORM FOR LAW ENFORCEMENT OFFICERS AND JUDGES TO USE TO REQUEST STATE AND LOCAL GOVERNMENT AGENCIES REGSTRICT PUBLIC ACCESS TO PERSONAL CONTACT INFORMATION IN DISCLOSED RECORDS, TO PROVIDE REQUIREMENTS FOR THE CONTENTS OF THE FORM, AND TO PROVIDE STATE OR LOCAL GOVERNMENT AGENCIES MAY PROVIDE SUPPLMENTAL FORMS TO IDENTIFY INFORMATION NEEDED BY STATE OR LOCAL GOVERNMENT AGENCIES TO ADDRESS REQUESTS FROM ELIGIBLE REQUESTING PARTIES. - RATIFIED TITLE"
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-s126"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2024-12-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2024-12-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Referred to Subcommittee: Adams (ch), Kimbrell, Devine, Blackmon, Kennedy, Leber, Walker",
+      "date": "2025-02-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Committee report: Favorable with amendment Judiciary",
+      "date": "2025-03-12",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-03-17",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Committee Amendment Adopted",
+      "date": "2025-03-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2025-03-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Roll call Ayes-44  Nays-0",
+      "date": "2025-03-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Read third time and sent to House",
+      "date": "2025-03-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-03-19",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-03-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-03-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Committee report: Favorable Judiciary",
+      "date": "2025-04-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Debate adjourned until Wed., 4-9-25",
+      "date": "2025-04-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Debate adjourned until Thur., 4-10-25",
+      "date": "2025-04-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Reconsidered",
+      "date": "2025-04-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2025-04-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Roll call Yeas-111  Nays-0",
+      "date": "2025-04-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Read third time and enrolled",
+      "date": "2025-04-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Ratified R 11",
+      "date": "2025-04-24",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Signed By Governor",
+      "date": "2025-04-28",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Effective date 01/26/26",
+      "date": "2025-05-07",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Act No. 4",
+      "date": "2025-05-07",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Johnson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Johnson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/11/2024",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/126_20241211.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "03/12/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/126_20250312.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "03/13/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/126_20250313.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "03/17/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/126_20250317.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "03/18/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/126_20250318.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "03/19/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/126_20250319.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "04/02/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/126_20250402.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/126.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/126.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=126&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:25Z",
+    "text_extraction_latest_update": "2026-07-21T21:41:03.494965Z"
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "S 254",
+  "title": "Small Business Regulatory Freedom Act",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ENACTING THE \"SMALL BUSINESS REGULATORY FREEDOM ACT\" BY ADDING SECTION 1-23-285 SO AS TO PROVIDE THE SMALL BUSINESS REGULATORY REVIEW COMMITTEE SHALL CONDUCT AN INITIAL REVIEW OF REGULATIONS PENDING REAUTHORIZATION AND MAKE RECOMMENDATIONS TO THE GENERAL ASSEMBLY FOR RETAINING OR REMOVING REGULATIONS, TO PROVIDE IT IS THE DUTY OF THE COMMITTEE WHEN REVIEWING REGULATIONS TO REDUCE THE OVERALL REGULATORY BURDEN ON BUSINESSES BY REDUCING THE NUMBER OF REGULATORY REQUIREMENTS BY TWENTY-FIVE PERCENT, AND TO PROVIDE THE COMMITTEE MAY REQUEST ANY NECESSARY INFORMATION FROM STATE AGENCIES AND TO REQUIRE THE COMPLIANCE OF AGENCIES WITH THESE REQUESTS, AMONG OTHER THINGS; BY AMENDING SECTION 1-23-110, RELATING TO THE PROCESS FOR PROMULGATING REGULATIONS UNDER THE ADMINISTRATIVE PROCEDURES ACT SO AS TO PROVIDE AGENCIES MAY NOT PROMULGATE REGULATIONS ABSENT EXPRESS STATUTORY AUTHORITY AND CITATION TO THE SPECIFIC STATUTORY AUTHORITY, TO PROVIDE FOR EVERY REGULATION AN AGENCY PROPOSES, IT MUST IDENTIFY AND PROPOSE TWO OF ITS REGULATIONS TO REMOVE, TO PROVIDE PERSONS AGGRIEVED BY A REGULATION MAY CHALLENGE THE VALIDITY OF THE REGULATION IN A COURT OF COMPETENT JURISDICTION, AND TO PROVIDE COURTS MAY DECLARE REGULATIONS INVALID UPON FINDING AN ABSENCE OF EXPRESS STATUTORY AUTHORITY TO PROMULGATE; BY AMENDING SECTION 1-23-115, RELATING TO ASSESSMENT REPORTS FOR REGULATIONS SUBMITTED FOR PROMULGATION, SO AS TO PROVIDE ALL REGULATIONS SUBMITTED FOR PROMULGATION MUST INCLUDE ASSESSMENT REPORTS, TO ALLOW LONGER REVIEW PERIODS IN CERTAIN CIRCUMSTANCES, TO PROVIDE DISCOUNT RATES MUST BE JUSTIFIED IF APPLIED IN AN ANALYSIS REPORT, TO PROVIDE PROMULGATING AGENCIES MUST CONDUCT RETROSPECTIVE ASSESSMENT REPORTS IN CERTAIN CIRCUMSTANCES, TO PROVIDE ASSESSMENT CONTENTS MUST BE MADE PUBLICLY AVAILABLE IN A CERTAIN MANNER, TO PROVIDE CERTAIN STANDARDIZED ANALYTIC METHODS AND METRICS MUST BE APPLIED TO ALL REGULATIONS, TO REQUIRE RETROSPECTIVE ASSESSMENT REPORTS BE CONDUCTED WHEN REGULATIONS ARE REVIEWED FOR RENEWAL, AMONG OTHER THINGS; BY AMENDING SECTION 1-23-120, RELATING TO DOCUMENTS REQUIRED TO BE FILED TO INITIATE THE REVIEW PROCESS FOR A REGULATION, SO AS TO REQUIRE THE DOCUMENTS INCLUDE AN AUTOMATIC EXPIRATION DATE, AND TO PROVIDE FOR THE AUTOMATIC EXPIRATION AND PERIODIC REVIEW OF REGULATIONS; AND BY AMENDING SECTION 1-23-380, RELATING TO JUDICIAL REVIEW UPON EXHAUSTION OF ADMINISTRATIVE REMEDIES, SO AS TO PROVIDE REQUIREMENTS FOR JUDICIAL REVIEW OF AGENCY INTERPRETATIONS OF REGULATIONS."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-s254"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Davis",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Davis\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Grooms",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Grooms\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Climer",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Climer\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Verdin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Verdin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kimbrell",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Kimbrell\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bennett",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Bennett\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Young",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Young\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Reichenbach",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Reichenbach\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Hembree",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Hembree\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Turner",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Turner\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Rice",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Rice\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Zell",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Zell\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Stubbs",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Stubbs\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Blackmon",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Blackmon\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Johnson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Johnson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Elliott",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Elliott\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Alexander",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Alexander\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kennedy",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Kennedy\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Leber",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Leber\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Goldfinch",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Goldfinch\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "01/21/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/254_20250121.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/254.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/254.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=254&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:21Z",
+    "text_extraction_latest_update": "2026-07-22T06:35:19.232041Z"
+  }
+}

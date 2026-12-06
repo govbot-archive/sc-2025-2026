@@ -1,0 +1,128 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 3736",
+  "title": "Law Enforcement Personal Privacy Protection and Judicial Personal Privacy Protection",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 30-2-500, RELATING TO DEFINITIONS, SO AS TO INCLUDE ADDITIONAL INFORMATION IN THE DEFINITION OF \"PERSONAL CONTACT INFORMATION\" AND TO DEFINE \"DISCLOSED RECORDS\"; BY AMENDING SECTION 30-2-510, RELATING TO OPTIONS FOR LAW ENFORCEMENT OFFICERS TO MAKE PERSONAL CONTACT INFORMATION CONFIDENTIAL; EXCEPTIONS; PROCEDURES, SO AS TO RESTRICT PERSONAL CONTACT INFORMATION IN A DISCLOSED RECORD FROM A PUBLICLY AVAILABLE INTERNET WEBSITE MAINTAINED BY OR OPERATED ON BEHALF OF A STATE OR LOCAL GOVERNMENT AND TO REQUIRE THAT THE PERSONAL CONTACT INFORMATION RESTRICTED FROM DISCLOSED RECORDS UNDER THIS SECTION MUST REMAIN WITHIN THE OFFICIAL RECORD HELD OR MAINTAINED BY A STATE OR LOCAL GOVERNMENT AGENCY, AND TO ALLOW DISCLOSURE TO CERTAIN INDIVIDUALS OR ENTITIES; BY ADDING SECTION 30-2-515 SO AS TO PROVIDE FOR A PETITION TO COURT FOR COMPLIANCE WITH THE ARTICLE AND TO PREVENT LIABILITY FROM ACCRUING TO A STATE OR LOCAL GOVERNMENT EMPLOYEE OR THE EMPLOYEE'S AGENTS; BY AMENDING SECTION 30-2-700, RELATING TO DEFINITIONS, SO AS TO INCLUDE ADDITIONAL INFORMATION IN THE DEFINITION OF \"PERSONAL CONTACT INFORMATION\" AND TO DEFINE \"DISCLOSED RECORDS\"; BY AMENDING SECTION 30-2-710, RELATING TO OPTIONS FOR JUDGES TO MAKE PERSONAL CONTACT INFORMATION CONFIDENTIAL; EXCEPTIONS; PROCEDURES, SO AS TO RESTRICT PERSONAL CONTACT INFORMATION IN A DISCLOSED RECORD FROM A PUBLICLY AVAILABLE INTERNET WEBSITE MAINTAINED BY OR OPERATED ON BEHALF OF A STATE OR LOCAL GOVERNMENT AND TO REQUIRE THAT THE PERSONAL CONTACT INFORMATION RESTRICTED FROM DISCLOSED RECORDS UNDER THIS SECTION MUST REMAIN WITHIN THE OFFICIAL RECORD HELD OR MAINTAINED BY A STATE OR LOCAL GOVERNMENT AGENCY, AND TO ALLOW DISCLOSURE TO CERTAIN INDIVIDUALS OR ENTITIES; BY ADDING SECTION 30-2-715 SO AS TO PROVIDE FOR A PETITION TO COURT FOR COMPLIANCE WITH THE ARTICLE AND TO PREVENT LIABILITY FROM ACCRUING TO A STATE OR LOCAL GOVERNMENT EMPLOYEE OR THE EMPLOYEE'S AGENTS; TO DIRECT THE OFFICE OF COURT ADMINISTRATION AND THE SOUTH CAROLINA CRIMINAL JUSTICE ACADEMY TO COLLABORATE IN THE CREATION OF THE DESIGNATED FORM FOR A LAW ENFORCEMENT OFFICER AND FOR A JUDGE TO USE TO REQUEST THE RESTRICTION OF PERSONAL CONTACT INFORMATION IN DISCLOSED RECORDS; AND TO MAKE CONFORMING CHANGES."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h3736"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:20Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-01-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:20Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-01-29",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:20Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "W. Newton",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "01/15/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3736_20250115.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "01/29/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3736_20250129.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3736.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3736.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3736&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:20Z",
+    "text_extraction_latest_update": "2026-07-22T01:18:28.335403Z"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 3598",
+  "title": "Reporting information to SLED, firearms background checks",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 14-17-325, RELATING TO REQUIRING CLERKS OF COURT TO REPORT THE DISPOSITION OF EACH CASE IN GENERAL SESSIONS COURT, SO AS TO REQUIRE THAT CLERKS OF COURT REPORT THE DISPOSITION OF CASES TO THE STATE LAW ENFORCEMENT DIVISION WITHIN FORTY-EIGHT HOURS OF THE ISSUANCE OF CERTAIN ORDERS; BY AMENDING SECTION 22-1-200, RELATING TO REQUIRING MAGISTRATES TO REPORT THE DISPOSITION OF EACH CASE TO STATE LAW ENFORCEMENT, SO AS TO REQUIRE THAT MAGISTRATES REPORT THE DISPOSITION OF CASES TO THE STATE LAW ENFORCEMENT DIVISION WITHIN FORTY-EIGHT HOURS OF THE ISSUANCE OF CERTAIN ORDERS; BY AMENDING SECTION 14-25-250, RELATING TO REQUIRING MUNICIPAL JUDGES TO REPORT THE DISPOSITION OF EACH CRIMINAL CASE, SO AS TO REQUIRE THAT MUNICIPAL JUDGES REPORT THE DISPOSITION OF CASES TO THE STATE LAW ENFORCEMENT DIVISION WITHIN FORTY-EIGHT HOURS OF THE ISSUANCE OF CERTAIN ORDERS; BY ADDING SECTION 23-1-260 SO AS TO REQUIRE EACH LAW ENFORCEMENT AGENCY TO REPORT TO THE STATE LAW ENFORCEMENT DIVISION WITHIN TWENTY-FOUR HOURS OF THE FILINGS OF CERTAIN INCIDENT REPORTS; AND BY ADDING ARTICLE 9 TO CHAPTER 23, TITLE 16 SO AS TO DEFINE NECESSARY TERMS, TO REQUIRE THAT NO GUN TRANSFER PRECEDED BY A CRIMINAL BACKGROUND CHECK MAY PROCEED, UNLESS THE CRIMINAL BACKGROUND CHECK HAS CONCLUDED THAT THE SALE MAY PROCEED, OR UNTIL AT LEAST FIVE DAYS HAVE PASSED FROM THE INITIATION OF THE BACKGROUND CHECK AND THE NATIONAL INSTANT CRIMINAL BACKGROUND CHECK SYSTEM HAS NOT REPORTED THAT THE SALE WOULD VIOLATE STATE OR FEDERAL LAW, AND TO PROVIDE FOR CRIMINAL PENALTIES FOR VIOLATIONS OF THIS ARTICLE."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h3598"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2024-12-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2024-12-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-02-05",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Stavrinakis",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Stavrinakis\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/12/2024",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3598_20241212.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "02/05/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3598_20250205.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3598.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3598.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3598&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:26Z",
+    "text_extraction_latest_update": "2026-07-21T21:56:12.244400Z"
+  }
+}

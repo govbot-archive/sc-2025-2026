@@ -1,0 +1,131 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 3204",
+  "title": "Teacher and State Superintendent of Education credentials",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 59-26-25 SO AS TO PROVIDE AFTER JULY 1, 2027, A PERSON WHO RECEIVES, RENEWS, OR MAINTAINS ANY EDUCATOR CERTIFICATE AUTHORIZED BY THE STATE BOARD OF EDUCATION AND ISSUED BY THE STATE DEPARTMENT OF EDUCATION SHALL HOLD A MASTER'S DEGREE THAT MEETS DEPARTMENT REGULATIONS APPROPRIATE TO HIS TEACHING FIELD AND LEVEL, TO PROVIDE THE BOARD MAY NOT AUTHORIZE, AND THE DEPARTMENT MAY NOT AWARD, AN EDUCATOR CERTIFICATE TO A PERSON WHO DOES NOT HOLD SUCH A MASTER'S DEGREE, AND TO PROVIDE SCHOOL DISTRICTS MAY NOT EMPLOY A TEACHER WHO DOES NOT HOLD SUCH A MASTER'S DEGREE; AND BY AMENDING SECTION 59-3-10, RELATING TO APPOINTMENT, COMPENSATION, AND QUALIFICATIONS OF THE STATE SUPERINTENDENT OF EDUCATION, SO AS TO PROVIDE A CANDIDATE FOR THE OFFICE OF STATE SUPERINTENDENT OF EDUCATION SHALL MEET REQUIRED STATUTORY ACADEMIC AND EXPERIENCE REQUIREMENTS OF THAT OFFICE, INCLUDING HAVING BEEN AWARDED THE RELEVANT MASTER'S DEGREE, PRIOR TO FILING FOR CANDIDACY OR THE FILING IS RENDERED VOID AND THE NAME OF THE CANDIDATE MAY NOT APPEAR ON ANY PRIMARY OR GENERAL ELECTION BALLOT FOR THE OFFICE OF STATE SUPERINTENDENT OF EDUCATION IN THE ELECTION FOR WHICH THE FILING WAS MADE."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h3204"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2024-12-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:23Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Public Works",
+      "date": "2024-12-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:23Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:23Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Public Works",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Collins",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Collins\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/05/2024",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3204_20241205.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3204.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3204.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3204&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:23Z",
+    "text_extraction_latest_update": "2026-07-22T06:54:37.559775Z"
+  }
+}

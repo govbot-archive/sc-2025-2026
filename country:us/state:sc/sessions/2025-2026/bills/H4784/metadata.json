@@ -1,0 +1,155 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 4784",
+  "title": "Omnibus Insurance Fraud and Reporting Immunity Act revisions",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 38-55-171 SO AS TO CREATE THE FELONY CRIMINAL OFFENSES OF STAGING A MOTOR VEHICLE COLLISION AND AGGRAVATED STAGING A MOTOR VEHICLE COLLISION, AND TO PROVIDE PENALTIES; BY AMENDING SECTION 38-55-520, RELATING TO THE PURPOSE OF THE OMNIBUS INSURANCE FRAUD AND REPORTING IMMUNITY ACT, SO AS TO DESIGNATE THE DIVISION PREVIOUSLY ESTABLISHED TO PROSECUTE AND INVESTIGATE FRAUD IN THE OFFICE OF THE ATTORNEY GENERAL AS BEING IN THE DEPARTMENT OF INSURANCE; BY AMENDING SECTION 38-55-530, RELATING TO DEFINITIONS IN THE OMNIBUS INSURANCE FRAUD AND REPORTING IMMUNITY ACT, SO AS TO REVISE DEFINITIONS; BY AMENDING SECTION 38-55-540, RELATING TO CRIMINAL PENALTIES IN THE OMNIBUS INSURANCE FRAUD AND REPORTING IMMUNITY ACT, SO AS TO INCLUDE ATTEMPTS TO RECEIVE CERTAIN ECONOMIC ADVANTAGES OR BENEFITS; BY AMENDING SECTION 38-55-550, RELATING TO CIVIL PENALTIES IN THE OMNIBUS INSURANCE FRAUD AND REPORTING IMMUNITY ACT, SO AS TO ADD A STATUTE FOR WHICH VIOLATIONS WILL BE SUBJECT TO THE CIVIL PENALTIES, AND TO MAKE VARIOUS TECHNICAL AND CONFORMING CHANGES; BY AMENDING SECTION 38-55-560, RELATING TO THE ESTABLISHMENT OF THE INSURANCE FRAUD DIVISION AND PROVIDE THE POWERS, DUTIES, AND FUNCTIONS OF THE DIVISION  AND RELATED STATE AGENCIES, SO AS TO TRANSFER THE DIVISION FROM THE OFFICE OF THE ATTORNEY GENERAL TO THE DEPARTMENT OF INSURANCE, AND TO REVISE THE POWERS, DUTIES, AND FUNCTIONS OF THE DIVISION AND RELATED AGENCIES; BY AMENDING SECTION 38-55-570, RELATING TO NOTIFICATION TO THE DIVISION OF CERTAIN FRAUDULENT CONDUCT, SO AS TO MAKE CONFORMING CHANGES TO REFLECT THE TRANSFER OF THE INSURANCE FRAUD DIVISION OF THE OFFICE OF THE ATTORNEY GENERAL TO THE DEPARTMENT OF INSURANCE, AND TO REMOVE AN EXCEPTION TO A DISCOVERY PROVISION, AMONG OTHER THINGS; BY AMENDING SECTION 38-55-590, RELATING TO THE ANNUAL REPORT BY THE DIRECTOR OF THE INSURANCE FRAUD DIVISION IN THE OFFICE OF THE ATTORNEY GENERAL TO THE GENERAL ASSEMBLY, SO AS TO MAKE CONFORMING CHANGES TO REFLECT THE TRANSFER OF THE INSURANCE FRAUD DIVISION OF THE OFFICE OF THE ATTORNEY GENERAL TO THE DEPARTMENT OF INSURANCE; BY AMENDING SECTION 17-25-45, RELATING TO LIFE SENTENCES FOR PERSONS CONVICTED OF CERTAIN CRIMES, SO AS TO ADD AND REVISE CERTAIN INSURANCE-RELATED CRIMES; BY AMENDING SECTION 42-9-440, RELATING TO SUSPECTED FALSE STATEMENTS OR MISREPRESENTATIONS TO BE REPORTED TO THE INSURANCE FRAUD DIVISION, SO AS TO MAKE CONFORMING CHANGES TO REFLECT THE TRANSFER OF THE INSURANCE FRAUD DIVISION OF THE OFFICE OF THE ATTORNEY GENERAL TO THE DEPARTMENT OF INSURANCE; AND BY AMENDING SECTION 14-7-1630, RELATING TO SUBJECT MATTERS OF THE STATE GRAND JURY, SO AS TO INCLUDE CERTAIN CRIMES INVOLVING INSURANCE FRAUD."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h4784"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2025-12-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Labor, Commerce and Industry",
+      "date": "2025-12-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Labor, Commerce and Industry",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "J.E. Johnson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.E. Johnson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "McCravy",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"McCravy\"}",
+      "organization_id": null
+    },
+    {
+      "name": "M.M. Smith",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M. Smith\"}",
+      "organization_id": null
+    },
+    {
+      "name": "C. Mitchell",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C. Mitchell\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/17/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/4784_20251217.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4784.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4784.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4784&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:23Z",
+    "text_extraction_latest_update": "2026-07-22T02:34:43.886010Z"
+  }
+}

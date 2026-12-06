@@ -1,0 +1,160 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 3475",
+  "title": "Lobbyist Reports and Prohibited Financial Gains and Contributions",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 2-17-30, RELATING TO A LOBBYIST'S REPORT OF LOBBYING ACTIVITIES, SO AS TO REQUIRE AN ADDITIONAL REPORT WHEN A LOBBYIST HAS PERFORMED LOBBYING ACTIVITIES OR HAD OTHER WORK-RELATED CONTACT WITH A MEMBER OR EMPLOYEE OF THE PUBLIC SERVICE COMMISSION OR THE OFFICE OF REGULATORY STAFF; BY AMENDING SECTION 2-17-35, RELATING TO A LOBBYIST'S REPORT OF LOBBYING ACTIVITIES, SO AS TO REQUIRE AN ADDITIONAL REPORT WHEN A LOBBYIST ACTING ON BEHALF OF A LOBBYIST'S PRINCIPAL HAS PERFORMED LOBBYING ACTIVITIES OR HAD WORK-RELATED CONTACT WITH A MEMBER OR EMPLOYEE OF THE PUBLIC SERVICE COMMISSION OR THE OFFICE OF REGULATORY STAFF; BY AMENDING SECTION 8-13-700, RELATING TO USE OF OFFICIAL POSITION FOR FINANCIAL GAIN, SO AS TO PROHIBIT MEMBERS OR EMPLOYEES OF THE PUBLIC SERVICE COMMISSION OR THE OFFICE OF REGULATORY STAFF FROM RECEIVING ANYTHING OF VALUE FROM A UTILITY, COMPANY, CORPORATION, ENTITY, JOINT VENTURE, OR PERSON WHOSE BUSINESS, ENTERPRISE, OPERATIONS, OR ACTIVITIES ARE REGULATED, WHETHER WHOLLY OR IN PART, BY A GOVERNMENTAL REGULATORY AGENCY PURSUANT TO TITLE 58; AND BY AMENDING SECTION 8-13-1332, RELATING TO UNLAWFUL CONTRIBUTIONS AND EXPENDITURES, SO AS TO PROHIBIT A UTILITY, COMPANY, CORPORATION, ENTITY, JOINT VENTURE, OR PERSON WHOSE BUSINESS, ENTERPRISE, OPERATIONS, OR ACTIVITIES ARE REGULATED, WHETHER WHOLLY OR IN PART, BY A GOVERNMENTAL REGULATORY AGENCY PURSUANT TO TITLE 58 FROM OFFERING, FACILITATING, OR PROVIDING A CAMPAIGN CONTRIBUTION TO A MEMBER OF THE GENERAL ASSEMBLY OR A CANDIDATE FOR THE GENERAL ASSEMBLY, OR A STATEWIDE CONSTITUTIONAL OFFICER OR A CANDIDATE FOR A STATEWIDE CONSTITUTIONAL OFFICE."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h3475"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2024-12-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2024-12-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-02-05",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Stavrinakis",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Stavrinakis\"}",
+      "organization_id": null
+    },
+    {
+      "name": "McCravy",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"McCravy\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/05/2024",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3475_20241205.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "02/05/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3475_20250205.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3475.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3475.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3475&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:26Z",
+    "text_extraction_latest_update": "2026-07-21T23:17:47.153450Z"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 3068",
+  "title": "Controlled substances, revised forfeiture procedures",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 44-53-520, RELATING TO CONTROLLED SUBSTANCES AND FORFEITURE PROCEDURES FOR PROPERTY SEIZED ACCORDINGLY, SO AS TO PROVIDE FOR THE EXPEDITED RETURN OF CERTAIN PROPERTY AND MONIES SEIZED WHEN FORFEITURE PROCEEDINGS HAVE NOT BEEN INSTITUTED AND CHARGES HAVE NOT BEEN FILED WITHIN THIRTY DAYS OF SEIZURE, TO PROVIDE THAT THE LAWFUL OWNER MAY NOT BE REQUIRED TO PROVE THAT THE PROPERTY OR MONIES SEIZED WERE LEGALLY ACQUIRED, TO PROHIBIT THE SEIZING AUTHORITY FROM REQUIRING A LAWFUL OWNER OF PROPERTY OR MONIES TO SIGN A RELEASE ABSOLVING THE SEIZING AUTHORITY FROM CIVIL LIABILITY RELATING TO AN UNLAWFUL SEIZURE BEFORE PROPERTY OR MONIES ARE RETURNED, AND TO PROVIDE THAT CRIMINAL CHARGES MAY BE BROUGHT AT A LATER DATE IF EVIDENCE WARRANTS; BY AMENDING SECTION 44-53-530, RELATING TO CONTROLLED SUBSTANCES AND FORFEITURE PROCEDURES FOR PROPERTY SEIZED ACCORDINGLY, SO AS TO ALLOW FORFEITURE PROCEEDINGS TO BE HELD IN MAGISTRATES COURT IF THE VALUE OF THE PROPERTY SEIZED DOES NOT EXCEED SEVEN THOUSAND FIVE HUNDRED DOLLARS, CHANGE THE METHOD OF ALLOCATING VARIOUS ASSETS OBTAINED THROUGH DRUG FORFEITURES SO THAT AFTER THE FIRST ONE THOUSAND DOLLARS RETAINED BY THE APPROPRIATE LAW ENFORCEMENT AGENCY, THE REMAINING ASSETS MUST BE FORWARDED TO THE PROSECUTING AGENCY, AND MAKE TECHNICAL CHANGES REFLECTING THE NEW DISTRIBUTION OF THESE ASSETS; AND BY AMENDING SECTION 44-53-586, RELATING TO THE RETURN OF SEIZED ITEMS UNDER DRUG FORFEITURE LAWS TO INNOCENT OWNERS, SO AS TO ALLOW PROCEEDINGS TO BE HELD IN MAGISTRATES COURT IF THE VALUE OF THE PROPERTY SEIZED DOES NOT EXCEED SEVEN THOUSAND FIVE HUNDRED DOLLARS."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h3068"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2024-12-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2024-12-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-02-04",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rutherford",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Rutherford\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/05/2024",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3068_20241205.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "02/04/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3068_20250204.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3068.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3068.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3068&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:27Z",
+    "text_extraction_latest_update": "2026-07-22T06:32:52.638830Z"
+  }
+}

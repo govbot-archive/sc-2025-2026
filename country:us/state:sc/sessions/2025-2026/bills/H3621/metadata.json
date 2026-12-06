@@ -1,0 +1,131 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 3621",
+  "title": "Healthy Students Act",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ENACTING THE \"HEALTHY STUDENTS ACT\" BY AMENDING SECTION 59-10-10, RELATING TO PHYSICAL ACTIVITY STANDARDS FOR ELEMENTARY SCHOOL STUDENTS, SO AS TO REQUIRE NINETY MINUTES OF WEEKLY PHYSICAL ACTIVITY FOR MIDDLE SCHOOL AND HIGH SCHOOL STUDENTS, TO INCLUDE SECOND GRADE STUDENTS AMONG THOSE WHOSE FITNESS STATUSES MUST BE REPORTED, AND TO REQUIRE THE DEPARTMENT OF EDUCATION TO PROVIDE A SUMMARY REPORT OF THE FITNESS STATUS OF STUDENTS IN CERTAIN GRADES IN EACH SCHOOL DISTRICT; BY AMENDING SECTION 59-10-310, RELATING TO ELEMENTARY SCHOOL MEAL AND COMPETITIVE FOOD NUTRITIONAL REQUIREMENTS, SO AS TO REMOVE THE RESTRICTIONS ON THE APPLICATION OF CERTAIN PROVISIONS TO THE SCHOOL YEAR; BY AMENDING SECTION 59-10-330, RELATING TO THE ESTABLISHMENT AND MAINTENANCE OF COORDINATED SCHOOL HEALTH ADVISORY COUNCILS TO PERFORM CERTAIN FUNCTIONS, SO AS TO REMOVE PROVISIONS CONCERNING POLICIES LIMITING VENDING MACHINE AND SNACK FOOD SALES; TO REDESIGNATE CHAPTER 10, TITLE 59 OF THE S.C. CODE AS \"PHYSICAL ACTIVITY, SCHOOL HEALTH SERVICES, AND NUTRITIONAL STANDARDS\"; TO REDESIGNATE ARTICLE 1, CHAPTER 10, TITLE 59 OF THE S.C. CODE AS \"PHYSICAL ACTIVITY STANDARDS\"; AND BY REPEALING SECTION 59-10-340 RELATING TO SNACKS IN SCHOOL VENDING MACHINES."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h3621"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2024-12-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:20Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Public Works",
+      "date": "2024-12-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:20Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:20Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Public Works",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:20Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Williams",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Williams\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/12/2024",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3621_20241212.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3621.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3621.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3621&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:22Z",
+    "text_extraction_latest_update": "2026-07-22T00:47:26.269424Z"
+  }
+}

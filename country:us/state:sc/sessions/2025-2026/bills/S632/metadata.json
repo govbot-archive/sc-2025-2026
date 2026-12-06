@@ -1,0 +1,155 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "S 632",
+  "title": "Ethics - Local Government Lobbying",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 2-17-10, RELATING TO DEFINITIONS, SO AS TO AMEND THE DEFINITIONS OF \"LOBBYING,\" \"LOBBYIST,\" \"PUBLIC BODY,\" \"PUBLIC EMPLOYEE,\" AND \"PUBLIC OFFICIAL,\" AND TO ADD THE DEFINITIONS OF \"COVERED LOCAL GOVERNING BODY ACTIONS\" AND \"LOCAL GOVERNING BODY\"; BY AMENDING SECTION 2-17-15, RELATING TO PERSONS PROHIBITED FROM SERVING AS LOBBYISTS, SO AS TO INCLUDE MEMBERS OF LOCAL GOVERNING BODIES; BY AMENDING SECTION 2-17-20, RELATING TO REGISTRATION OF LOBBYISTS, SO AS TO INCLUDE COVERED LOCAL GOVERNING BODY ACTIONS AND TO REQUIRE THE STATE ETHICS COMMISSION TO PUBLISH AN ONLINE LIST OF REGISTERED LOBBYISTS; BY AMENDING SECTION 2-17-25, RELATING TO REGISTRATION OF LOBBYISTS' PRINCIPALS, SO AS TO INCLUDE COVERED LOCAL GOVERNING BODY ACTIONS AND TO REQUIRE THE STATE ETHICS COMMISSION TO PUBLISH AN ONLINE LIST OF REGISTERED LOBBYISTS' PRINCIPALS; BY AMENDING SECTION 2-17-30, RELATING TO REPORTING OF LOBBYISTS' ACTIVITIES, SO AS TO INCLUDE LOCAL GOVERNING BODIES; BY AMENDING SECTION 2-17-35, RELATING TO LOBBYISTS' PRINCIPALS' REPORTING OF LOBBYING EXPENDITURES, SO AS TO INCLUDE LOCAL GOVERNING BODIES; BY AMENDING SECTION 2-17-40, RELATING TO STATE AGENCY OR DEPARTMENT REPORTING OF LOBBYING ACTIVITIES, SO AS TO INCLUDE LOCAL GOVERNING BODIES; BY AMENDING SECTION 2-17-45, RELATING TO REPORTS REQUIRED OF CERTAIN ENTITIES, SO AS TO INCLUDE LOCAL GOVERNING BODIES; BY AMENDING SECTION 2-17-80, RELATING TO PROHIBITED ACTS FOR LOBBYISTS, PUBLIC OFFICIALS, AND EMPLOYEES, SO AS TO INCLUDE LOCAL GOVERNING BODIES; BY AMENDING SECTION 2-17-90, RELATING TO ACTS PROHIBITED OF LOBBYISTS' PRINCIPALS, PUBLIC OFFICIALS, AND EMPLOYEES AND DISCLOSURE REQUIREMENTS, SO AS TO INCLUDE LOCAL GOVERNING BODIES; BY AMENDING SECTION 2-17-100, RELATING TO PUBLIC OFFICIALS AND EMPLOYEES SPEAKING ENGAGEMENTS, SO AS TO INCLUDE THE CHAIRMEN OF LOCAL GOVERNING BODIES; BY AMENDING SECTION 2-17-110, RELATING TO ADDITIONAL ACTS PROHIBITED OF LOBBYISTS AND LOBBYISTS' PRINCIPALS, PUBLIC OFFICIALS, AND PUBLIC EMPLOYEES, SO AS TO INCLUDE LOCAL GOVERNING BODIES; AND BY AMENDING SECTION 2-17-130, RELATING TO PENALTIES FOR VIOLATIONS OF PROVISIONS OF THIS CHAPTER, SO AS TO INCLUDE LOCAL GOVERNING BODIES."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-s632"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-05-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:26Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-05-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:26Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Bennett",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Bennett\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Alexander",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Alexander\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Peeler",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Peeler\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Rankin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Rankin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Williams",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Williams\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Grooms",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Grooms\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jackson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Jackson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "05/01/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/632_20250501.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/632.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/632.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=632&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:26Z",
+    "text_extraction_latest_update": "2026-07-22T01:43:38.232437Z"
+  }
+}

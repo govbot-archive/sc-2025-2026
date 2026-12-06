@@ -1,0 +1,152 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "S 66",
+  "title": "interscholastic athletic association",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 59-63-105 SO AS TO PROVIDE THAT ANY INTERSCHOLASTIC ATHLETIC ASSOCIATION, BODY, OR ENTITY THAT A PUBLIC SCHOOL DISTRICT JOINS MUST PROVIDE IN THEIR CONSTITUTION, RULES OR POLICIES A RANGE OF SANCTIONS FOR VIOLATIONS; TO GUARANTEE THAT INDEPENDENT OR CHARTER SCHOOLS ARE AFFORDED THE SAME RIGHTS AND PRIVILEGES ENJOYED BY ALL MEMBERS; TO GUARANTEE A HOME SCHOOL ATHLETIC TEAM MAY NOT BE DENIED ACCESS TO PRESEASON AND REGULAR SEASON INTERSCHOLASTIC ATHLETICS; TO PROHIBIT THE USE OF NAME, IMAGE, LIKENESS, OR OTHER COMPENSATION FOR PLAY; TO ESTABLISH A PENALTY FREE TRANSFER WINDOW TWICE A YEAR AND PROVIDING PENALTIES FOR OTHER TRANSFERS; TO ESTABLISH A DIRECT AND IMMEDIATE APPEAL PROCESS TO A PANEL CONSISTING OF THIRTEEN MEMBERS; AND TO PROVIDE THAT A PUBLIC SCHOOL MAY NOT AFFILIATE OR BECOME A MEMBER OF AN ASSOCIATION, BODY, OR ENTITY THAT FAILS TO INCLUDE THESE ITEMS; AND BY AMENDING SECTION 59-39-160, RELATING TO INTERSCHOLASTIC ACTIVITIES, REQUIREMENTS FOR PARTICIPATION, MONITORING, PARTICIPATION BY HANDICAPPED, AND WAIVERS, SO AS TO PROVIDE THE STATE DEPARTMENT OF EDUCATION AND THE DEPARTMENT OF EDUCATION'S DETERMINATIONS OF ELIGIBILITY UNDER THIS SECTION ARE BINDING ON A INTERSCHOLASTIC ATHLETIC ASSOCIATION."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-s66"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2024-12-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:20Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education",
+      "date": "2024-12-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:20Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:20Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:20Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:20Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hembree",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Hembree\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/11/2024",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/66_20241211.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "01/17/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/66_20250117.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/66.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/66.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=66&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:25Z",
+    "text_extraction_latest_update": "2026-07-22T00:21:36.698313Z"
+  }
+}

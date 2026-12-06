@@ -1,0 +1,152 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "S 116",
+  "title": "Multi Family Dwellings",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS SO AS TO ENACT THE \"MULTIFAMILY DWELLING SAFETY ACT\"; BY ADDING SECTION 20-21-110 SO AS TO PROVIDE DEFINITIONS FOR A MULTIFAMILY DWELLING AND OTHER TERMS; BY ADDING SECTION 20-21-120 SO AS TO DEFINE A QUALIFIED INSPECTOR OF MULTIFAMILY DWELLINGS; BY ADDING SECTION 20-21-130 SO AS TO REQUIRE THE DEPARTMENT OF LABOR, LICENSING AND REGULATION TO ADOPT A MULTIFAMILY DWELLING BALCONY CODE ESTABLISHING MINIMUM STANDARDS FOR BALCONY RAILINGS THAT ARE PRIMARILY CONSTRUCTED OF WOOD AND ARE LOCATED IN MULTIFAMILY DWELLINGS; BY ADDING SECTION 20-21-140 SO AS TO REQUIRE THE DEPARTMENT TO PERIODICALLY CONDUCT INSPECTIONS OF SUCH BALCONIES TO ASCERTAIN COMPLIANCE WITH THE CODE; BY ADDING SECTION 20-21-150 SO AS TO PROVIDE THAT THE DEPARTMENT SHALL CHARGE A PROPERTY OWNER A FEE FOR INSPECTIONS MADE TO ENFORCE THE MULTIFAMILY DWELLING BALCONY CODE; BY ADDING SECTION 20-21-160 SO AS TO PROVIDE REMEDIES FOR VIOLATIONS; BY ADDING SECTION 20-21-170 SO AS TO PROVIDE THAT THE DEPARTMENT MAY AUTHORIZE WAIVERS OR EXEMPTIONS UNDER THE MULTIFAMILY DWELLING BALCONY CODE; AND BY ADDING SECTION 20-21-180 SO AS TO PROVIDE PENALTIES FOR VIOLATION OF THE MULTIFAMILY DWELLING BALCONY CODE."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-s116"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2024-12-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:23Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2024-12-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:23Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:23Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:23Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Adams",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Adams\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/11/2024",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/116_20241211.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "01/17/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/116_20250117.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/116.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/116.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=116&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:26Z",
+    "text_extraction_latest_update": "2026-07-21T22:12:19.270829Z"
+  }
+}

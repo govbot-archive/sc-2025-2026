@@ -1,0 +1,125 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 4513",
+  "title": "Election Transparency and Accountability Act",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 7-5-35 SO AS TO REQUIRE COUNTY BOARDS OF VOTER REGISTRATION AND ELECTIONS TO MAINTAIN CERTAIN RECORDS THAT MUST BE PROVIDED, UPON REQUEST, TO QUALIFIED ELECTORS FREE OF CHARGE; BY ADDING SECTION 7-13-870 SO AS TO ESTABLISH CERTAIN INHERENT RIGHTS OF OBSERVATION WITH REGARDS TO ELECTION PROCESSES FOR EVERY CITIZEN OF THIS STATE; BY ADDING SECTION 7-13-880 SO AS TO ESTABLISH CERTAIN INVENTORY RECORD-KEEPING PROTOCOLS AND CHAIN OF CUSTODY REQUIREMENTS FOR VOTING SYSTEM COMPONENTS AND OTHER SYSTEMS, EQUIPMENT, MATERIALS, OR DEVICES USED IN ELECTION-RELATED PROCESSES; BY ADDING SECTION 7-13-1180 SO AS TO CONDUCT POSTELECTION AUDITS IN WHICH ALL VOTES CAST ARE HAND COUNTED; AND BY ADDING SECTION 7-13-1455 SO AS TO PROVIDE ACTIONS AND PROTOCOLS THAT MUST BE TAKEN WHEN THERE IS A DISCREPANCY BETWEEN POSTELECTION AUDIT RESULTS AND TABULATED VOTE COUNTS THAT EQUALS OR EXCEEDS A CERTAIN AMOUNT."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h4513"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-05-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-05-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Member(s) request name added as sponsor: Ligon",
+      "date": "2025-05-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Pope",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Pope\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ligon",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Ligon\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "05/06/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/4513_20250506.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4513.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4513.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4513&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:24Z",
+    "text_extraction_latest_update": "2026-07-22T06:53:29.723076Z"
+  }
+}

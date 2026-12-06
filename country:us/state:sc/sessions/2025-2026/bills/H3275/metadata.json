@@ -1,0 +1,131 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 3275",
+  "title": "Requirements for practicing law",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 40-5-20, RELATING TO THE AUTHORITY OF THE SUPREME COURT TO PROMULGATE RULES AND REGULATIONS CONCERNING THE PRACTICE OF LAW AND THE ESTABLISHMENT OF THE SOUTH CAROLINA BAR, SO AS TO PROVIDE THAT THE SUPREME COURT MAY PROMULGATE RULES AND REGULATIONS DEFINING AND REGULATING THE PRACTICE OF LAW SUBJECT TO STATUTORY LAW AND DETERMINING THE QUALIFICATIONS AND REQUIREMENTS FOR ADMISSION TO THE PRACTICE OF LAW AND THE LICENSURE OF ATTORNEYS IN THIS STATE, TO PROVIDE THAT ANY PROVISION OF LAW OR RULE THAT REQUIRES AN ATTORNEY TO BE A MEMBER OF THE SOUTH CAROLINA BAR IS SUPERSEDED AND OF NO FORCE AND EFFECT, AND TO DELETE INCONSISTENT PROVISIONS RELATED TO THE BAR; AND BY AMENDING SECTION 40-5-310, RELATING TO PRACTICING LAW OR SOLICITING THE LEGAL CAUSE OF ANOTHER WITHOUT BEING ENROLLED AS A MEMBER OF THE SOUTH CAROLINA BAR, SO AS TO PROVIDE THAT NO PERSON MAY PRACTICE LAW UNLESS HE IS LICENSED BY THE SUPREME COURT, AND TO DELETE THE REQUIREMENT THAT A PERSON BE A MEMBER OF THE SOUTH CAROLINA BAR."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h3275"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2024-12-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2024-12-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rutherford",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Rutherford\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/05/2024",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3275_20241205.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3275.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3275.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3275&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:22Z",
+    "text_extraction_latest_update": "2026-07-22T02:15:28.700725Z"
+  }
+}

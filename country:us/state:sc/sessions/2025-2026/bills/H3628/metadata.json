@@ -1,0 +1,152 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 3628",
+  "title": "Secure, Accurate, and Verifiable Elections Act",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS SO AS TO ENACT THE \"SECURE, ACCURATE, AND VERIFIABLE ELECTIONS ACT\" OR THE \"SAVE ACT\"; BY AMENDING SECTION 7-3-20, RELATING TO THE DUTIES OF THE STATE ELECTION COMMISSION EXECUTIVE DIRECTOR, SO AS TO REQUIRE SEPARATE LISTS FOR ACTIVE, INACTIVE, AND ARCHIVED VOTER REGISTRATIONS AND PROVIDE A LIST TO QUALIFIED ELECTORS FOR FREE; BY AMENDING SECTION 7-5-160, RELATING TO VOTER REGISTRATION, SO AS TO PROVIDE FOR A VOTER REGISTRATION PERIOD OF TEN YEARS, REQUIRE VALID IDENTIFICATION TO REGISTER TO VOTE, AND FOR THE COUNTY BOARD OF VOTER REGISTRATION AND ELECTIONS TO ISSUE A VOTER IDENTIFICATION CARD FOR EACH REGISTRATION; BY ADDING SECTION 7-5-200 SO AS TO PERMIT ONLY PAPER POLL BOOKS AT VOTING LOCATIONS; BY ADDING SECTION 7-7-715 SO AS TO PROVIDE FOR THE MAXIMUM POPULATION OF EACH PRECINCT, REQUIRE A NEW PRECINCT WITHIN ONE YEAR OF POPULATION EXCEEDING THE MAXIMUM AMOUNT AND PROVIDE FOR A PENALTY FOR VIOLATION; BY AMENDING SECTION 7-13-72, RELATING TO MANAGERS OF ELECTIONS, SO AS TO REQUIRE FOUR ELECTION MANAGERS FOR EACH TWO HUNDRED FIFTY REGISTERED VOTERS; BY ADDING SECTION 7-13-700 SO AS TO REQUIRE ONLY QUALIFIED ELECTORS WHO COMPLY WITH ALL CONSTITUTIONAL AND STATUTORY REQUIREMENTS TO VOTE IN AN ELECTION; BY AMENDING SECTION 7-13-730, RELATING TO THE DELIVERY, MARKING, AND DEPOSIT OF BALLOTS, SO AS TO REQUIRE THE INITIALS OF TWO POLL MANAGERS ON EACH BALLOT; BY ADDING SECTION 7-13-870 SO AS TO PROVIDE REQUIREMENTS FOR PAPER BALLOTS AND HAND COUNT OF THOSE BALLOTS; BY ADDING SECTION 7-13-880 SO AS TO REQUIRE CHAIN OF CUSTODY REQUIREMENTS FOR ALL VOTING SYSTEM COMPONENTS; BY AMENDING SECTION 7-13-1110, RELATING TO COUNTING BALLOTS AND RESULTS DECLARATIONS, SO AS TO PROVIDE THE PUBLIC HAS ACCESS TO VIEW THE BALLOT COUNT PROCESS PROVIDED THERE IS NO INTERFERENCE WITH THE PROCESS; BY AMENDING SECTION 7-13-1160, RELATING TO COUNTY REPORTING OF ELECTION RESULTS TO THE STATE ELECTION COMMISSION, SO AS TO REQUIRE EACH COUNTY BOARD OF VOTER REGISTRATION AND ELECTIONS TO POST ITS ELECTION RESULTS BEFORE NOTIFICATION OF UNOFFICIAL RESULTS TO THE STATE ELECTION COMMISSION; BY AMENDING SECTION 7-15-320, RELATING TO PERSONS QUALIFIED TO VOTE BY ABSENTEE BALLOT, SO AS TO REQUIRE ONLY U.S. CITIZENS WITH A CURRENT AND VALID VOTER REGISTRATION BE PERMITTED TO VOTE AND AMEND CIRCUMSTANCES FOR WHICH A PERSON MAY VOTE ABSENTEE; BY AMENDING SECTION 7-15-330, RELATING TO ABSENTEE BALLOT APPLICATIONS, SO AS TO REQUIRE AN APPLICATION REQUEST TO INCLUDE THE SIGNATURE OF THE REQUESTOR AND A WITNESS; BY AMENDING SECTION 7-15-420, RELATING TO RECEIPT, TABULATION, AND REPORTING OF ABSENTEE BALLOTS, SO AS TO REQUIRE ABSENTEE BALLOTS BE TRANSPORTED TO THE PRECINCT ON ELECTION DAY, PERMIT ABSENTEE BALLOT COUNTS AFTER THE POLLS CLOSE, AND RENDER AN ABSENTEE BALLOT NULL AND VOID IF THE VOTER VOTED IN-PERSON FOR THAT ELECTION; AND BY AMENDING SECTION 53-5-10, RELATING TO LEGAL HOLIDAYS, SO AS TO ADD GENERAL ELECTION DAY AS A LEGAL HOLIDAY."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h3628"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2024-12-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:23Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2024-12-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:23Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:23Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:23Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-02-05",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Harris",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Harris\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/12/2024",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3628_20241212.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "02/05/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3628_20250205.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3628.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3628.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3628&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:23Z",
+    "text_extraction_latest_update": "2026-07-22T06:35:05.224486Z"
+  }
+}

@@ -1,0 +1,557 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "S 454",
+  "title": "Charter School Accountability",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "AN ACT TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 59-40-40, RELATING TO DEFINITIONS IN THE SOUTH CAROLINA CHARTER SCHOOLS ACT, SO AS TO CHANGE REFERENCES FROM \"SPONSOR\" TO \"AUTHORIZER,\" AND TO REVISE AND PROVIDE OTHER DEFINITIONS; BY AMENDING SECTION 59-40-50, RELATING TO LEGAL EXEMPTIONS, POWERS, AND DUTIES OF CHARTER SCHOOLS, SO AS TO IMPOSE CERTAIN FISCAL ACCOUNTABILITY AND TRANSPARENCY MEASURES, TO IMPOSE CERTAIN ADMISSIONS AND ENROLLMENT STANDARDS AND TRANSPARENCY MEASURES, TO REVISE BYLAW REQUIREMENTS AND BOARD ETHICS REQUIREMENTS, AND TO REQUIRE ADDITIONAL POWERS AND DUTIES CONCERNING OPERATIONS AND MANAGEMENT; BY AMENDING SECTION 59-40-55, RELATING TO CHARTER SCHOOL AUTHORIZERS, SO AS TO MAKE CONFORMING CHANGES, TO REVISE THEIR POWERS AND DUTIES, TO INCREASE CHARTER AUTHORIZER OVERSIGHT, TO PROHIBIT CERTAIN FINANCIAL CONFLICTS, TO INCREASE ENFORCEMENT POWERS OF THE STATE DEPARTMENT OF EDUCATION, AND TO PROVIDE  PROCEDURES FOR AUTHORIZER REVOCATION AND SCHOOL TRANSFERS; BY AMENDING SECTION 59-40-60, RELATING TO CHARTER SCHOOL APPLICATION REQUIREMENTS, SO AS TO REVISE CHARTER SCHOOL APPLICATION REQUIREMENTS, TO INCREASE GOVERNANCE AND FINANCIAL DISCLOSURES, TO CREATE RULES FOR VIRTUAL SCHOOLS, AND TO CREATE A STREAMLINED REPLICATION PROCESS FOR SUCCESSFUL CHARTER SCHOOLS, AMONG OTHER THINGS; BY AMENDING SECTION 59-40-65, RELATING TO VIRTUAL INSTRUCTION REQUIREMENTS IN CHARTER SCHOOLS, SO AS TO PROVIDE NECESSARY DEFINITIONS AND IMPOSE CERTAIN REQUIREMENTS ON VIRTUAL CHARTER SCHOOLS; BY AMENDING SECTION 59-40-70, RELATING TO CHARTER SCHOOL APPLICANTS TO AUTHORIZERS, SO AS TO REVISE CHARTER APPLICATION AND APPROVAL PROCEDURES, TO IMPOSE CERTAIN REVIEW TIMELINES, TO REVISE EVALUATION REQUIREMENTS, TO PROVIDE CONDITIONAL APPROVALS, TO IMPOSE PLANNING-YEAR REQUIREMENTS, AND TO REVISE AUTHORIZER OVERSIGHT; BY AMENDING SECTION 59-40-75, RELATING TO CHARTER SCHOOL AUTHORIZER BOARD MEMBER ETHICS, CONDUCT, AND REMOVAL, SO AS TO INCLUDE AUTHORIZERS, TO REVISE THE GROUNDS FOR REMOVAL, TO REVISE THE MANNER OF FILLING VACANCIES, AND TO PROHIBIT CERTAIN CONFLICTS OF INTEREST; BY AMENDING SECTION 59-40-90, RELATING TO APPEALS OF FINAL DECISIONS OF CHARTER SCHOOL AUTHORIZERS, SO AS TO PROVIDE THAT APPEALS OF FINAL DECISIONS BY AUTHORIZERS MUST BE MADE TO THE ADMINISTRATIVE LAW COURT; BY AMENDING SECTION 59-40-110, RELATING TO CHARTER DURATIONS, RENEWALS, AND CLOSURES, SO AS TO INCLUDE CERTAIN CHARTER SCHOOL PERFORMANCE ASSESSMENTS BY AUTHORIZERS AND RELATED GUIDANCE AND RESPONSE PROCEDURES; BY AMENDING SECTION 59-40-111, RELATING TO ALTERNATIVE EDUCATION CAMPUSES, SO AS TO IMPOSE ACCOUNTABILITY REQUIREMENTS; BY AMENDING SECTION 59-40-115, RELATING TO CHARTER SCHOOL TRANSFERS AMONG AUTHORIZERS, SO AS TO IMPOSE REQUIREMENTS FOR SUCH TRANSFER PROCESSES AND TO REQUIRE CERTAIN TRANSPARENCY MEASURES, AMONG OTHER THINGS; BY AMENDING SECTION 59-40-120, RELATING TO THE OWNERSHIP OF DISSOLVED CHARTER SCHOOL ASSETS, SO AS TO PROVIDE THAT CERTAIN ASSETS BECOME PROPERTY OF THE STATE OF SOUTH CAROLINA INSTEAD OF THE CHARTER SCHOOL'S AUTHORIZER; BY AMENDING SECTION 59-40-140, RELATING TO CHARTER SCHOOL AUTHORIZER MANAGEMENT AND REPORTING, SO AS TO MAKE CONFORMING CHANGES AND TO AUTHORIZE CHARTER SCHOOLS TO CONTRACT WITH MANAGEMENT ORGANIZATIONS FOR CERTAIN PURPOSES, AMONG OTHER THINGS; BY AMENDING SECTION 59-40-150, RELATING TO CHARTER SCHOOL FORMATIONS AND OPERATIONS, SO AS TO IMPOSE REQUIREMENTS ON THE STATE DEPARTMENT OF EDUCATION CONCERNING CHARTER SCHOOL APPLICATIONS, COMPLIANCE GUIDANCE, AND EVALUATIONS, AMONG OTHER THINGS; BY AMENDING SECTION 59-40-155, RELATING TO CHARTER SCHOOL TRUSTEE TRAINING AND REMOVALS, SO AS TO MAKE CERTAIN TRAINING PROVISIONS APPLICABLE TO CHARTER SCHOOL AUTHORIZER BOARD MEMBERS, TO REVISE THE ORIENTATION PROGRAM FOR NEW BOARD MEMBERS, AND TO PROVIDE ADDITIONAL TRAINING REQUIREMENTS, AMONG OTHER THINGS; BY AMENDING SECTION 59-40-180, RELATING TO REGULATIONS AND GUIDELINES, GRANDFATHER PROVISIONS, AND PENALTIES FOR VIOLATIONS, SO AS TO EXEMPT CERTAIN EXISTING AUTHORIZERS FROM THE APPLICATION PROCESS, AND TO SUBJECT AUTHORIZERS TO FUNDING REDUCTIONS FOR WILFUL OR KNOWING VIOLATIONS; AND BY AMENDING SECTION 59-40-230, RELATING TO THE SOUTH CAROLINA PUBLIC CHARTER SCHOOL DISTRICT BOARD, SO AS TO CORRECT AN OBSOLETE REFERENCE. - RATIFIED TITLE"
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-s454"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-03-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education",
+      "date": "2025-03-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-03-19",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Committee report: Favorable with amendment Education",
+      "date": "2025-04-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-04-10",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Committee Amendment Adopted",
+      "date": "2025-05-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2025-05-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Roll call Ayes-33  Nays-4",
+      "date": "2025-05-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2026-02-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Read third time and sent to House",
+      "date": "2026-02-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Roll call Ayes-42  Nays-0",
+      "date": "2026-02-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Public Works",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Committee report: Favorable with amendment Education and Public Works",
+      "date": "2026-04-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Requests for debate-Rep(s). J Moore, King, Reese, Rutherford, Gilliard, Hart, Henderson-Myers, Hosey",
+      "date": "2026-04-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2026-04-23",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2026-04-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2026-04-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Roll call Yeas-104  Nays-0",
+      "date": "2026-04-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Unanimous consent for third reading on next legislative day",
+      "date": "2026-04-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Read third time and returned to Senate with amendments",
+      "date": "2026-04-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2026-04-27",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "House amendment amended",
+      "date": "2026-05-12",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-amendment"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Roll call Ayes-43  Nays-0",
+      "date": "2026-05-12",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Returned to House with amendments",
+      "date": "2026-05-12",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Concurred in Senate amendment and enrolled",
+      "date": "2026-05-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Roll call Yeas-102  Nays-1",
+      "date": "2026-05-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Ratified R 140",
+      "date": "2026-05-14",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Signed By Governor",
+      "date": "2026-05-15",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Effective date 05/15/26",
+      "date": "2026-05-26",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Act No. 123",
+      "date": "2026-05-26",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hembree",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Hembree\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "03/13/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/454_20250313.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "03/19/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/454_20250319.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "04/09/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/454_20250409.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "04/10/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/454_20250410.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "05/01/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/454_20250501.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "02/10/2026",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/454_20260210.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "02/11/2026",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/454_20260211.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "04/22/2026",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/454_20260422.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "04/23/2026",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/454_20260423.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "04/23/2026-A",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/454_20260423a.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "04/27/2026",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/454_20260427.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "05/12/2026",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/454_20260512.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/454.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/454.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=454&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:21Z",
+    "text_extraction_latest_update": "2026-07-22T00:36:00.694578Z"
+  }
+}

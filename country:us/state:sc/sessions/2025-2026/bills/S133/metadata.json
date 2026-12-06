@@ -1,0 +1,152 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "S 133",
+  "title": "Tort Reform",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 61-2-140, RELATING TO SUSPENSION OR REVOCATION OF LICENSES AND PERMITS FOR THE SALE OF ALCOHOLIC LIQUORS, BEER, AND WINE, SO AS TO A PERSON LICENSED OR PERMITTED UNDER THE PROVISIONS OF THIS TITLE WHO MAINTAINS A LIQUOR LIABILITY INSURANCE POLICY OR A GENERAL LIABILITY INSURANCE POLICY WITH A LIQUOR LIABILITY ENDORSEMENT PURSUANT TO SECTION 61-2-145 MUST SURRENDER HIS LICENSE UPON THE THIRD OCCURRENCE DURING ANY ONE CALENDAR YEAR OF AN EVENT OR SERIES OF EVENTS THAT ACTIVATES COVERAGE FOR THE INSURED; BY AMENDING SECTION 61-2-145, RELATING TO LIQUOR LIABILITY INSURANCE COVERAGE REQUIRED FOR ON-PREMISES CONSUMPTION, SO AS TO REDUCE THE REQUIREMENT FROM ONE MILLION DOLLARS TO TWO HUNDRED FIFTY THOUSAND DOLLARS; BY AMENDING SECTION 15-3-530, RELATING TO A THREE YEAR TIME PERIOD FOR THE COMMENCEMENT OF ACTIONS OTHER THAN FOR THE RECOVERY OF REAL PROPERTY SHALL BE AS PRESCRIBED IN THE FOLLOWING SECTIONS SO AS TO ADD ANY ACTION ON A POLICY OF INSURANCE REQUIRED PURSUANT TO SECTION 61-2-145; BY ADDING SECTION 15-38-12 SO AS TO PROVIDE A NECESSARY DEFINITION; BY AMENDING SECTION 15-38-15, RELATING TO JOINT AND SEVERAL LIABILITY, SO AS TO PROVIDE A PLAINTIFF THAT IS FIFTY PERCENT OR GREATER AT FAULT FOR THE INCIDENT RESULTING IN THE DAMAGES FOR WHICH HE IS SEEKING RECOVERY, THEN THE JURY SHALL RETURN A VERDICT FOR THE DEFENDANT, AND IF THE PLAINTIFF IS NOT FIFTY PERCENT OR MORE AT FAULT THEN THE DEFENDANTS ARE LIABLE FOR DAMAGES IN DIRECT PROPORTION TO THEIR PERCENTAGE OF FAULT; AND BY AMENDING SECTION 15-33-135, RELATING TO PUNITIVE DAMAGES, SO AS TO PROHIBIT PUNITIVE DAMAGES ON ANY ACTION ON A POLICY OF INSURANCE REQUIRED PURSUANT TO SECTION 61-2-145."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-s133"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2024-12-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2024-12-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Kimbrell",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Kimbrell\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/11/2024",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/133_20241211.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "01/17/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/133_20250117.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/133.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/133.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=133&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:24Z",
+    "text_extraction_latest_update": "2026-07-22T01:47:24.746879Z"
+  }
+}

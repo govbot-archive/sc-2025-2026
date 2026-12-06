@@ -1,0 +1,107 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 4169",
+  "title": "Dental hygienists",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 40-15-85, RELATING TO DEFINITIONS CONCERNING THE REGULATION OF DENTISTS, DENTAL HYGIENISTS, AND DENTAL TECHNICIANS BY THE STATE BOARD OF DENTISTRY, SO AS TO DEFINE A NECESSARY TERM; BY AMENDING SECTION 40-15-80, RELATING TO ACTS CONSIDERED TO BE THE PRACTICE OF DENTAL HYGIENE, SO AS TO EXPAND SERVICES THAT LICENSED DENTAL HYGIENISTS MAY PERFORM WITHOUT SUPERVISION OR WITH GENERAL SUPERVISION, AND TO PROVIDE DENTAL HYGIENISTS PRACTICING INTERDEPENDENTLY IN PUBLIC HEALTH SETTINGS WITHOUT SUPERVISION MUST BE RECOGNIZED AS PROVIDERS BY MEDICAID AND OTHER PAYERS AND MAY BE DIRECTLY REMIBURSED BY SUCH PAYERS; BY AMENDING SECTION 40-15-102, RELATING TO THE GENERAL SUPERVISION OF DENTAL HYGIENISTS BY DENTISTS, SO AS TO MAKE CONFORMING CHANGES; AND BY AMENDING SECTION 40-15-110, RELATING TO EXEMPTIONS FROM REGULATION BY THE BOARD, SO AS TO REMOVE CERTAIN OVERSIGHT REQUIREMENTS FOR LICENSED DENTAL HYGIENISTS WHO PROVIDE EDUCATION AND REVERSIBLE PREVENTIVE CARE IN CERTAIN SETTINGS, AMONG OTHER THINGS."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h4169"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-03-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Labor, Commerce and Industry",
+      "date": "2025-03-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Wetmore",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Wetmore\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "03/06/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/4169_20250306.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4169.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4169.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4169&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:21Z",
+    "text_extraction_latest_update": "2026-07-21T22:54:26.538335Z"
+  }
+}

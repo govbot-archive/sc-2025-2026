@@ -1,0 +1,107 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 4186",
+  "title": "Barbers and cosmetologists",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 40-13-365 SO AS TO AUTHORIZE PORTABLE COSMETOLOGIST, ESTHETICIAN, OR NAIL TECHNICIAN OPERATIONS BY CERTAIN PERSONS LICENSED BY THE STATE BOARD OF COSMETOLOGY, AND TO PROVIDE REQUIREMENTS FOR PERMITTING AND OPERATING SUCH PORTABLE OPERATIONS; BY AMENDING SECTION 40-7-20, RELATING TO DEFINITIONS CONCERNING PERSONS AND PRACTICES REGULATED BY THE STATE BOARD OF BARBER EXAMINERS, SO AS TO ADD A NECESSARY DEFINITION; BY AMENDING SECTION 40-7-390, RELATING TO CERTAIN PERSONS EXEMPT FROM REGULATION BY THE STATE BOARD OF BARBER EXAMINERS, SO AS TO EXEMPT PORTABLE OPERATIONS AND PERSONS PROVIDING EXPRESS STYLING SERVICES BUT NO SERVICES REQUIRING LICENSURE BY THE BOARD; BY AMENDING SECTION 40-13-20, RELATING TO DEFINITIONS CONCERNING PERSONS AND PRACTICES REGULATED BY THE STATE BOARD OF COSMETOLOGY, SO AS TO ADD NECESSARY DEFINITIONS; BY AMENDING SECTION 40-13-110, RELATING TO GROUNDS FOR REVOCATION, SUSPENSION, OR RESTRICTION OF LICENSES ISSUED BY THE STATE BOARD OF COSMETOLOGY, SO AS TO MAKE A CONFORMING CHANGE; BY AMENDING SECTION 40-13-360, RELATING TO CERTAIN PERSONS EXEMPT FROM REGULATION BY THE STATE BOARD OF COSMETOLOGY, SO AS TO EXEMPT PERSONS PROVIDING MAKEUP ARTISTRY OR PERSONS PROVIDING EXPRESS STYLING SERVICES BUT NO SERVICES REQUIRING LICENSURE BY THE BOARD; AND BY AMENDING SECTION 40-13-230, RELATING TO QUALIFICATIONS FOR LICENSURE AS AN ESTHETICIAN, SO AS TO INCREASE THE REQUIRED NUMBER OF CLASS HOURS IN SKIN CARE AND TO EXEMPT STUDENTS ENROLLED IN ESTHETICIAN PROGRAMS BEFORE JULY 1, 2024 FROM THIS INCREASED REQUIREMENT."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h4186"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-03-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Medical, Military, Public and Municipal Affairs",
+      "date": "2025-03-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Wooten",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Wooten\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "03/20/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/4186_20250320.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4186.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4186.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4186&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:24Z",
+    "text_extraction_latest_update": "2026-07-22T02:44:45.257732Z"
+  }
+}

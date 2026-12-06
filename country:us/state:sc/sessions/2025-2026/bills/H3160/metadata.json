@@ -1,0 +1,131 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 3160",
+  "title": "Uniform Antidiscrimination Act",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ENACTING THE \"UNIFORM ANTIDISCRIMINATION ACT\" BY ADDING SECTION 31-21-65 SO AS TO PROHIBIT DISCRIMINATION IN HOUSING ON THE BASIS OF RACE, COLOR, OR NATIONAL ORIGIN, AND TO DEFINE A NECESSARY TERM; BY ADDING SECTION 45-9-11 SO AS TO PROHIBIT DISCRIMINATION IN PUBLIC ACCOMMODATIONS ON THE BASIS OF RACE, COLOR, OR NATIONAL ORIGIN, AND TO DEFINE A NECESSARY TERM; BY ADDING SECTION 59-63-41 SO AS TO PROHIBIT DISCRIMINATION IN CERTAIN SCHOOL OR SCHOOL ADMINISTRATIVE MATTERS ON THE BASIS OF RACE, COLOR, OR NATIONAL ORIGIN, TO DEFINE A NECESSARY TERM, AND TO LIMIT LIABILITY OF EDUCATION ORGANIZATIONS IN CERTAIN CIRCUMSTANCES; BY AMENDING SECTION 1-13-20, RELATING TO THE POLICY OF THE STATE HUMAN AFFAIRS COMMISSION, SO AS TO EXPAND THE DEFINITION OF \"DISCRIMINATION\"; BY AMENDING SECTION 1-13-30, RELATING TO DEFINITIONS IN THE SOUTH CAROLINA HUMAN AFFAIRS LAW, SO AS TO CLARIFY A DEFINITION; BY AMENDING SECTION 1-13-80, RELATING TO UNLAWFUL EMPLOYMENT PRACTICES AND EXCEPTIONS UNDER THE SOUTH CAROLINA HUMAN AFFAIRS LAW, SO AS TO PROHIBIT DISCRIMINATION BY AN EMPLOYER ON THE BASIS OF AN INDIVIDUAL'S GENDER IDENTITY OR SEXUAL ORIENTATION, AND TO LIMIT THE LIABILITY OF COVERED EMPLOYERS IN CERTAIN CIRCUMSTANCES; AND BY AMENDING SECTION 1-32-60, RELATING TO APPLICABILITY AND CONSTRUCTION OF THE SOUTH CAROLINA RELIGIOUS FREEDOM ACT, SECTION 31-21-40, RELATING TO DISCRIMINATION IN RELATION TO SALE OR RENTAL OF PROPERTY UNDER THE SOUTH CAROLINA FAIR HOUSING LAW, SECTION 31-21-50, RELATING TO DISCRIMINATION IN RELATION TO MEMBERSHIP OR PARTICIPATION IN CERTAIN REALTOR SERVICES AND ORGANIZATIONS,  SECTION 31-21-60, RELATING TO DISCRIMINATION IN RELATION TO RESIDENTIAL REAL ESTATE-RELATED TRANSACTIONS, SECTION 44-69-80, RELATING TO DISCRIMINATION BY HOME HEALTH AGENCIES ON CERTAIN BASES, SECTION 44-71-90, RELATING TO DISCRIMINATION BY HOSPICES ON CERTAIN BASES, AND SECTION 45-9-10, RELATING TO THE RIGHT TO EQUAL ENJOYMENT OF AND PRIVILEGES TO PUBLIC ACCOMMODATIONS, ALL SO AS TO MAKE CONFORMING CHANGES."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h3160"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2024-12-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:26Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2024-12-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:26Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:26Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:26Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rutherford",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Rutherford\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/05/2024",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3160_20241205.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3160.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3160.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3160&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:27Z",
+    "text_extraction_latest_update": "2026-07-21T22:45:53.862460Z"
+  }
+}

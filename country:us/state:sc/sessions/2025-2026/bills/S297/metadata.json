@@ -1,0 +1,128 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "S 297",
+  "title": "Employer and employee contribution rates under SCRS and PORS",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTIONS 9-1-1085 AND 9-11-225, BOTH RELATING TO EMPLOYER AND EMPLOYEE CONTRIBUTION RATES UNDER THE SOUTH CAROLINA RETIREMENT SYSTEM AND THE POLICE OFFICERS RETIREMENT SYSTEM, RESPECTIVELY, SO AS TO PROVIDE THAT EMPLOYERS, UP TO CERTAIN LIMITS, MAY ELECT TO PAY ALL OR A PORTION OF REQUIRED EMPLOYEE CONTRIBUTIONS DURING A FISCAL YEAR; BY AMENDING SECTIONS 9-1-10 AND 9-11-10, BOTH RELATING TO THE SOUTH CAROLINA RETIREMENT SYSTEM DEFINITIONS AND TO THE POLICE OFFICERS RETIREMENT SYSTEM DEFINITIONS, RESPECTIVELY, SO AS TO PROVIDE WHAT IS NOT EARNABLE COMPENSATION AND TO PROVIDE THAT CERTAIN CONTRIBUTIONS PAID BY EMPLOYERS ARE ACCUMULATED CONTRIBUTIONS OR AGGREGATE CONTRIBUTIONS; BY AMENDING SECTION 9-11-260, RELATING TO DEPOSIT OF ASSETS IN THE SYSTEM, SO AS TO PROVIDE FOR CERTAIN AMOUNTS PAID BY EMPLOYERS IN LIEU OF EMPLOYEE CONTRIBUTIONS; AND BY AMENDING SECTIONS 9-1-1020, 9-1-1160, AND 9-11-210, ALL RELATING TO CONTRIBUTIONS OF MEMBERS, SO AS TO PROVIDE THAT EMPLOYERS MAY PICK UP CERTAIN CONTRIBUTIONS IN THE AMOUNT DESIGNATED AS EMPLOYEE CONTRIBUTIONS IN CERTAIN CIRCUMSTANCES."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-s297"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-02-10",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Turner",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Turner\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "01/30/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/297_20250130.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "02/10/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/297_20250210.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/297.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/297.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=297&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:24Z",
+    "text_extraction_latest_update": "2026-07-21T22:59:32.531726Z"
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 4738",
+  "title": "Commission on Higher Education",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "AN ACT TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 59-26-20, RELATING TO CERTAIN DUTIES OF THE STATE BOARD OF EDUCATION AND THE COMMISSION ON HIGHER EDUCATION RELATING TO PUBLIC EDUCATOR TRAINING, SO AS TO ELIMINATE THE GOVERNOR'S TEACHING SCHOLARSHIP LOAN PROGRAM; BY AMENDING SECTION 59-26-35, RELATING TO THE SOUTH CAROLINA EDUCATOR PREPARATION REPORT CARD, SO AS TO REVISE DUTIES OF THE STATE DEPARTMENT OF EDUCATION AND THE COMMISSION ON HIGHER EDUCATION; BY AMENDING SECTION 59-53-40, RELATING TO COLLEGE PARALLEL COURSES AND ASSOCIATE DEGREE PROGRAMS, SO AS TO REMOVE RELATED BUDGETARY REVIEW REQUIREMENTS OF THE COMMISSION; BY AMENDING SECTION 59-104-40, RELATING TO THE CONVERSION FROM THE QUARTER CALENDAR SYSTEM TO THE SEMESTER CALENDAR SYSTEM BY THE TECHNICAL EDUCATION SYSTEM, SO AS TO REMOVE OBSOLETE PROVISIONS; BY AMENDING 59-143-10, RELATING TO THE ALLOCATION OF CERTAIN FUNDS FROM THE CHILDREN'S EDUCATION ENDOWMENT, SO AS TO REMOVE SPECIFIC TIMES FOR RELEASING THE FUNDS; BY AMENDING SECTION 59-143-30, RELATING TO THE ALLOCATION FORMULA FOR CERTAIN FUNDS MADE AVAILABLE FOR HIGHER EDUCATION SCHOLARSHIP GRANTS TO STUDENTS ATTENDING INDEPENDENT COLLEGES, SO AS TO REVISE THE FORMULA; BY AMENDING SECTION 59-150-355, RELATING TO EDUCATION LOTTERY APPROPRIATIONS AND USES, SO AS TO REMOVE OBSOLETE PROVISIONS, AMONG OTHER THINGS; BY AMENDING SECTION 8-17-380, RELATING TO THE GRIEVANCE AND PERFORMANCE APPRAISAL PROCEDURE FOR ACADEMIC EMPLOYEES, SO AS TO REMOVE REFERENCES TO THE COMMISSION; BY REPEALING CHAPTER 51 OF TITLE 11 RELATING TO THE SOUTH CAROLINA RESEARCH UNIVERSITY INFRASTRUCTURE ACT; BY REPEALING SECTION 39-9-230 RELATING TO IMPLEMENTATION OF THE METRIC SYSTEM BY THE COMMISSIONER OF AGRICULTURE WITH ASSISTANCE BY AN ADVISORY COMMITTEE; BY REPEALING SECTION 59-54-20 RELATING TO THE STATE OCCUPATIONAL TRAINING ADVISORY COMMITTEE; BY REPEALING SECTION 59-101-340 RELATING TO ALLOCATION OF FUNDS APPROPRIATED FOR A CERTAIN INVESTMENT INITIATIVE; BY REPEALING SECTION 59-101-360 RELATING TO CERTAIN REVENUE FROM TAX ON CATALOG SALES CREDITABLE TO MAIL ORDER SALES TAX FUND; BY REPEALING SECTION 59-103-50 RELATING TO THE ADVISORY COUNCIL OF PRIVATE COLLEGE PRESIDENTS; BY REPEALING SECTION 59-103-120 RELATING TO THE ACCREDITATION AND CHARTERING OF CHIROPRACTIC COLLEGES; BY REPEALING SECTION 59-103-162 RELATING TO THE SOUTH CAROLINA MANUFACTURING EXTENSION PARTNERSHIP; BY REPEALING SECTION 59-104-210 RELATING TO THE COMPETITIVE GRANTS PROGRAM; BY REPEALING SECTION 59-104-230 RELATING TO THE ENDOWED PROFESSORSHIPS PROGRAM; BY REPEALING SECTION 59-104-410 RELATING TO THE RESEARCH INVESTMENT FUND; BY REPEALING SECTION 59-104-420 RELATING TO CRITERIA FOR RESEARCH INVESTMENT FUND USES; BY REPEALING SECTION 59-104-430 RELATING TO COMPREHENSIVE REPORTS FOR THE RESEARCH INVESTMENT FUND TO BE MADE AT THE END OF THE FISCAL YEAR; BY REPEALING SECTION 59-104-440 RELATING TO THE ALLOCATION OF FUNDS FROM THE RESEARCH INVESTMENT FUND; BY REPEALING SECTION 59-105-60 RELATING TO THE MODEL SEXUAL ASSAULT POLICY CREATED BY THE CAMPUS SEXUAL ASSAULT INFORMATION ACT; BY REPEALING SECTION 59-111-75 RELATING TO THE COLLEGE LOAN PROGRAM FOR NATIONAL GUARD MEMBERS; BY REPEALING SECTION 59-121-15 RELATING TO THE AUTHORITY OF THE BOARD OF TRUSTEES OF THE CITADEL TO CHANGE THE NAME OF THE INSTITUTION; BY REPEALING SECTION 59-127-75 RELATING TO THE FELTON-LABORATORY SCHOOL AT SOUTH CAROLINA STATE UNIVERSITY; AND BY REPEALING SECTION 59-150-380 RELATING TO THE EDUCATION LOTTERY TEACHING SCHOLARSHIP GRANTS. - RATIFIED TITLE"
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h4738"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled",
+      "date": "2025-12-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Public Works",
+      "date": "2025-12-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Public Works",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Committee report: Favorable with amendment Education and Public Works",
+      "date": "2026-03-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2026-03-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2026-03-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Roll call Yeas-109  Nays-0",
+      "date": "2026-03-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Unanimous consent for third reading on next legislative day",
+      "date": "2026-03-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Read third time and sent to Senate",
+      "date": "2026-03-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2026-03-31",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education",
+      "date": "2026-03-31",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Committee report: Favorable Education",
+      "date": "2026-04-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2026-04-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Roll call Ayes-43  Nays-0",
+      "date": "2026-04-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Read third time and enrolled",
+      "date": "2026-04-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Ratified R 201",
+      "date": "2026-05-14",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Signed By Governor",
+      "date": "2026-05-18",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Effective date 05/18/26",
+      "date": "2026-06-02",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    },
+    {
+      "description": "Act No. 188",
+      "date": "2026-06-02",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Erickson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Erickson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "McGinnis",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"McGinnis\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "12/17/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/4738_20251217.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "03/25/2026",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/4738_20260325.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "03/26/2026",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/4738_20260326.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "04/21/2026",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/4738_20260421.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4738.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4738.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4738&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:26Z",
+    "text_extraction_latest_update": "2026-07-21T23:49:51.029538Z"
+  }
+}

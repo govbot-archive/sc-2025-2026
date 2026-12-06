@@ -1,0 +1,431 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 3856",
+  "title": "Department of Motor Vehicles",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "AN ACT TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 56-1-80, RELATING TO APPLICATIONS FOR LICENSES OR PERMITS, SO AS TO DELETE THE TERM \"BLOOD TYPE\" AND REPLACE IT WITH THE TERM \"INFORMATION\"; BY AMENDING SECTION 56-1-3350, RELATING TO ISSUANCE OF SPECIAL IDENTIFICATION CARDS AND VETERAN DESIGNATIONS ON DRIVERS' LICENSES, SO AS TO PROVIDE DOCUMENTATION THAT MUST BE SUBMITTED ON APPLICATIONS FOR A PERSON'S BLOOD TYPE TO APPEAR ON A SPECIAL IDENTIFICATION CARD, AND TO PROVIDE A CAUSE OF ACTION BASED ON INACCURATE INFORMATION CONTAINED ON IDENTIFICATION CARDS OR DRIVERS' RECORDS; BY AMENDING SECTION 56-3-20, RELATING TO DEFINITIONS, SO AS TO DEFINE THE TERM \"RENTAL TRAILER\"; BY AMENDING SECTION 56-3-785, RELATING TO ISSUANCE OF PERMANENT LICENSE PLATES TO CERTAIN OWNERS OF TRAILERS AND SEMITRAILERS, SO AS TO PROVIDE FOR THE ISSUANCE OF LICENSE PLATES TO OWNERS OF RENTAL TRAILERS, AND TO MAKE TECHNICAL CHANGES; BY AMENDING SECTION 56-3-2320, RELATING TO DEALER AND WHOLESALER LICENSE PLATES, SO AS TO REVISE THE NUMBER OF MOTOR VEHICLE SALES THAT MUST BE MADE BEFORE DEALER PLATES MAY BE ISSUED; BY AMENDING SECTION 56-15-560, RELATING TO APPLICATIONS FOR WHOLESALE MOTOR VEHICLE AUCTION LICENSES AND FEES, SO AS TO REVISE EXPIRATION DATES FOR THE LICENSES AND INCREASE THE LICENSE FEES; BY AMENDING SECTION 56-19-10, RELATING TO DEFINITIONS, SO AS TO REVISE THE DEFINITION OF THE TERM \"BUS\"; BY AMENDING SECTION 56-23-85, RELATING TO DRIVER INSTRUCTOR PERMITS, SO AS TO REVISE THE EXPIRATION DATES FOR THE PERMITS AND PROVIDE A SCHEDULE OF FEES; BY AMENDING SECTION 56-37-30, RELATING TO ESTABLISHMENT OF THE POINTS SYSTEM FOR EVALUATING PERFORMANCE RECORDS OF DEALERS, SO AS TO ELIMINATE CERTAIN CONDUCT THAT RESULTS IN POINT VIOLATIONS AND ADD ADDITIONAL CONDUCT THAT RESULTS IN POINT VIOLATIONS; BY AMENDING SECTION 56-37-70, RELATING TO SUSPENSIONS OF LICENSES, SO AS TO PROVIDE THE DEPARTMENT OF MOTOR VEHICLES MAY NOTIFY CERTAIN PERSONS BY CERTIFIED MAIL OR ELECTRONIC TRACKING; BY AMENDING SECTION 56-3-1010, RELATING TO TERMS AND THEIR DEFINITIONS ASSOCIATED WITH CORPORATE-OWNED FLEET MOTOR VEHICLES, SO AS TO REVISE THE DEFINITION OF THE TERM \"FLEET\"; BY AMENDING SECTION 56-1-40, RELATING TO PERSONS WHO MAY NOT BE LICENSED OR HAVE THEIR LICENSES RENEWED, SO AS TO MAKE TECHNICAL CHANGES, TO PROVIDE THIS PROVISION APPLIES TO THE ISSUANCE OF IDENTIFICATION CARDS, TO ESTABLISH THE MAXIMUM PERIOD DRIVERS' LICENSES AND IDENTIFICATION CARDS ARE VALID, TO PROVIDE A FEE FOR IDENTIFICATION CARDS, AND TO PROVIDE THE DEPARTMENT OF MOTOR VEHICLES CERTAIN DISCRETION WHEN GRANTING EXTENSIONS TO DRIVERS' LICENSES AND IDENTIFICATION CARDS; BY AMENDING SECTION 56-3-210, RELATING TO THE ISSUANCE OF TEMPORARY LICENSE PLATES, SO AS TO INCREASE THE MAXIMUM PERIOD THE LICENSE PLATES ARE VALID; BY REPEALING SECTION 56-5-2585 RELATING TO EXEMPTING PURPLE HEART RECIPIENTS FROM PAYING PARKING METER FEES; BY AMENDING SECTION 56-19-10, RELATING TO PROTECTION OF TITLES TO AND INTERESTS IN MOTOR VEHICLES, SO AS TO PROVIDE ADDITIONAL TERMS AND THEIR DEFINITIONS; BY AMENDING SECTION 56-19-265, RELATING TO LIENS OR ENCUMBRANCES RECORDED ON MOTOR VEHICLES OR MOBILE HOMES, SO AS TO REQUIRE CERTAIN ENTITIES TO UTILIZE THE DEPARTMENT OF MOTOR VEHICLE'S ELECTRONIC TITLE SYSTEM, AND TO REVISE THE  PROVISIONS THAT ESTABLISH THE PROCEDURES TO TRANSFER VEHICLE OWNERSHIP, APPLY FOR AND THE RELEASE OF LIENS, AND PERFORM OTHER ACTIVITIES NECESSARY TO TITLE CERTAIN VEHICLES; TO AMEND SECTION 56-19-370, RELATING TO PROCEDURES FOR THE VOLUNTARY TRANSFER OF CERTAIN VEHICLES BY DEALERS, SO AS TO REVISE THE CONDITIONS THAT ALLOW THE PROSECUTION OF DEALERS FOR IMPROPERLY TITLING OR REGISTERING VEHICLES; AND BY AMENDING SECTION 56-19-680, RELATING TO THE SATISFACTION OF SECURITY INTERESTS IN VEHICLES FOR WHICH CERTIFICATES OF TITLES ARE IN THE  POSSESSION OF LIENHOLDERS, SO AS TO REVISE THE PROCEDURES WHEREBY LIENHOLDERS' INTERESTS ARE RELEASED, AND TO PROVIDE A PENALTY FOR THE FAILURE OF LIENHOLDERS TO FORWARD CERTAIN CERTIFICATES OF TITLE TO THE DEPARTMENT OF MOTOR VEHICLES. - RATIFIED TITLE"
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h3856"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Public Works",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Committee report: Favorable with amendment Education and Public Works",
+      "date": "2025-04-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-04-04",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-04-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2025-04-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Roll call Yeas-97  Nays-0",
+      "date": "2025-04-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Read third time and sent to Senate",
+      "date": "2025-04-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-04-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Transportation",
+      "date": "2025-04-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-04-09",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-04-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Committee report: Favorable with amendment Transportation",
+      "date": "2026-03-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Committee Amendment Adopted",
+      "date": "2026-03-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2026-03-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2026-03-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Roll call Ayes-37  Nays-0",
+      "date": "2026-03-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Read third time and returned to House with amendments",
+      "date": "2026-03-31",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Concurred in Senate amendment and enrolled",
+      "date": "2026-04-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Roll call Yeas-110  Nays-0",
+      "date": "2026-04-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Ratified R 123",
+      "date": "2026-04-01",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Signed By Governor",
+      "date": "2026-04-06",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Effective date 10/06/26",
+      "date": "2026-04-23",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    },
+    {
+      "description": "Act No. 115",
+      "date": "2026-04-23",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:25Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Erickson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Erickson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "01/30/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3856_20250130.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "04/02/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3856_20250402.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "04/04/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3856_20250404.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "04/08/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3856_20250408.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "04/09/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3856_20250409.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "04/30/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3856_20250430.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "03/19/2026",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3856_20260319.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "03/26/2026",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3856_20260326.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3856.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3856.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3856&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:25Z",
+    "text_extraction_latest_update": "2026-07-22T00:04:33.506652Z"
+  }
+}

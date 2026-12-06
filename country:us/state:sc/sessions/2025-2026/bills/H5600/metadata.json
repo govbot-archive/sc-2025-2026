@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "H 5600",
+  "title": "Traffic-control photographic systems",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 56-5-830 SO AS TO AUTHORIZE LOCAL GOVERNING BODIES TO ADOPT ORDINANCES FOR THE CIVIL ENFORCEMENT OF TRAFFIC VIOLATIONS BY MEANS OF TRAFFIC-CONTROL SIGNAL MONITORING SYSTEMS; BY AMENDING SECTION 14-25-45, RELATING TO POWERS, DUTIES, AND JURISDICTION OF MUNICIPAL COURTS, SO AS TO PROVIDE MUNICIPAL COURTS HAVE JURISDICTION OVER CERTAIN TRAFFIC-CONTROL MONITORING SYSTEM VIOLATIONS; BY AMENDING SECTION 56-5-710, RELATING TO POWERS OF LOCAL AUTHORITIES, SO AS TO PROVIDE LOCAL AUTHORITIES MAY ADOPT ORDINANCES TO USE TRAFFIC-CONTROL PHOTOGRAPHIC SYSTEMS FOR CIVIL ENFORCEMENT OF CERTAIN TRAFFIC LAWS; BY AMENDING SECTION 56-5-970, RELATING TO TRAFFIC-CONTROL SIGNAL LEGENDS, SO AS TO PROVIDE WHEN SAFE, MOTOR VEHICLES FACING A YELLOW SIGNAL MUST SLOW DOWN IMMEDIATELY; AND BY AMENDING SECTION 56-7-35, RELATING TO THE ISSUANCE OF UNIFORM TRAFFIC TICKETS FOR VIOLATIONS OF LOCAL ORDINANCES, SPEEDING, OR DISREGARDING TRAFFIC CONTROL DEVICES, SO AS TO PROVIDE CERTAIN CITATIONS ISSUED BY MEANS OF TRAFFIC-CONTROL SIGNAL MONITORING SYSTEMS MAY BE ISSUED BASED UPON PHOTOGRAPHIC EVIDENCE."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-h5600"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced and read first time",
+      "date": "2026-04-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2026-04-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "W. Newton",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Herbkersman",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Herbkersman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jordan",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jordan\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "04/28/2026",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/5600_20260428.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/5600.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/5600.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5600&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:21Z",
+    "text_extraction_latest_update": "2026-07-21T23:25:27.441958Z"
+  }
+}

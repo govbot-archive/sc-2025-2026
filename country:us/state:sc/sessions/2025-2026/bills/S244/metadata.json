@@ -1,0 +1,483 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "S 244",
+  "title": "Tort Reform",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 15-38-15, RELATING TO THE APPORTIONMENT OF PERCENTAGES OF FAULT AND ALCOHOLIC BEVERAGE OR DRUG EXCEPTIONS, SO AS TO PROVIDE THAT A JURY OR THE COURT SHALL DETERMINE THE PERCENTAGE OF FAULT OF THE CLAIMANT, THE DEFENDANT, AND OF ANY NONPARTY WHOSE ACT OR OMISSION WAS A PROXIMATE CAUSE OF THE CLAIMANT'S ALLEGED DAMAGES; BY REPEALING SECTION 15-38-20 RELATING TO RIGHT OF CONTRIBUTION; BY REPEALING SECTION 15-38-30 RELATING TO FACTORS DETERMINING PRO RATA LIABILITY OF TORTFEASORS; BY REPEALING SECTION 15-38-40 RELATING TO ACTIONS FOR CONTRIBUTION; BY ADDING SECTION 15-3-710 SO AS TO DEFINE NECESSARY TERMS; BY ADDING SECTION 15-3-720 SO AS TO PROVIDE THAT AN INDIVIDUAL IS PROHIBITED FROM RECOVERING DAMAGES IF THE INDIVIDUAL KNOWINGLY RIDES AS A PASSENGER IN A VEHICLE OPERATED BY A DRIVER WHO IS VISIBLY INTOXICATED OR WHOM THE INDIVIDUAL KNEW OR SHOULD HAVE KNOWN WOULD BECOME INTOXICATED; BY ADDING SECTION 15-3-730 SO AS TO PROVIDE THAT THE CLERK OF COURT SHALL FORWARD A COPY OF THE COMPLAINT AND JUDGEMENT TO THE DEPARTMENT OF REVENUE UPON ENTERING JUDGMENT AGAINST A LICENSEE; BY AMENDING SECTION 61-4-580, RELATING TO PROHIBITED ACTS, SO AS TO PROVIDE FOR CIVIL LIABILITY; BY AMENDING SECTION 61-4-590, RELATING TO REVOCATION OR SUSPENSION OF PERMITS AND DEPARTMENT INVESTIGATION AND DETERMINATION, SO AS TO PROVIDE THAT THE DEPARTMENT MAY REVOKE OR SUSPEND A PERMIT ON ITS OWN INITIATIVE UPON RECEIPT OF A COMPLAINT AND JUDGMENT; BY ADDING SECTION 61-3-100 SO AS TO DEFINE NECESSARY TERMS; BY ADDING SECTION 61-3-110 SO AS TO PROVIDE REQUIREMENTS FOR TRAINING SERVER AND MANAGER TRAINING; BY ADDING SECTION 61-3-120 SO AS TO PROVIDE FOR THE CREATION OF AND APPROVAL OF TRAINING PROGRAMS; BY ADDING SECTION 61-3-130 SO AS TO PROVIDE FOR THE ISSUANCE OF ALCOHOL SERVER CERTIFICATES; BY ADDING SECTION 61-3-140 SO AS TO PROVIDE FOR THE RENEWAL OF A PERMIT OR LICENSE; BY ADDING SECTION 61-3-150 SO AS TO PROVIDE FOR THE ENFORCEMENT OF RELEVANT PROVISIONS; BY ADDING SECTION 61-3-160 SO AS TO PROVIDE PENALTIES; BY AMENDING SECTION 61-2-60, RELATING TO THE PROMULGATION OF REGULATIONS SO AS TO PROVIDE FOR THE DEVELOPMENT,  IMPLEMENTATION, EDUCATION, AND ENFORCEMENT OF RESPONSIBLE ALCOHOL SERVER TRAINING PROVISIONS; BY AMENDING SECTION 61-6-2220, RELATING TO SALES TO INTOXICATED PERSONS, SO AS TO PROVIDE THAT A PERSON OR ESTABLISHMENT LICENSED TO SELL ALCOHOLIC LIQUORS OR LIQUOR BY THE DRINK PURSUANT TO THIS ARTICLE MAY NOT KNOWINGLY PROVIDE THESE BEVERAGES TO AN INTOXICATED PERSON; BY AMENDING SECTION 38-90-20, RELATING TO LICENSING, REQUIRED INFORMATION AND DOCUMENTATION, FEES, AND RENEWAL, SO AS TO INCLUDE LIQUOR LIABILITY INSURANCE; BY AMENDING SECTION 61-2-145, RELATING TO THE REQUIREMENT OF LIABILITY INSURANCE COVERAGE, SO AS TO PROVIDE LIMITS; BY AMENDING SECTION 61-2-145, RELATING TO THE REQUIREMENT OF LIABILITY INSURANCE COVERAGE, SO AS TO PROVIDE THAT AN INSURER SHALL NOTIFY THE DEPARTMENT IF A PERSON LICENSED TO SELL ALCOHOLIC BEVERAGES FOR ON-PREMISES CONSUMPTION EXCEEDS ITS AGGREGATE LIMIT PRIOR TO THE EXPIRATION OF THE POLICY; BY AMENDING SECTION 15-3-670, RELATING TO CIRCUMSTANCES IN WHICH LIMITATIONS PROVIDED BY SECTIONS 15-3-640 THROUGH 15-3-660 ARE NOT AVAILABLE AS DEFENSE, SO AS TO PROVIDE THAT A VIOLATION IS CONSIDERED MATERIAL ONLY IF IT EXISTS WITHIN A COMPLETED BUILDING, STRUCTURE, OR FACILITY WHICH HAS RESULTED IN PHYSICAL HARM TO A PERSON OR SIGNIFICANT DAMAGE TO THE PERFORMANCE OF A BUILDING OR ITS SYSTEMS; BY AMENDING SECTION 56-5-6540, RELATING TO PENALTIES, SO AS TO PROVIDE THAT A VIOLATION IS ADMISSIBLE AS EVIDENCE OF COMPARATIVE NEGLIGENCE; BY ADDING SECTION 15-7-65 SO AS TO PROVIDE THAT A CIVIL ACTION TRIED AGAINST AN UNKNOWN DEFENDANT MUST BE TRIED IN THE COUNTY WHERE THE CAUSE OF ACTION AROSE; BY AMENDING SECTION 38-77-150, RELATING TO UNINSURED MOTORIST PROVISIONS, SO AS TO PROVIDE THAT THE UNINSURED MOTORIST PROVISION IS NOT REQUIRED TO INCLUDE COVERAGE FOR PUNITIVE OR EXEMPLARY DAMAGES; BY AMENDING SECTION 38-77-160, RELATING TO ADDITIONAL UNINSURED MOTORIST COVERAGE, SO AS TO PROVIDE THAT AUTOMOBILE INSURANCE CARRIERS ARE NOT REQUIRED TO INCLUDE COVERAGE FOR PUNITIVE OR EXEMPLARY DAMAGES IN THE MANDATORY OFFER OF UNDERINSURED MOTORISTS COVERAGE; BY AMENDING SECTION 15-78-30, RELATING TO DEFINITIONS, SO AS TO DEFINE OCCURRENCE; BY AMENDING SECTION 15-32-220, RELATING TO NONECONOMIC DAMAGES LIMIT AND EXCEPTIONS, SO AS TO PROVIDE GUIDELINES FOR INTENT TO HARM, FELONY CONVICTIONS, AND INFLUENCE OF ALCOHOL AND OTHER DRUGS; AND BY ADDING SECTION 38-59-23 SO AS TO PROVIDE FOR ACTIONS FOR BAD FAITH INVOLVING A LIABILITY."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-sc-2025_2026-s244"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Referred to Subcommittee: Johnson (ch), Campsen, Massey, Adams, Tedder, Elliott, Walker",
+      "date": "2025-01-24",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-02-18",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Committee report: Favorable Judiciary",
+      "date": "2025-02-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Special order, set for February 27, 2025",
+      "date": "2025-02-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Roll call Ayes-34  Nays-6",
+      "date": "2025-02-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-03-05",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Debate interrupted",
+      "date": "2025-03-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Debate interrupted",
+      "date": "2025-03-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-03-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-03-19",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Debate interrupted",
+      "date": "2025-03-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-03-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2025-03-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Roll call Ayes-35  Nays-7",
+      "date": "2025-03-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Amended",
+      "date": "2025-03-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Read third time and sent to House",
+      "date": "2025-03-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Scrivener's error corrected",
+      "date": "2025-03-28",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Introduced and read first time",
+      "date": "2025-04-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Judiciary",
+      "date": "2025-04-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:58:22Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Massey",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Massey\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Alexander",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Alexander\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Rice",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Rice\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Turner",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Turner\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Climer",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Climer\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Williams",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Williams\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bennett",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Bennett\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Cromer",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Cromer\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Grooms",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Grooms\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Blackmon",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Blackmon\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Chaplin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Chaplin\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "01/16/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/244_20250116.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "02/18/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/244_20250218.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "02/26/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/244_20250226.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "03/05/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/244_20250305.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "03/18/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/244_20250318.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "03/19/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/244_20250319.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "03/26/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/244_20250326.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "03/27/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/244_20250327.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "03/28/2025",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/244_20250328.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/244.htm",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/244.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=244&session=126&summary=B",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:58:22Z",
+    "text_extraction_latest_update": "2026-07-22T02:51:08.106700Z"
+  }
+}
