@@ -100,7 +100,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: C.Mitchell, Robbins, T.Moore",
+      "description": "Member(s) request name added as sponsor: C. Mitchell, Robbins, T. Moore",
       "date": "2026-02-04",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -276,11 +276,11 @@
   ],
   "sponsorships": [
     {
-      "name": "W. Newton",
+      "name": "W.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
@@ -324,11 +324,11 @@
       "organization_id": null
     },
     {
-      "name": "C. Mitchell",
+      "name": "C.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {
@@ -340,11 +340,11 @@
       "organization_id": null
     },
     {
-      "name": "T. Moore",
+      "name": "T.\u00a0Moore",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"T. Moore\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"T.\\u00a0Moore\"}",
       "organization_id": null
     },
     {
@@ -439,7 +439,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:23Z",
+    "logs_latest_update": "2026-12-07T16:58:29Z",
     "text_extraction_latest_update": "2026-07-21T21:22:43.342699Z"
   }
 }

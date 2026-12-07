@@ -170,7 +170,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: J.L.Johnson",
+      "description": "Member(s) request name added as sponsor: J.L. Johnson",
       "date": "2026-02-24",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -220,11 +220,11 @@
       "organization_id": null
     },
     {
-      "name": "C. Mitchell",
+      "name": "C.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {
@@ -380,11 +380,11 @@
       "organization_id": null
     },
     {
-      "name": "J.L. Johnson",
+      "name": "J.L.\u00a0Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.L. Johnson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.L.\\u00a0Johnson\"}",
       "organization_id": null
     },
     {
@@ -465,7 +465,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:27Z",
+    "logs_latest_update": "2026-12-07T16:58:29Z",
     "text_extraction_latest_update": "2026-07-22T00:22:03.157348Z"
   }
 }

@@ -88,11 +88,11 @@
       "organization_id": null
     },
     {
-      "name": "W. Newton",
+      "name": "W.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W.\\u00a0Newton\"}",
       "organization_id": null
     }
   ],

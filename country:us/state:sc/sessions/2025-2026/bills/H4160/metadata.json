@@ -68,7 +68,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: C.Mitchell, Yow",
+      "description": "Member(s) request name added as sponsor: Mitchell, Yow",
       "date": "2025-04-08",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -251,19 +251,19 @@
   ],
   "sponsorships": [
     {
-      "name": "W. Newton",
+      "name": "W.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
-      "name": "G.M. Smith",
+      "name": "G.M.\u00a0Smith",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"G.M. Smith\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"G.M.\\u00a0Smith\"}",
       "organization_id": null
     },
     {
@@ -299,11 +299,11 @@
       "organization_id": null
     },
     {
-      "name": "C. Mitchell",
+      "name": "C.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {

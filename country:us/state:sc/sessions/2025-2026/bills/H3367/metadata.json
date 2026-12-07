@@ -70,7 +70,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Lowe, King, McDaniel, T.Moore, Caskey, Pace, Terribile, White, Frank, Edgerton, Magnuson, Kilmartin, B.L.Cox, Harris, Bailey, Reese, Oremus, Robbins, Waters, Kirby, C.Mitchell, Bradley, Yow, Bustos, Wickensimer, Erickson, Hager, Whitmire, Hosey, Clyburn",
+      "description": "Member(s) request name added as sponsor: Lowe, King, McDaniel, T. Moore, Caskey, Pace, Terribile, White, Frank, Edgerton, Magnuson, Kilmartin, Cox, Harris, Bailey, Reese, Oremus, Robbins, Waters, Kirby, C. Mitchell, Bradley, Yow, Bustos, Wickensimer, Erickson, Hager, Whitmire, Hosey, Clyburn",
       "date": "2025-04-23",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -80,7 +80,7 @@
       }
     },
     {
-      "description": "Member(s) request name removed as sponsor: Yow, C.Mitchell",
+      "description": "Member(s) request name removed as sponsor: Yow, C. Mitchell",
       "date": "2025-04-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -174,11 +174,11 @@
       "organization_id": null
     },
     {
-      "name": "T. Moore",
+      "name": "T.\u00a0Moore",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"T. Moore\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"T.\\u00a0Moore\"}",
       "organization_id": null
     },
     {
@@ -246,11 +246,11 @@
       "organization_id": null
     },
     {
-      "name": "B.L. Cox",
+      "name": "B.L.\u00a0Cox",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.L. Cox\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.L.\\u00a0Cox\"}",
       "organization_id": null
     },
     {
@@ -411,7 +411,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:23Z",
+    "logs_latest_update": "2026-12-07T16:58:28Z",
     "text_extraction_latest_update": "2026-07-21T22:43:10.131541Z"
   }
 }

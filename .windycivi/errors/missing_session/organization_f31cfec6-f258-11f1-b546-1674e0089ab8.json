@@ -1,0 +1,14 @@
+{
+  "name": "House",
+  "classification": "lower",
+  "parent_id": "f31cd842-f258-11f1-b546-1674e0089ab8",
+  "links": [],
+  "sources": [],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sc/government",
+    "name": "South Carolina",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sc"
+  }
+}

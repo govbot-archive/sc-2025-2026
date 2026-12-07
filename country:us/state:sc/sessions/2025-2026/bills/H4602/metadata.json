@@ -70,7 +70,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Dillard, Burns, Wickensimer, Spann-Wilder, Garvin, Willis, King, Grant, J.L.Johnson, McDaniel, Luck, Williams",
+      "description": "Member(s) request name added as sponsor: Dillard, Burns, Wickensimer, Spann-Wilder, Garvin, Willis, King, Grant, J.L. Johnson, McDaniel, Luck, Williams",
       "date": "2026-01-15",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -154,11 +154,11 @@
       "organization_id": null
     },
     {
-      "name": "J.L. Johnson",
+      "name": "J.L.\u00a0Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.L. Johnson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.L.\\u00a0Johnson\"}",
       "organization_id": null
     },
     {
@@ -231,7 +231,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:22Z",
+    "logs_latest_update": "2026-12-07T16:58:28Z",
     "text_extraction_latest_update": "2026-07-21T23:00:20.343086Z"
   }
 }

@@ -202,7 +202,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: M.M.Smith",
+      "description": "Member(s) request name added as sponsor: M.M. Smith",
       "date": "2026-04-30",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -244,11 +244,11 @@
       "organization_id": null
     },
     {
-      "name": "G.M. Smith",
+      "name": "G.M.\u00a0Smith",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"G.M. Smith\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"G.M.\\u00a0Smith\"}",
       "organization_id": null
     },
     {
@@ -276,11 +276,11 @@
       "organization_id": null
     },
     {
-      "name": "W. Newton",
+      "name": "W.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
@@ -372,11 +372,11 @@
       "organization_id": null
     },
     {
-      "name": "M.M. Smith",
+      "name": "M.M.\u00a0Smith",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M. Smith\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M.\\u00a0Smith\"}",
       "organization_id": null
     }
   ],
@@ -458,7 +458,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:23Z",
+    "logs_latest_update": "2026-12-07T16:58:28Z",
     "text_extraction_latest_update": "2026-07-21T23:58:01.789161Z"
   }
 }

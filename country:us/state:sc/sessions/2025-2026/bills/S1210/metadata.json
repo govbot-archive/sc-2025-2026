@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "S 1210",
-  "title": "Greenwood HS wrestling champs",
+  "title": "South Carolina 7 Expedition",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "resolution"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "description",
-      "abstract": "A SENATE RESOLUTION TO CONGRATULATE GREENWOOD HIGH SCHOOL WRESTLERS KENNEDI WASHINGTON AND CASON HOWLE FOR WINNING THE 2024 SOUTH CAROLINA CLASS AAAA INDIVIDUAL STATE CHAMPIONSHIP TITLES."
+      "abstract": "A SENATE RESOLUTION TO CONGRATULATE THE LEADERS, PARTNERS, AND PARTICIPANTS OF THE SOUTH CAROLINA 7 (SC7) EXPEDITION AS THEY CELEBRATE THE SEVENTH YEAR OF THE SC7 STATEWIDE EXPEDITION IN 2026; TO COMMEND THE SOUTH CAROLINA NATIONAL HERITAGE CORRIDOR, SOUTH CAROLINA DEPARTMENT OF NATURAL RESOURCES, AND GLOBAL ECO ADVENTURES FOR THEIR OUTSTANDING COLLABORATION AND COMMITMENT TO CONSERVATION, EDUCATION, OUTDOOR RECREATION, ENVIRONMENTAL STEWARDSHIP, AND PUBLIC ENGAGEMENT IN 2026, A YEAR THAT ALSO MARKS THE TWO HUNDRED FIFTIETH ANNIVERSARY OF THE UNITED STATES OF AMERICA; AND TO RECOGNIZE THE LEADERSHIP OF DR. THOMAS S. MULLIKIN, DIRECTOR OF THE SOUTH CAROLINA DEPARTMENT OF NATURAL RESOURCES, IN ADVANCING THE MISSION AND IMPACT OF SC7 ACROSS SOUTH CAROLINA."
     }
   ],
   "other_titles": [],
@@ -22,7 +22,7 @@
   "actions": [
     {
       "description": "Introduced and adopted",
-      "date": "2024-03-26",
+      "date": "2026-06-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction",
@@ -30,27 +30,27 @@
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:58:22Z"
+        "log_file_created": "2026-12-07T16:58:29Z"
       }
     }
   ],
   "sponsorships": [
     {
-      "name": "Garrett",
+      "name": "Alexander",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Garrett\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Alexander\"}",
       "organization_id": null
     }
   ],
   "related_bills": [],
   "versions": [
     {
-      "note": "03/26/2024",
+      "note": "06/25/2026",
       "links": [
         {
-          "url": "https://www.scstatehouse.gov/sess125_2023-2024/prever/1210_20240326.htm",
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/1210_20260625.htm",
           "media_type": "text/html"
         }
       ],
@@ -61,11 +61,11 @@
       "note": "Filed",
       "links": [
         {
-          "url": "https://www.scstatehouse.gov/sess125_2023-2024/bills/1210.htm",
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/1210.htm",
           "media_type": "text/html"
         },
         {
-          "url": "https://www.scstatehouse.gov/sess125_2023-2024/bills/1210.docx",
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/1210.docx",
           "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
         }
       ],
@@ -77,7 +77,7 @@
   "citations": [],
   "sources": [
     {
-      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1210&session=125&summary=B",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1210&session=126&summary=B",
       "note": ""
     }
   ],
@@ -89,7 +89,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:22Z",
+    "logs_latest_update": "2026-12-07T16:58:29Z",
     "text_extraction_latest_update": "2026-07-22T00:58:24.233153Z"
   }
 }

@@ -45,7 +45,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: McDaniel, Hart, King, Garvin, Luck, Williams, Hosey, Govan, Grant, Weeks, Scott, Jones, Waters, Dillard, Cobb-Hunter, Reese, Rivers, Anderson, Martin, M.M.Smith, Holman, Chapman, Caskey, Brewer, Robbins, Lawson, Ford, Gatch, Guest, Bauer, Wickensimer, Collins, T.Moore, Montgomery, Stavrinakis, Kilmartin, Gilliard, Bamberg, Bernstein, Rose, Erickson, J.Moore, Oremus, Guffey, Neese, Teeple, McGinnis, Haddon, Bradley, W.Newton, Forrest, Rutherford, Clyburn, Gagnon, Schuessler",
+      "description": "Member(s) request name added as sponsor: McDaniel, Hart, King, Garvin, Luck, Williams, Hosey, Govan, Grant, Weeks, Scott, Jones, Waters, Dillard, Cobb-Hunter, Reese, Rivers, Anderson, Martin, M.M. Smith, Holman, Chapman, Caskey, Brewer, Robbins, Lawson, Ford, Gatch, Guest, Bauer, Wickensimer, Collins, T. Moore, Montgomery, Stavrinakis, Kilmartin, Gilliard, Bamberg, Bernstein, Rose, Erickson, J. Moore, Oremus, Guffey, Neese, Teeple, McGinnis, Haddon, Bradley, W. Newton, Forrest, Rutherford, Clyburn, Gagnon, Schuessler",
       "date": "2026-01-20",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -65,7 +65,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: B.Newton, Bowers, Alexander",
+      "description": "Member(s) request name added as sponsor: B. Newton, Bowers, Alexander",
       "date": "2026-01-22",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -121,11 +121,11 @@
       "organization_id": null
     },
     {
-      "name": "J.L. Johnson",
+      "name": "J.L.\u00a0Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.L. Johnson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.L.\\u00a0Johnson\"}",
       "organization_id": null
     },
     {
@@ -273,11 +273,11 @@
       "organization_id": null
     },
     {
-      "name": "M.M. Smith",
+      "name": "M.M.\u00a0Smith",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M. Smith\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M.\\u00a0Smith\"}",
       "organization_id": null
     },
     {
@@ -377,11 +377,11 @@
       "organization_id": null
     },
     {
-      "name": "T. Moore",
+      "name": "T.\u00a0Moore",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"T. Moore\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"T.\\u00a0Moore\"}",
       "organization_id": null
     },
     {
@@ -449,11 +449,11 @@
       "organization_id": null
     },
     {
-      "name": "J. Moore",
+      "name": "J.\u00a0Moore",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J. Moore\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.\\u00a0Moore\"}",
       "organization_id": null
     },
     {
@@ -513,11 +513,11 @@
       "organization_id": null
     },
     {
-      "name": "W. Newton",
+      "name": "W.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
@@ -569,11 +569,11 @@
       "organization_id": null
     },
     {
-      "name": "B. Newton",
+      "name": "B.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
@@ -660,7 +660,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:23Z",
+    "logs_latest_update": "2026-12-07T16:58:28Z",
     "text_extraction_latest_update": "2026-07-21T22:18:57.784124Z"
   }
 }

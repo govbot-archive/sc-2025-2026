@@ -70,7 +70,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: B.L.Cox",
+      "description": "Member(s) request name added as sponsor: B.L. Cox",
       "date": "2025-04-08",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -90,11 +90,11 @@
       "organization_id": null
     },
     {
-      "name": "B.L. Cox",
+      "name": "B.L.\u00a0Cox",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.L. Cox\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.L.\\u00a0Cox\"}",
       "organization_id": null
     }
   ],
@@ -143,7 +143,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:22Z",
+    "logs_latest_update": "2026-12-07T16:58:30Z",
     "text_extraction_latest_update": "2026-07-22T02:36:21.938682Z"
   }
 }

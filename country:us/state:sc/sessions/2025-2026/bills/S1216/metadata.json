@@ -1,16 +1,16 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "S 1216",
-  "title": "A JOINT RESOLUTION TO APPROVE REGULATIONS OF THE DEPARTMENT OF NATURAL RESOURCES, RELATING TO TURKEY HUNTING RULES AND SEASONS, DESIGNATED AS",
+  "title": "Maj Gen Bill Green",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "joint resolution"
+    "resolution"
   ],
   "subject": [],
   "abstracts": [
     {
       "note": "description",
-      "abstract": ", PURSUANT TO THE PROVISIONS OF ARTICLE 1, CHAPTER 23, TITLE 1 OF THE SOUTH CAROLINA CODE OF LAWS."
+      "abstract": "A SENATE RESOLUTION TO RECOGNIZE AND HONOR CHAPLAIN MAJOR GENERAL WILLIAM \"BILL\" GREEN JR., AND TO COMMEND HIM FOR HIS FAITH, SERVICE, LEADERSHIP, PERSEVERANCE, AND DEDICATION."
     }
   ],
   "other_titles": [],
@@ -21,80 +21,36 @@
   ],
   "actions": [
     {
-      "description": "Introduced, read first time, placed on calendar without reference",
-      "date": "2024-03-27",
+      "description": "Introduced and adopted",
+      "date": "2026-06-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction",
-        "reading-1"
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:58:25Z"
-      }
-    },
-    {
-      "description": "Scrivener's error corrected",
-      "date": "2024-03-28",
-      "organization_id": "~{\"classification\": \"legislature\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:58:25Z"
-      }
-    },
-    {
-      "description": "Recommitted to Committee on Fish, Game and Forestry",
-      "date": "2024-04-17",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:58:25Z"
+        "log_file_created": "2026-12-07T16:58:28Z"
       }
     }
   ],
   "sponsorships": [
     {
-      "name": "Senate Fish, Game and Forestry",
+      "name": "Davis",
       "classification": "primary",
-      "entity_type": "organization",
+      "entity_type": "person",
       "primary": true,
-      "person_id": null,
-      "organization_id": "~{\"chamber\": \"upper\", \"name\": \"Senate Fish, Game and Forestry\"}"
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Davis\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
   "versions": [
     {
-      "note": "03/27/2024",
+      "note": "06/25/2026",
       "links": [
         {
-          "url": "https://www.scstatehouse.gov/sess125_2023-2024/prever/1216_20240327.htm",
-          "media_type": "text/html"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
-      "note": "03/27/2024-A",
-      "links": [
-        {
-          "url": "https://www.scstatehouse.gov/sess125_2023-2024/prever/1216_20240327a.htm",
-          "media_type": "text/html"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
-      "note": "03/28/2024",
-      "links": [
-        {
-          "url": "https://www.scstatehouse.gov/sess125_2023-2024/prever/1216_20240328.htm",
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/1216_20260625.htm",
           "media_type": "text/html"
         }
       ],
@@ -105,11 +61,11 @@
       "note": "Filed",
       "links": [
         {
-          "url": "https://www.scstatehouse.gov/sess125_2023-2024/bills/1216.htm",
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/1216.htm",
           "media_type": "text/html"
         },
         {
-          "url": "https://www.scstatehouse.gov/sess125_2023-2024/bills/1216.docx",
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/1216.docx",
           "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
         }
       ],
@@ -121,7 +77,7 @@
   "citations": [],
   "sources": [
     {
-      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1216&session=125&summary=B",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1216&session=126&summary=B",
       "note": ""
     }
   ],
@@ -133,7 +89,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:25Z",
+    "logs_latest_update": "2026-12-07T16:58:28Z",
     "text_extraction_latest_update": "2026-07-22T06:49:39.467087Z"
   }
 }

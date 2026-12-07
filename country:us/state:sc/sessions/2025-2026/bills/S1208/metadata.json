@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "S 1208",
-  "title": "Mrs. Annie Bennett, 102nd Birthday",
+  "title": "Jessie Thomason, 100th birthday",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "resolution"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "description",
-      "abstract": "A SENATE RESOLUTION TO CONGRATULATE MRS. ANNIE CORRINE POWER BENNETT ON THE OCCASION OF HER ONE HUNDRED SECOND BIRTHDAY AND TO WISH HER MUCH HAPPINESS IN THE DAYS AHEAD."
+      "abstract": "A SENATE RESOLUTION TO CONGRATULATE JESSIE THOMASON OF GREENVILLE COUNTY ON THE OCCASION OF HER ONE HUNDREDTH BIRTHDAY AND TO WISH HER A JOYOUS BIRTHDAY CELEBRATION AND MUCH HAPPINESS IN THE DAYS AHEAD."
     }
   ],
   "other_titles": [],
@@ -22,7 +22,7 @@
   "actions": [
     {
       "description": "Introduced and adopted",
-      "date": "2024-03-26",
+      "date": "2026-06-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction",
@@ -30,27 +30,27 @@
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:58:24Z"
+        "log_file_created": "2026-12-07T16:58:29Z"
       }
     }
   ],
   "sponsorships": [
     {
-      "name": "Jackson",
+      "name": "Allen",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Jackson\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Allen\"}",
       "organization_id": null
     }
   ],
   "related_bills": [],
   "versions": [
     {
-      "note": "03/26/2024",
+      "note": "06/25/2026",
       "links": [
         {
-          "url": "https://www.scstatehouse.gov/sess125_2023-2024/prever/1208_20240326.htm",
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/1208_20260625.htm",
           "media_type": "text/html"
         }
       ],
@@ -61,11 +61,11 @@
       "note": "Filed",
       "links": [
         {
-          "url": "https://www.scstatehouse.gov/sess125_2023-2024/bills/1208.htm",
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/1208.htm",
           "media_type": "text/html"
         },
         {
-          "url": "https://www.scstatehouse.gov/sess125_2023-2024/bills/1208.docx",
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/1208.docx",
           "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
         }
       ],
@@ -77,7 +77,7 @@
   "citations": [],
   "sources": [
     {
-      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1208&session=125&summary=B",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1208&session=126&summary=B",
       "note": ""
     }
   ],
@@ -89,7 +89,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:24Z",
+    "logs_latest_update": "2026-12-07T16:58:29Z",
     "text_extraction_latest_update": "2026-07-22T02:36:25.800684Z"
   }
 }

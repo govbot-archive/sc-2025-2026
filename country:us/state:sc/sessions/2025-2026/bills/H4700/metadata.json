@@ -92,11 +92,11 @@
   ],
   "sponsorships": [
     {
-      "name": "J. Moore",
+      "name": "J.\u00a0Moore",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J. Moore\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.\\u00a0Moore\"}",
       "organization_id": null
     },
     {

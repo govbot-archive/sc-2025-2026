@@ -110,7 +110,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Pope, B.Newton",
+      "description": "Member(s) request name added as sponsor: Pope, B. Newton",
       "date": "2025-02-25",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -120,7 +120,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: C.Mitchell, Yow",
+      "description": "Member(s) request name added as sponsor: C. Mitchell, Yow",
       "date": "2025-04-08",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -142,11 +142,11 @@
   ],
   "sponsorships": [
     {
-      "name": "J.L. Johnson",
+      "name": "J.L.\u00a0Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.L. Johnson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.L.\\u00a0Johnson\"}",
       "organization_id": null
     },
     {
@@ -190,19 +190,19 @@
       "organization_id": null
     },
     {
-      "name": "B. Newton",
+      "name": "B.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
-      "name": "C. Mitchell",
+      "name": "C.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {
@@ -267,7 +267,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:23Z",
+    "logs_latest_update": "2026-12-07T16:58:28Z",
     "text_extraction_latest_update": "2026-07-21T21:46:06.874764Z"
   }
 }

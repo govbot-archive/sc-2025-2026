@@ -80,7 +80,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: C.Mitchell, Rankin, Long, Oremus, Gibson, Lawson, Burns, Edgerton",
+      "description": "Member(s) request name added as sponsor: C. Mitchell, Rankin, Long, Oremus, Gibson, Lawson, Burns, Edgerton",
       "date": "2025-01-28",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -142,11 +142,11 @@
       "organization_id": null
     },
     {
-      "name": "C. Mitchell",
+      "name": "C.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {
@@ -259,7 +259,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:25Z",
+    "logs_latest_update": "2026-12-07T16:58:30Z",
     "text_extraction_latest_update": "2026-07-22T06:33:26.221615Z"
   }
 }

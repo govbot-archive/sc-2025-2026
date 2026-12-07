@@ -90,13 +90,13 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Edgerton, M.M.Smith, B.L.Cox",
+      "description": "Member(s) request name added as sponsor: Edgerton, M.M. Smith, Cox, Holman, Davis, Brewer, Murphy",
       "date": "2025-03-05",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:58:24Z"
+        "log_file_created": "2026-12-07T16:58:29Z"
       }
     },
     {
@@ -106,16 +106,6 @@
       "classification": [
         "amendment-passage"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:58:24Z"
-      }
-    },
-    {
-      "description": "Member(s) request name added as sponsor: Holman, Davis, Brewer, Murphy",
-      "date": "2025-03-05",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-21T18:58:24Z"
@@ -469,12 +459,9 @@
     {
       "description": "Conference report received and adopted",
       "date": "2026-06-25",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:58:24Z"
-      }
+      "related_entities": []
     },
     {
       "description": "Roll call Yeas-103  Nays-0",
@@ -561,27 +548,27 @@
   ],
   "sponsorships": [
     {
-      "name": "G.M. Smith",
+      "name": "G.M.\u00a0Smith",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"G.M. Smith\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"G.M.\\u00a0Smith\"}",
       "organization_id": null
     },
     {
-      "name": "W. Newton",
+      "name": "W.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
-      "name": "B. Newton",
+      "name": "B.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
@@ -593,11 +580,11 @@
       "organization_id": null
     },
     {
-      "name": "C. Mitchell",
+      "name": "C.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {
@@ -689,19 +676,19 @@
       "organization_id": null
     },
     {
-      "name": "M.M. Smith",
+      "name": "M.M.\u00a0Smith",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M. Smith\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M.\\u00a0Smith\"}",
       "organization_id": null
     },
     {
-      "name": "B.L. Cox",
+      "name": "B.L.\u00a0Cox",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.L. Cox\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.L.\\u00a0Cox\"}",
       "organization_id": null
     },
     {
@@ -980,7 +967,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:25Z",
+    "logs_latest_update": "2026-12-07T16:58:29Z",
     "text_extraction_latest_update": "2026-07-22T01:56:29.632916Z"
   }
 }

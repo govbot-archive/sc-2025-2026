@@ -126,7 +126,7 @@
       }
     },
     {
-      "description": "Referred to Committee on Regulations, Admin. Proc., AI and Cybersecurity",
+      "description": "Referred to Committee on Regulations and Administrative Procedures",
       "date": "2025-02-06",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -138,7 +138,7 @@
       }
     },
     {
-      "description": "Committee report: Favorable with amendment Regulations, Admin. Proc., AI and Cybersecurity",
+      "description": "Committee report: Favorable with amendment Regulations and Administrative Procedures",
       "date": "2025-04-09",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -411,7 +411,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:23Z",
+    "logs_latest_update": "2026-12-07T16:58:29Z",
     "text_extraction_latest_update": "2026-07-22T00:41:51.837346Z"
   }
 }

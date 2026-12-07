@@ -369,12 +369,9 @@
     {
       "description": "Conference report adopted",
       "date": "2025-05-08",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:58:23Z"
-      }
+      "related_entities": []
     },
     {
       "description": "Roll call Yeas-98  Nays-0",

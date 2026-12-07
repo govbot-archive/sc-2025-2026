@@ -80,7 +80,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Kirby, Alexander, Reese, Williams, Clyburn, Hosey, Rivers, Henderson-Myers, J.L.Johnson, McDaniel, King, J.Moore",
+      "description": "Member(s) request name added as sponsor: Kirby, Alexander, Reese, Williams, Clyburn, Hosey, Rivers, Henderson-Myers, J.L. Johnson, McDaniel, King, J. Moore",
       "date": "2025-02-12",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -260,11 +260,11 @@
       "organization_id": null
     },
     {
-      "name": "J.L. Johnson",
+      "name": "J.L.\u00a0Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.L. Johnson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.L.\\u00a0Johnson\"}",
       "organization_id": null
     },
     {
@@ -284,11 +284,11 @@
       "organization_id": null
     },
     {
-      "name": "J. Moore",
+      "name": "J.\u00a0Moore",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J. Moore\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.\\u00a0Moore\"}",
       "organization_id": null
     },
     {
@@ -385,7 +385,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:26Z",
+    "logs_latest_update": "2026-12-07T16:58:30Z",
     "text_extraction_latest_update": "2026-07-22T01:07:16.526426Z"
   }
 }

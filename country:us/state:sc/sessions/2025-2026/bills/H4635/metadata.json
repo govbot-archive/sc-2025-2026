@@ -277,12 +277,9 @@
     {
       "description": "Conference report received and adopted",
       "date": "2026-06-25",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:58:21Z"
-      }
+      "related_entities": []
     },
     {
       "description": "Roll call Yeas-103  Nays-0",
@@ -359,11 +356,11 @@
   ],
   "sponsorships": [
     {
-      "name": "B. Newton",
+      "name": "B.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.\\u00a0Newton\"}",
       "organization_id": null
     }
   ],

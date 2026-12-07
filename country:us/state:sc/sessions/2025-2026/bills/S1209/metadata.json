@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "S 1209",
-  "title": "Gallo",
+  "title": "Oconee County Habitat for Humanity",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "resolution"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "description",
-      "abstract": "A SENATE RESOLUTION TO HONOR E. & J. GALLO WINERY FOR EMPLOYING HUNDREDS OF SOUTH CAROLINIANS AND TO CONGRATULATE THEM FOR BRINGING GREAT PRIDE TO THE STATE OF SOUTH CAROLINA."
+      "abstract": "A SENATE RESOLUTION TO CONGRATULATE OCONEE COUNTY HABITAT FOR HUMANITY UPON THE OCCASION OF ITS FORTIETH ANNIVERSARY AND TO COMMEND THE ORGANIZATION FOR ITS MANY YEARS OF DEDICATED SERVICE TO THE OCONEE COMMUNITY AND THE PEOPLE AND THE STATE OF SOUTH CAROLINA."
     }
   ],
   "other_titles": [],
@@ -22,7 +22,7 @@
   "actions": [
     {
       "description": "Introduced and adopted",
-      "date": "2024-03-26",
+      "date": "2026-06-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction",
@@ -30,27 +30,27 @@
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:58:21Z"
+        "log_file_created": "2026-12-07T16:58:30Z"
       }
     }
   ],
   "sponsorships": [
     {
-      "name": "Fanning",
+      "name": "Alexander",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Fanning\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Alexander\"}",
       "organization_id": null
     }
   ],
   "related_bills": [],
   "versions": [
     {
-      "note": "03/26/2024",
+      "note": "06/25/2026",
       "links": [
         {
-          "url": "https://www.scstatehouse.gov/sess125_2023-2024/prever/1209_20240326.htm",
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/1209_20260625.htm",
           "media_type": "text/html"
         }
       ],
@@ -61,11 +61,11 @@
       "note": "Filed",
       "links": [
         {
-          "url": "https://www.scstatehouse.gov/sess125_2023-2024/bills/1209.htm",
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/1209.htm",
           "media_type": "text/html"
         },
         {
-          "url": "https://www.scstatehouse.gov/sess125_2023-2024/bills/1209.docx",
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/1209.docx",
           "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
         }
       ],
@@ -77,7 +77,7 @@
   "citations": [],
   "sources": [
     {
-      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1209&session=125&summary=B",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1209&session=126&summary=B",
       "note": ""
     }
   ],
@@ -89,7 +89,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:21Z",
+    "logs_latest_update": "2026-12-07T16:58:30Z",
     "text_extraction_latest_update": "2026-07-22T06:35:32.807695Z"
   }
 }

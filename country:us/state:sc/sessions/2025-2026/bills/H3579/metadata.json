@@ -70,7 +70,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: W.Newton",
+      "description": "Member(s) request name added as sponsor: W. Newton",
       "date": "2025-01-28",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -92,11 +92,11 @@
   ],
   "sponsorships": [
     {
-      "name": "M.M. Smith",
+      "name": "M.M.\u00a0Smith",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M. Smith\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M.\\u00a0Smith\"}",
       "organization_id": null
     },
     {
@@ -116,11 +116,11 @@
       "organization_id": null
     },
     {
-      "name": "W. Newton",
+      "name": "W.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
@@ -177,7 +177,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:24Z",
+    "logs_latest_update": "2026-12-07T16:58:28Z",
     "text_extraction_latest_update": "2026-07-22T00:28:18.302764Z"
   }
 }

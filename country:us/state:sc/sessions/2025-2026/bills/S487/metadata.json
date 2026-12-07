@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "S 487",
-  "title": "A JOINT RESOLUTION TO APPROVE REGULATIONS OF THE DEPARTMENT OF NATURAL RESOURCES, RELATING TO DEER PROCESSORS AND DONATED DEER PROCESSING FEE RECOVERY, DESIGNATED AS",
+  "title": "Department of Natural Resources - JR to Approve Regulation Document No. 5330",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "joint resolution"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "description",
-      "abstract": ", PURSUANT TO THE PROVISIONS OF ARTICLE 1, CHAPTER 23, TITLE 1 OF THE SOUTH CAROLINA CODE OF LAWS."
+      "abstract": "A JOINT RESOLUTION TO APPROVE REGULATIONS OF THE DEPARTMENT OF NATURAL RESOURCES, RELATING TO DEER PROCESSORS AND DONATED DEER PROCESSING FEE RECOVERY, DESIGNATED AS REGULATION DOCUMENT NUMBER 5330, PURSUANT TO THE PROVISIONS OF ARTICLE 1, CHAPTER 23, TITLE 1 OF THE SOUTH CAROLINA CODE OF LAWS."
     }
   ],
   "other_titles": [],
@@ -82,7 +82,7 @@
       }
     },
     {
-      "description": "Referred to Committee on Regulations, Admin. Proc., AI and Cybersecurity",
+      "description": "Referred to Committee on Regulations and Administrative Procedures",
       "date": "2025-04-03",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -160,7 +160,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:23Z",
+    "logs_latest_update": "2026-12-07T16:58:28Z",
     "text_extraction_latest_update": "2026-07-22T01:00:02.893569Z"
   }
 }

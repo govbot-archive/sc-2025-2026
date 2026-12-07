@@ -1,16 +1,16 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "S 1204",
-  "title": "George Vereen Road Naming",
+  "title": "Flat Creek Baptist Church",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
-    "concurrent resolution"
+    "resolution"
   ],
   "subject": [],
   "abstracts": [
     {
       "note": "description",
-      "abstract": "A CONCURRENT RESOLUTION TO REQUEST THAT THE DEPARTMENT OF TRANSPORTATION NAME THE PORTION OF HIGHWAY 17 BETWEEN MAIN STREET AND STARWATCH DRIVE IN HORRY COUNTY \"GEORGE RAYFORD VEREEN HIGHWAY\" AND ERECT APPROPRIATE MARKERS OR SIGNS AT THIS LOCATION CONTAINING THE DESIGNATION."
+      "abstract": "A SENATE RESOLUTION TO CONGRATULATE FLAT CREEK BAPTIST CHURCH UPON THE OCCASION OF ITS TWO HUNDRED FIFTIETH ANNIVERSARY AND TO COMMEND THE CHURCH FOR ITS TWO AND A HALF CENTURIES OF DEDICATED SERVICE TO THE LANCASTER COMMUNITY AND THE PEOPLE AND THE STATE OF SOUTH CAROLINA."
     }
   ],
   "other_titles": [],
@@ -21,47 +21,36 @@
   ],
   "actions": [
     {
-      "description": "Introduced",
-      "date": "2024-03-26",
+      "description": "Introduced and adopted",
+      "date": "2026-06-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
-        "introduction"
+        "introduction",
+        "passage"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:58:21Z"
-      }
-    },
-    {
-      "description": "Referred to Committee on Transportation",
-      "date": "2024-03-26",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:58:21Z"
+        "log_file_created": "2026-12-07T16:58:29Z"
       }
     }
   ],
   "sponsorships": [
     {
-      "name": "Hembree",
+      "name": "Blackmon",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Hembree\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Blackmon\"}",
       "organization_id": null
     }
   ],
   "related_bills": [],
   "versions": [
     {
-      "note": "03/26/2024",
+      "note": "06/25/2026",
       "links": [
         {
-          "url": "https://www.scstatehouse.gov/sess125_2023-2024/prever/1204_20240326.htm",
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/1204_20260625.htm",
           "media_type": "text/html"
         }
       ],
@@ -72,11 +61,11 @@
       "note": "Filed",
       "links": [
         {
-          "url": "https://www.scstatehouse.gov/sess125_2023-2024/bills/1204.htm",
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/1204.htm",
           "media_type": "text/html"
         },
         {
-          "url": "https://www.scstatehouse.gov/sess125_2023-2024/bills/1204.docx",
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/1204.docx",
           "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
         }
       ],
@@ -88,7 +77,7 @@
   "citations": [],
   "sources": [
     {
-      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1204&session=125&summary=B",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1204&session=126&summary=B",
       "note": ""
     }
   ],
@@ -100,7 +89,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:21Z",
+    "logs_latest_update": "2026-12-07T16:58:29Z",
     "text_extraction_latest_update": "2026-07-22T00:04:49.519785Z"
   }
 }

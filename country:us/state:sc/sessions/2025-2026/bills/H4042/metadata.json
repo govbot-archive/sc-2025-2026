@@ -56,7 +56,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: D.Mitchell",
+      "description": "Member(s) request name added as sponsor: D. Mitchell",
       "date": "2026-02-04",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -66,7 +66,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Sessions, Chapman, Brewer, Lawson, Oremus, Hartz, Vaughan, Pedalino, Teeple, Landing, Rankin, Schuessler, Ligon, Long, Sanders, Ford, T.Moore",
+      "description": "Member(s) request name added as sponsor: Sessions, Chapman, Brewer, Lawson, Oremus, Hartz, Vaughan, Pedalino, Teeple, Landing, Rankin, Schuessler, Ligon, Long, Sanders, Ford, T. Moore",
       "date": "2026-03-24",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -118,13 +118,13 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Taylor",
+      "description": "Member(s) request name added as sponsor: Taylor, Hixon",
       "date": "2026-04-01",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:58:26Z"
+        "log_file_created": "2026-12-07T16:58:30Z"
       }
     },
     {
@@ -138,17 +138,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Hixon",
-      "date": "2026-04-01",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:58:26Z"
-      }
-    },
-    {
-      "description": "Member(s) request name added as sponsor: M.M.Smith",
+      "description": "Member(s) request name added as sponsor: M.M. Smith",
       "date": "2026-04-22",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -499,11 +489,11 @@
       "organization_id": null
     },
     {
-      "name": "D. Mitchell",
+      "name": "D.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"D. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"D.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {
@@ -635,11 +625,11 @@
       "organization_id": null
     },
     {
-      "name": "T. Moore",
+      "name": "T.\u00a0Moore",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"T. Moore\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"T.\\u00a0Moore\"}",
       "organization_id": null
     },
     {
@@ -683,11 +673,11 @@
       "organization_id": null
     },
     {
-      "name": "M.M. Smith",
+      "name": "M.M.\u00a0Smith",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M. Smith\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M.\\u00a0Smith\"}",
       "organization_id": null
     },
     {
@@ -807,7 +797,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:26Z",
+    "logs_latest_update": "2026-12-07T16:58:30Z",
     "text_extraction_latest_update": "2026-07-21T23:46:00.284322Z"
   }
 }

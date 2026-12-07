@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "S 470",
-  "title": "A JOINT RESOLUTION TO APPROVE REGULATIONS OF THE DEPARTMENT OF NATURAL RESOURCES, RELATING TO WILDLIFE MANAGEMENT AREA REGULATIONS; TURKEY HUNTING RULES AND SEASON; AND BEAR HUNTING RULES AND SEASONS, DESIGNATED AS",
+  "title": "JR to Approve Reg. Doc. No. 5332",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "joint resolution"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "description",
-      "abstract": ", PURSUANT TO THE PROVISIONS OF ARTICLE 1, CHAPTER 23, TITLE 1 OF THE SOUTH CAROLINA CODE OF LAWS."
+      "abstract": "A JOINT RESOLUTION TO APPROVE REGULATIONS OF THE DEPARTMENT OF NATURAL RESOURCES, RELATING TO WILDLIFE MANAGEMENT AREA REGULATIONS; TURKEY HUNTING RULES AND SEASON; AND BEAR HUNTING RULES AND SEASONS, DESIGNATED AS REGULATION DOCUMENT NUMBER 5332, PURSUANT TO THE PROVISIONS OF ARTICLE 1, CHAPTER 23, TITLE 1 OF THE SOUTH CAROLINA CODE OF LAWS."
     }
   ],
   "other_titles": [],
@@ -92,7 +92,7 @@
       }
     },
     {
-      "description": "Referred to Committee on Regulations, Admin. Proc., AI and Cybersecurity",
+      "description": "Referred to Committee on Regulations and Administrative Procedures",
       "date": "2025-04-09",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -170,7 +170,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:22Z",
+    "logs_latest_update": "2026-12-07T16:58:29Z",
     "text_extraction_latest_update": "2026-07-22T00:42:56.724569Z"
   }
 }

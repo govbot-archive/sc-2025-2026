@@ -80,7 +80,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Schuessler, J.E.Johnson",
+      "description": "Member(s) request name added as sponsor: Schuessler, J.E. Johnson",
       "date": "2025-04-02",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -100,7 +100,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: M.M.Smith, Davis",
+      "description": "Member(s) request name added as sponsor: M.M. Smith, Davis",
       "date": "2025-04-23",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -162,11 +162,11 @@
       "organization_id": null
     },
     {
-      "name": "W. Newton",
+      "name": "W.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
@@ -186,11 +186,11 @@
       "organization_id": null
     },
     {
-      "name": "J.E. Johnson",
+      "name": "J.E.\u00a0Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.E. Johnson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.E.\\u00a0Johnson\"}",
       "organization_id": null
     },
     {
@@ -202,11 +202,11 @@
       "organization_id": null
     },
     {
-      "name": "M.M. Smith",
+      "name": "M.M.\u00a0Smith",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M. Smith\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M.\\u00a0Smith\"}",
       "organization_id": null
     },
     {
@@ -279,7 +279,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:27Z",
+    "logs_latest_update": "2026-12-07T16:58:29Z",
     "text_extraction_latest_update": "2026-07-21T21:24:07.166939Z"
   }
 }

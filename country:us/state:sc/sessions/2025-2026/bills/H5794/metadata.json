@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "description",
-      "abstract": "A Bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 12-6-3380, RELATING TO THE INCOME TAX CREDIT FOR CHILD AND DEPENDENT CARE EXPENSES, SO AS TO MAKE THE CREDIT REFUNDABLE AND TO DELETE A PROVISION THAT OTHERWISE REDUCES THE AMOUNT OF THE CREDIT."
+      "abstract": "A BILL TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 12-6-3380, RELATING TO THE INCOME TAX CREDIT FOR CHILD AND DEPENDENT CARE EXPENSES, SO AS TO MAKE THE CREDIT REFUNDABLE AND TO DELETE A PROVISION THAT OTHERWISE REDUCES THE AMOUNT OF THE CREDIT."
     }
   ],
   "other_titles": [],
@@ -48,16 +48,27 @@
   ],
   "sponsorships": [
     {
-      "name": "J.L. Johnson",
+      "name": "J.L.\u00a0Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.L. Johnson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.L.\\u00a0Johnson\"}",
       "organization_id": null
     }
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "08/13/2026",
+      "links": [
+        {
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/5794_20260813.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Filed",
       "links": [

@@ -90,7 +90,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: D.Mitchell, Cromer",
+      "description": "Member(s) request name added as sponsor: D. Mitchell, Cromer",
       "date": "2026-02-04",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -134,11 +134,11 @@
       "organization_id": null
     },
     {
-      "name": "D. Mitchell",
+      "name": "D.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"D. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"D.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {
@@ -195,7 +195,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:25Z",
+    "logs_latest_update": "2026-12-07T16:58:29Z",
     "text_extraction_latest_update": "2026-07-21T23:29:17.267064Z"
   }
 }

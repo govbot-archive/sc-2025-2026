@@ -66,11 +66,11 @@
       "organization_id": null
     },
     {
-      "name": "D. Mitchell",
+      "name": "D.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"D. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"D.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {

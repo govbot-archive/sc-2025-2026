@@ -80,7 +80,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: T.Moore, Chapman, Lawson, Brewer, Ford, Pedalino, Ligon, Robbins",
+      "description": "Member(s) request name added as sponsor: T. Moore, Chapman, Lawson, Brewer, Ford, Pedalino, Ligon, Robbins",
       "date": "2026-01-22",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -142,7 +142,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: W.Newton, Hewitt, Calhoon, Gibson",
+      "description": "Member(s) request name added as sponsor: W. Newton, Hewitt, Calhoon, Gibson",
       "date": "2026-03-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -415,11 +415,11 @@
       "organization_id": null
     },
     {
-      "name": "T. Moore",
+      "name": "T.\u00a0Moore",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"T. Moore\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"T.\\u00a0Moore\"}",
       "organization_id": null
     },
     {
@@ -519,11 +519,11 @@
       "organization_id": null
     },
     {
-      "name": "W. Newton",
+      "name": "W.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
@@ -673,7 +673,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:27Z",
+    "logs_latest_update": "2026-12-07T16:58:29Z",
     "text_extraction_latest_update": "2026-07-21T23:37:00.152740Z"
   }
 }

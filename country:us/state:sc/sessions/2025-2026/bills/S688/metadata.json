@@ -317,12 +317,9 @@
     {
       "description": "Conference report received and adopted",
       "date": "2026-05-14",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:58:20Z"
-      }
+      "related_entities": []
     },
     {
       "description": "Roll call Yeas-107  Nays-0",

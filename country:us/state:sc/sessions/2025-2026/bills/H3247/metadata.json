@@ -102,7 +102,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Hixon, Yow, C.Mitchell, Ligon",
+      "description": "Member(s) request name added as sponsor: Hixon, Yow, Mitchell, Ligon",
       "date": "2025-02-12",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -394,11 +394,11 @@
       "organization_id": null
     },
     {
-      "name": "C. Mitchell",
+      "name": "C.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {

@@ -70,7 +70,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Davis, M.M.Smith",
+      "description": "Member(s) request name added as sponsor: Davis, M.M. Smith",
       "date": "2025-01-15",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -102,7 +102,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Yow, C.Mitchell",
+      "description": "Member(s) request name added as sponsor: Yow, C. Mitchell",
       "date": "2025-02-13",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -280,11 +280,11 @@
       "organization_id": null
     },
     {
-      "name": "M.M. Smith",
+      "name": "M.M.\u00a0Smith",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M. Smith\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M.\\u00a0Smith\"}",
       "organization_id": null
     },
     {
@@ -336,11 +336,11 @@
       "organization_id": null
     },
     {
-      "name": "C. Mitchell",
+      "name": "C.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {
@@ -495,7 +495,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:25Z",
+    "logs_latest_update": "2026-12-07T16:58:29Z",
     "text_extraction_latest_update": "2026-07-22T02:28:25.186004Z"
   }
 }

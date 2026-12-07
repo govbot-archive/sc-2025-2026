@@ -46,7 +46,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Yow, Rankin, Gilliam, McCabe, C.Mitchell, Wickensimer",
+      "description": "Member(s) request name added as sponsor: Yow, Rankin, Gilliam, McCabe, C. Mitchell, Wickensimer",
       "date": "2025-03-10",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -240,11 +240,11 @@
       "organization_id": null
     },
     {
-      "name": "C. Mitchell",
+      "name": "C.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {
@@ -325,7 +325,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:27Z",
+    "logs_latest_update": "2026-12-07T16:58:28Z",
     "text_extraction_latest_update": "2026-07-21T21:39:53.728024Z"
   }
 }

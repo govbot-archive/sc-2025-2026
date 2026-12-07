@@ -383,11 +383,11 @@
       "organization_id": null
     },
     {
-      "name": "D. Mitchell",
+      "name": "D.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"D. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"D.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {
@@ -407,11 +407,11 @@
       "organization_id": null
     },
     {
-      "name": "T. Moore",
+      "name": "T.\u00a0Moore",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"T. Moore\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"T.\\u00a0Moore\"}",
       "organization_id": null
     },
     {
@@ -519,11 +519,11 @@
       "organization_id": null
     },
     {
-      "name": "W. Newton",
+      "name": "W.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
@@ -535,11 +535,11 @@
       "organization_id": null
     },
     {
-      "name": "B. Newton",
+      "name": "B.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
@@ -575,11 +575,11 @@
       "organization_id": null
     },
     {
-      "name": "J.E. Johnson",
+      "name": "J.E.\u00a0Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.E. Johnson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.E.\\u00a0Johnson\"}",
       "organization_id": null
     },
     {
@@ -607,11 +607,11 @@
       "organization_id": null
     },
     {
-      "name": "G.M. Smith",
+      "name": "G.M.\u00a0Smith",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"G.M. Smith\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"G.M.\\u00a0Smith\"}",
       "organization_id": null
     },
     {

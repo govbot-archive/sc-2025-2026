@@ -159,7 +159,7 @@
       }
     },
     {
-      "description": "Act No. 265",
+      "description": "Act No. 267",
       "date": "2026-08-19",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
@@ -171,11 +171,11 @@
   ],
   "sponsorships": [
     {
-      "name": "W. Newton",
+      "name": "W.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W.\\u00a0Newton\"}",
       "organization_id": null
     }
   ],

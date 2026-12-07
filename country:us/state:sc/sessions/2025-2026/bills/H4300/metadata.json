@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "description",
-      "abstract": "AN ACT TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 9-8-50, RELATING TO SERVICE CREDIT IN THE RETIREMENT SYSTEM FOR JUDGES AND SOLICITORS, SO AS TO RESTATE THE SECTION; AND BY AMENDING SECTION 9-8-60, RELATING TO THE RETIREMENT SYSTEM FOR JUDGES' AND SOLICITORS' ALLOWANCES, SO AS TO CHANGE THE RETIREMENT AGE OF JUDGES FROM SEVENTY-TWO TO SEVENTY-FOUR. - RATIFIED TITLE"
+      "abstract": "AN ACT TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 9-8-50, RELATING TO SERVICE CREDIT IN THE RETIREMENT SYSTEM FOR JUDGES AND SOLICITORS, SO AS TO RESTATE THE SECTION; AND BY AMENDING SECTION 9-8-60, RELATING TO THE RETIREMENT SYSTEM FOR JUDGES' AND SOLICITORS' ALLOWANCES, SO AS TO CHANGE THE RETIREMENT AGE OF JUDGES FROM SEVENTY-TWO TO SEVENTY-FOUR.. - RATIFIED TITLE"
     }
   ],
   "other_titles": [],
@@ -46,7 +46,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Yow, C.Mitchell",
+      "description": "Member(s) request name added as sponsor: Yow, C. Mitchell",
       "date": "2025-04-08",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -285,11 +285,11 @@
       "organization_id": null
     },
     {
-      "name": "W. Newton",
+      "name": "W.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
@@ -301,11 +301,11 @@
       "organization_id": null
     },
     {
-      "name": "C. Mitchell",
+      "name": "C.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {
@@ -395,7 +395,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-15T05:15:53Z",
+    "logs_latest_update": "2026-12-07T16:58:30Z",
     "text_extraction_latest_update": "2026-08-15T05:16:48.665141Z"
   }
 }

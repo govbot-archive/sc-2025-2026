@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "H 5638",
-  "title": "A JOINT RESOLUTION TO APPROVE REGULATIONS OF THE STATE COMMISSION ON HIGHER EDUCATION, RELATING TO DETERMINATION OF RATES OF TUITION AND FEES, DESIGNATED AS",
+  "title": "State Commission on Higher Education - JR to Approve Regulation Document No. 5443",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "joint resolution"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "description",
-      "abstract": ", PURSUANT TO THE PROVISIONS OF ARTICLE 1, CHAPTER 23, TITLE 1 OF THE SOUTH CAROLINA CODE OF LAWS."
+      "abstract": "A JOINT RESOLUTION TO APPROVE REGULATIONS OF THE STATE COMMISSION ON HIGHER EDUCATION, RELATING TO DETERMINATION OF RATES OF TUITION AND FEES, DESIGNATED AS REGULATION DOCUMENT NUMBER 5443, PURSUANT TO THE PROVISIONS OF ARTICLE 1, CHAPTER 23, TITLE 1 OF THE SOUTH CAROLINA CODE OF LAWS."
     }
   ],
   "other_titles": [],
@@ -54,7 +54,7 @@
       }
     },
     {
-      "description": "Recommitted to Committee on Regulations, Admin. Proc., AI and Cybersecurity",
+      "description": "Recommitted to Committee on Regulations and Administrative Procedures",
       "date": "2026-05-07",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -132,7 +132,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:26Z",
+    "logs_latest_update": "2026-12-07T16:58:30Z",
     "text_extraction_latest_update": "2026-07-21T22:41:52.390358Z"
   }
 }

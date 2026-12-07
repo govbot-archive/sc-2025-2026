@@ -76,7 +76,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: J.Moore, Bustos, Landing",
+      "description": "Member(s) request name added as sponsor: J. Moore, Bustos, Landing",
       "date": "2025-04-01",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -86,7 +86,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: C.Mitchell",
+      "description": "Member(s) request name added as sponsor: C. Mitchell",
       "date": "2026-01-28",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -108,27 +108,17 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Williams, Rivers, Waters",
+      "description": "Member(s) request name added as sponsor: Williams, Rivers, Waters, Grant",
       "date": "2026-02-05",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:58:25Z"
+        "log_file_created": "2026-12-07T16:58:30Z"
       }
     },
     {
       "description": "Requests for debate-Rep(s). Frank, Pace, Edgerton, Magnuson, Beach, Harris, White, Kilmartin, Terribile, Morgan, Duncan, Gibson, Ford, Robbins, Rankin",
-      "date": "2026-02-05",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:58:25Z"
-      }
-    },
-    {
-      "description": "Member(s) request name added as sponsor: Grant",
       "date": "2026-02-05",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -216,11 +206,11 @@
       "organization_id": null
     },
     {
-      "name": "W. Newton",
+      "name": "W.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
@@ -264,19 +254,19 @@
       "organization_id": null
     },
     {
-      "name": "J. Moore",
+      "name": "J.\u00a0Moore",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J. Moore\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.\\u00a0Moore\"}",
       "organization_id": null
     },
     {
-      "name": "C. Mitchell",
+      "name": "C.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {
@@ -379,7 +369,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:25Z",
+    "logs_latest_update": "2026-12-07T16:58:30Z",
     "text_extraction_latest_update": "2026-07-22T00:32:53.134584Z"
   }
 }

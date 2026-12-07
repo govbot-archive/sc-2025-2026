@@ -66,7 +66,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: B.Newton, Ballentine",
+      "description": "Member(s) request name added as sponsor: B. Newton, Ballentine",
       "date": "2025-02-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -76,7 +76,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: M.M.Smith",
+      "description": "Member(s) request name added as sponsor: M.M. Smith",
       "date": "2026-02-12",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -96,7 +96,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: W.Newton, Herbkersman, Erickson, Bradley",
+      "description": "Member(s) request name added as sponsor: W. Newton, Herbkersman, Erickson, Bradley",
       "date": "2026-03-10",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -164,11 +164,11 @@
       "organization_id": null
     },
     {
-      "name": "B. Newton",
+      "name": "B.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
@@ -188,11 +188,11 @@
       "organization_id": null
     },
     {
-      "name": "M.M. Smith",
+      "name": "M.M.\u00a0Smith",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M. Smith\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M.\\u00a0Smith\"}",
       "organization_id": null
     },
     {
@@ -204,11 +204,11 @@
       "organization_id": null
     },
     {
-      "name": "W. Newton",
+      "name": "W.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
@@ -281,7 +281,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:23Z",
+    "logs_latest_update": "2026-12-07T16:58:30Z",
     "text_extraction_latest_update": "2026-07-22T00:39:08.355653Z"
   }
 }

@@ -1,0 +1,86 @@
+{
+  "id": "ocd-jurisdiction/country:us/state:sc/government",
+  "name": "South Carolina",
+  "url": "http://www.scstatehouse.gov/",
+  "division_id": "ocd-division/country:us/state:sc",
+  "classification": "state",
+  "legislative_sessions": [
+    {
+      "_scraped_name": "119 - (2011-2012)",
+      "classification": "primary",
+      "identifier": "119",
+      "name": "2011-2012 Regular Session",
+      "start_date": "2011-01-11",
+      "end_date": "2012-06-02"
+    },
+    {
+      "_scraped_name": "120 - (2013-2014)",
+      "classification": "primary",
+      "identifier": "2013-2014",
+      "name": "2013-2014 Regular Session",
+      "start_date": "2013-01-08",
+      "end_date": "2014-06-06"
+    },
+    {
+      "_scraped_name": "121 - (2015-2016)",
+      "classification": "primary",
+      "identifier": "2015-2016",
+      "name": "2015-2016 Regular Session",
+      "start_date": "2015-01-13",
+      "end_date": "2016-06-02"
+    },
+    {
+      "_scraped_name": "122 - (2017-2018)",
+      "classification": "primary",
+      "identifier": "2017-2018",
+      "name": "2017-2018 Regular Session",
+      "start_date": "2017-01-10",
+      "end_date": "2018-05-10"
+    },
+    {
+      "_scraped_name": "123 - (2019-2020)",
+      "classification": "primary",
+      "identifier": "2019-2020",
+      "name": "2019-2020 Regular Session",
+      "start_date": "2019-01-08",
+      "end_date": "2020-06-25"
+    },
+    {
+      "_scraped_name": "124 - (2021-2022)",
+      "classification": "primary",
+      "identifier": "2021-2022",
+      "name": "2021-2022 Regular Session",
+      "start_date": "2021-01-12",
+      "end_date": "2022-05-12",
+      "active": false
+    },
+    {
+      "_scraped_name": "125 - (2023-2024)",
+      "classification": "primary",
+      "identifier": "2023-2024",
+      "name": "2023-2024 Regular Session",
+      "start_date": "2023-01-10",
+      "end_date": "2024-05-09",
+      "active": false
+    },
+    {
+      "_scraped_name": "126 - (2025-2026)",
+      "classification": "primary",
+      "identifier": "2025-2026",
+      "name": "2025-2026 Regular Session",
+      "start_date": "2025-01-14",
+      "end_date": "2026-11-08",
+      "active": true
+    },
+    {
+      "_scraped_name": "127 - (2027-2028)",
+      "classification": "primary",
+      "identifier": "2027-2028",
+      "name": "2027-2028 Regular Session",
+      "start_date": "2027-01-12",
+      "end_date": "2027-05-13",
+      "active": false
+    }
+  ],
+  "extras": {}
+}

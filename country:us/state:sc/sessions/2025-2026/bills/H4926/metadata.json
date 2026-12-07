@@ -46,7 +46,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Magnuson, Edgerton, White, Kilmartin, Gilreath, Cromer, Frank, Beach, D.Mitchell, Willis",
+      "description": "Member(s) request name added as sponsor: Magnuson, Edgerton, White, Kilmartin, Gilreath, Cromer, Frank, Beach, D. Mitchell, Willis",
       "date": "2026-01-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -130,11 +130,11 @@
       "organization_id": null
     },
     {
-      "name": "D. Mitchell",
+      "name": "D.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"D. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"D.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {
@@ -191,7 +191,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:21Z",
+    "logs_latest_update": "2026-12-07T16:58:30Z",
     "text_extraction_latest_update": "2026-07-22T00:59:57.226865Z"
   }
 }

@@ -82,7 +82,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: J.Moore",
+      "description": "Member(s) request name added as sponsor: J. Moore",
       "date": "2025-05-06",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -323,11 +323,11 @@
       "organization_id": null
     },
     {
-      "name": "J. Moore",
+      "name": "J.\u00a0Moore",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J. Moore\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.\\u00a0Moore\"}",
       "organization_id": null
     }
   ],
@@ -420,7 +420,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:27Z",
+    "logs_latest_update": "2026-12-07T16:58:28Z",
     "text_extraction_latest_update": "2026-07-22T00:10:30.695151Z"
   }
 }

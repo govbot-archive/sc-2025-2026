@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "S 469",
-  "title": "A JOINT RESOLUTION TO APPROVE REGULATIONS OF THE DEPARTMENT OF NATURAL RESOURCES, RELATING TO ELECTRONIC HARVEST REPORTING OF BIG GAME - SC GAME CHECK, DESIGNATED AS",
+  "title": "Department of Natural Resources - JR to Approve Regulation Document No. 5331",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "joint resolution"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "description",
-      "abstract": ", PURSUANT TO THE PROVISIONS OF ARTICLE 1, CHAPTER 23, TITLE 1 OF THE SOUTH CAROLINA CODE OF LAWS."
+      "abstract": "A JOINT RESOLUTION TO APPROVE REGULATIONS OF THE DEPARTMENT OF NATURAL RESOURCES, RELATING TO ELECTRONIC HARVEST REPORTING OF BIG GAME - SC GAME CHECK, DESIGNATED AS REGULATION DOCUMENT NUMBER 5331, PURSUANT TO THE PROVISIONS OF ARTICLE 1, CHAPTER 23, TITLE 1 OF THE SOUTH CAROLINA CODE OF LAWS."
     }
   ],
   "other_titles": [],
@@ -92,7 +92,7 @@
       }
     },
     {
-      "description": "Referred to Committee on Regulations, Admin. Proc., AI and Cybersecurity",
+      "description": "Referred to Committee on Regulations and Administrative Procedures",
       "date": "2025-04-09",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -170,7 +170,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:26Z",
+    "logs_latest_update": "2026-12-07T16:58:29Z",
     "text_extraction_latest_update": "2026-07-22T00:49:16.719335Z"
   }
 }

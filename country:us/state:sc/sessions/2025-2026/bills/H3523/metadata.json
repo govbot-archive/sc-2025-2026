@@ -102,27 +102,17 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Yow, Weeks",
+      "description": "Member(s) request name added as sponsor: Yow, Weeks, Erickson, Bradley, Hager, Whitmire",
       "date": "2025-02-12",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:58:23Z"
+        "log_file_created": "2026-12-07T16:58:28Z"
       }
     },
     {
       "description": "Debate adjourned until Thur., 2-13-25",
-      "date": "2025-02-12",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:58:23Z"
-      }
-    },
-    {
-      "description": "Member(s) request name added as sponsor: Erickson, Bradley, Hager, Whitmire",
       "date": "2025-02-12",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -330,19 +320,19 @@
   ],
   "sponsorships": [
     {
-      "name": "J.E. Johnson",
+      "name": "J.E.\u00a0Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.E. Johnson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.E.\\u00a0Johnson\"}",
       "organization_id": null
     },
     {
-      "name": "W. Newton",
+      "name": "W.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
@@ -354,11 +344,11 @@
       "organization_id": null
     },
     {
-      "name": "C. Mitchell",
+      "name": "C.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {
@@ -579,7 +569,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:23Z",
+    "logs_latest_update": "2026-12-07T16:58:28Z",
     "text_extraction_latest_update": "2026-07-21T23:39:34.453514Z"
   }
 }

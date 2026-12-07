@@ -80,7 +80,7 @@
       }
     },
     {
-      "description": "Member(s) request name removed as sponsor: W.Newton",
+      "description": "Member(s) request name removed as sponsor: W. Newton",
       "date": "2025-02-12",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -185,7 +185,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:27Z",
+    "logs_latest_update": "2026-12-07T16:58:30Z",
     "text_extraction_latest_update": "2026-07-21T22:36:00.421692Z"
   }
 }

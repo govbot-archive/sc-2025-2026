@@ -131,11 +131,11 @@
       "organization_id": null
     },
     {
-      "name": "J.E. Johnson",
+      "name": "J.E.\u00a0Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.E. Johnson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.E.\\u00a0Johnson\"}",
       "organization_id": null
     },
     {

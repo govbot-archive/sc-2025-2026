@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "S 363",
-  "title": "A JOINT RESOLUTION TO APPROVE REGULATIONS OF THE DEPARTMENT OF NATURAL RESOURCES, RELATING TO ADDITIONAL REGULATIONS APPLICABLE TO SPECIFIC PROPERTIES, DESIGNATED AS",
+  "title": "Department of Natural Resources - JR to Approve Regulation Document No. 5329",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "joint resolution"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "description",
-      "abstract": ", PURSUANT TO THE PROVISIONS OF ARTICLE 1, CHAPTER 23, TITLE 1 OF THE SOUTH CAROLINA CODE OF LAWS. - RATIFIED TITLE"
+      "abstract": "A JOINT RESOLUTION TO APPROVE REGULATIONS OF THE DEPARTMENT OF NATURAL RESOURCES, RELATING TO ADDITIONAL REGULATIONS APPLICABLE TO SPECIFIC PROPERTIES, DESIGNATED AS REGULATION DOCUMENT NUMBER 5329, PURSUANT TO THE PROVISIONS OF ARTICLE 1, CHAPTER 23, TITLE 1 OF THE SOUTH CAROLINA CODE OF LAWS. - RATIFIED TITLE"
     }
   ],
   "other_titles": [],
@@ -79,7 +79,7 @@
       }
     },
     {
-      "description": "Referred to Committee on Regulations, Admin. Proc., AI and Cybersecurity",
+      "description": "Referred to Committee on Regulations and Administrative Procedures",
       "date": "2025-02-25",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -91,7 +91,7 @@
       }
     },
     {
-      "description": "Recalled from Committee on Regulations, Admin. Proc., AI and Cybersecurity",
+      "description": "Recalled from Committee on Regulations and Administrative Procedures",
       "date": "2025-03-04",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -255,7 +255,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:21Z",
+    "logs_latest_update": "2026-12-07T16:58:29Z",
     "text_extraction_latest_update": "2026-07-22T00:20:42.144329Z"
   }
 }

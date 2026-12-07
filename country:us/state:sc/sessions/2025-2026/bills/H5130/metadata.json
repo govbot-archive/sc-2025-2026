@@ -46,7 +46,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Crawford, J.Moore, Guest",
+      "description": "Member(s) request name added as sponsor: Crawford, J. Moore, Guest",
       "date": "2026-03-09",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -58,11 +58,11 @@
   ],
   "sponsorships": [
     {
-      "name": "C. Mitchell",
+      "name": "C.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {
@@ -98,11 +98,11 @@
       "organization_id": null
     },
     {
-      "name": "J. Moore",
+      "name": "J.\u00a0Moore",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J. Moore\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.\\u00a0Moore\"}",
       "organization_id": null
     },
     {
@@ -159,7 +159,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:20Z",
+    "logs_latest_update": "2026-12-07T16:58:28Z",
     "text_extraction_latest_update": "2026-07-21T22:45:46.263036Z"
   }
 }

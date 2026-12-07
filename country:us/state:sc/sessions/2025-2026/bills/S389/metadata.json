@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "S 389",
-  "title": "A JOINT RESOLUTION TO APPROVE REGULATIONS OF THE STATE COMMISSION ON HIGHER EDUCATION, RELATING TO LIFE SCHOLARSHIP AND SCHOLARSHIP ENHANCEMENT, DESIGNATED AS",
+  "title": "State Commission on Higher Education - JR to Approve Regulation Document No. 5321",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "joint resolution"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "description",
-      "abstract": ", PURSUANT TO THE PROVISIONS OF ARTICLE 1, CHAPTER 23, TITLE 1 OF THE SOUTH CAROLINA CODE OF LAWS. - RATIFIED TITLE"
+      "abstract": "A JOINT RESOLUTION TO APPROVE REGULATIONS OF THE STATE COMMISSION ON HIGHER EDUCATION, RELATING TO LIFE SCHOLARSHIP AND SCHOLARSHIP ENHANCEMENT, DESIGNATED AS REGULATION DOCUMENT NUMBER 5321, PURSUANT TO THE PROVISIONS OF ARTICLE 1, CHAPTER 23, TITLE 1 OF THE SOUTH CAROLINA CODE OF LAWS. - RATIFIED TITLE"
     }
   ],
   "other_titles": [],
@@ -104,7 +104,7 @@
       }
     },
     {
-      "description": "Referred to Committee on Regulations, Admin. Proc., AI and Cybersecurity",
+      "description": "Referred to Committee on Regulations and Administrative Procedures",
       "date": "2025-04-03",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -116,7 +116,7 @@
       }
     },
     {
-      "description": "Committee report: Favorable Regulations, Admin. Proc., AI and Cybersecurity",
+      "description": "Committee report: Favorable Regulations and Administrative Procedures",
       "date": "2025-04-09",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -303,7 +303,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:26Z",
+    "logs_latest_update": "2026-12-07T16:58:28Z",
     "text_extraction_latest_update": "2026-07-21T22:22:31.091780Z"
   }
 }

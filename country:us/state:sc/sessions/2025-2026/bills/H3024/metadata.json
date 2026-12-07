@@ -70,7 +70,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Wickensimer, J.E.Johnson, Hewitt, Cobb-Hunter, Dillard, Bowers, Jones, Gilliard, Taylor",
+      "description": "Member(s) request name added as sponsor: Wickensimer, J.E. Johnson, Hewitt, Cobb-Hunter, Dillard, Bowers, Jones, Gilliard, Taylor",
       "date": "2026-03-04",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -80,7 +80,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Neese, J.L.Johnson",
+      "description": "Member(s) request name added as sponsor: Neese, J.L. Johnson",
       "date": "2026-03-10",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -92,11 +92,11 @@
   ],
   "sponsorships": [
     {
-      "name": "M.M. Smith",
+      "name": "M.M.\u00a0Smith",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M. Smith\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M.\\u00a0Smith\"}",
       "organization_id": null
     },
     {
@@ -132,11 +132,11 @@
       "organization_id": null
     },
     {
-      "name": "J.E. Johnson",
+      "name": "J.E.\u00a0Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.E. Johnson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.E.\\u00a0Johnson\"}",
       "organization_id": null
     },
     {
@@ -204,11 +204,11 @@
       "organization_id": null
     },
     {
-      "name": "J.L. Johnson",
+      "name": "J.L.\u00a0Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.L. Johnson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.L.\\u00a0Johnson\"}",
       "organization_id": null
     }
   ],
@@ -257,7 +257,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:26Z",
+    "logs_latest_update": "2026-12-07T16:58:29Z",
     "text_extraction_latest_update": "2026-07-22T01:23:06.943168Z"
   }
 }

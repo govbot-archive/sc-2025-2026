@@ -100,7 +100,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Lawson, Hager, Crawford, Bailey, Gagnon, Hartnett, McGinnis, M.M.Smith, Haddon, Neese, Teeple, Forrest, Willis, Rankin, Holman, McCravy, Gibson, Brittain, Guffey, Sessions, B.L.Cox",
+      "description": "Member(s) request name added as sponsor: Lawson, Hager, Crawford, Bailey, Gagnon, Hartnett, McGinnis, M.M. Smith, Haddon, Neese, Teeple, Forrest, Willis, Rankin, Holman, McCravy, Gibson, Brittain, Guffey, Sessions, Cox",
       "date": "2025-01-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -120,7 +120,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: T.Moore, Montgomery, Hardee, Wickensimer, Beach, White, Erickson, Bradley, C.Mitchell",
+      "description": "Member(s) request name added as sponsor: T. Moore, Montgomery, Hardee, Wickensimer, Beach, White, Erickson, Bradley, C. Mitchell",
       "date": "2025-02-04",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -140,7 +140,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: B.J.Cox, Guest",
+      "description": "Member(s) request name added as sponsor: B.J. Cox, Guest",
       "date": "2025-02-05",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -190,7 +190,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Wooten, J.E.Johnson",
+      "description": "Member(s) request name added as sponsor: Wooten, J.E. Johnson",
       "date": "2025-03-11",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -220,7 +220,7 @@
       }
     },
     {
-      "description": "Member(s) request name removed as sponsor: Hartnett, C.Mitchell, Oremus, Hartz, Whitmire, Duncan, Haddon",
+      "description": "Member(s) request name removed as sponsor: Hartnett, C. Mitchell, Oremus, Hartz, Whitmire, Duncan, Haddon",
       "date": "2026-01-20",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -230,7 +230,7 @@
       }
     },
     {
-      "description": "Member(s) request name removed as sponsor: Hager, Willis, Brittain, Pope, Holman, Ligon, Wooten, Bailey, Hardee, McGinnis, Bustos, Montgomery, T.Moore, Lawson, Long, Hixon, Schuessler, Forrest",
+      "description": "Member(s) request name removed as sponsor: Hager, Willis, Brittain, Pope, Holman, Ligon, Wooten, Bailey, Hardee, McGinnis, Bustos, Montgomery, T. Moore, Lawson, Long, Hixon, Schuessler, Forrest",
       "date": "2026-01-21",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -240,7 +240,7 @@
       }
     },
     {
-      "description": "Member(s) request name removed as sponsor: J.E.Johnson",
+      "description": "Member(s) request name removed as sponsor: J.E. Johnson",
       "date": "2026-01-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -252,11 +252,11 @@
   ],
   "sponsorships": [
     {
-      "name": "B. Newton",
+      "name": "B.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
@@ -324,11 +324,11 @@
       "organization_id": null
     },
     {
-      "name": "M.M. Smith",
+      "name": "M.M.\u00a0Smith",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M. Smith\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M.\\u00a0Smith\"}",
       "organization_id": null
     },
     {
@@ -380,11 +380,11 @@
       "organization_id": null
     },
     {
-      "name": "B.L. Cox",
+      "name": "B.L.\u00a0Cox",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.L. Cox\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.L.\\u00a0Cox\"}",
       "organization_id": null
     },
     {
@@ -404,11 +404,11 @@
       "organization_id": null
     },
     {
-      "name": "B.J. Cox",
+      "name": "B.J.\u00a0Cox",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.J. Cox\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.J.\\u00a0Cox\"}",
       "organization_id": null
     },
     {
@@ -492,7 +492,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:22Z",
+    "logs_latest_update": "2026-12-07T16:58:29Z",
     "text_extraction_latest_update": "2026-07-22T01:13:10.113768Z"
   }
 }

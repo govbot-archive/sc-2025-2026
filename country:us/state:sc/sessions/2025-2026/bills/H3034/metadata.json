@@ -80,7 +80,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: M.M.Smith, Davis, Holman, B.L.Cox",
+      "description": "Member(s) request name added as sponsor: M.M. Smith, Davis, Holman, Cox",
       "date": "2025-02-05",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -100,7 +100,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Moss, Lawson, Kirby, Ligon, Bailey, Forrest, Gilliam, Willis, Erickson, Schuessler, Vaughan, Bradley, Hager, Whitmire, Robbins, T.Moore, Brewer, Guffey",
+      "description": "Member(s) request name added as sponsor: Moss, Lawson, Kirby, Ligon, Bailey, Forrest, Gilliam, Willis, Erickson, Schuessler, Vaughan, Bradley, Hager, Whitmire, Robbins, T. Moore, Brewer, Guffey",
       "date": "2025-02-12",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -120,7 +120,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: J.L.Johnson",
+      "description": "Member(s) request name added as sponsor: J.L. Johnson",
       "date": "2025-02-19",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -160,7 +160,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: D.Mitchell, Cromer",
+      "description": "Member(s) request name added as sponsor: D. Mitchell, Cromer",
       "date": "2026-02-04",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -212,13 +212,13 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: White",
+      "description": "Member(s) request name added as sponsor: White, W. Newton",
       "date": "2026-03-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:58:21Z"
+        "log_file_created": "2026-12-07T16:58:28Z"
       }
     },
     {
@@ -232,17 +232,7 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: W.Newton",
-      "date": "2026-03-31",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:58:21Z"
-      }
-    },
-    {
-      "description": "Member(s) request name added as sponsor: J.E.Johnson, B.Newton",
+      "description": "Member(s) request name added as sponsor: J.E. Johnson, B. Newton",
       "date": "2026-04-01",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -491,11 +481,11 @@
       "organization_id": null
     },
     {
-      "name": "C. Mitchell",
+      "name": "C.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"C.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {
@@ -531,11 +521,11 @@
       "organization_id": null
     },
     {
-      "name": "M.M. Smith",
+      "name": "M.M.\u00a0Smith",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M. Smith\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M.M.\\u00a0Smith\"}",
       "organization_id": null
     },
     {
@@ -555,11 +545,11 @@
       "organization_id": null
     },
     {
-      "name": "B.L. Cox",
+      "name": "B.L.\u00a0Cox",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.L. Cox\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.L.\\u00a0Cox\"}",
       "organization_id": null
     },
     {
@@ -707,11 +697,11 @@
       "organization_id": null
     },
     {
-      "name": "T. Moore",
+      "name": "T.\u00a0Moore",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"T. Moore\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"T.\\u00a0Moore\"}",
       "organization_id": null
     },
     {
@@ -739,11 +729,11 @@
       "organization_id": null
     },
     {
-      "name": "J.L. Johnson",
+      "name": "J.L.\u00a0Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.L. Johnson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.L.\\u00a0Johnson\"}",
       "organization_id": null
     },
     {
@@ -779,11 +769,11 @@
       "organization_id": null
     },
     {
-      "name": "D. Mitchell",
+      "name": "D.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"D. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"D.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {
@@ -819,27 +809,27 @@
       "organization_id": null
     },
     {
-      "name": "W. Newton",
+      "name": "W.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
-      "name": "J.E. Johnson",
+      "name": "J.E.\u00a0Johnson",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.E. Johnson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"J.E.\\u00a0Johnson\"}",
       "organization_id": null
     },
     {
-      "name": "B. Newton",
+      "name": "B.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"B.\\u00a0Newton\"}",
       "organization_id": null
     }
   ],
@@ -965,7 +955,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:24Z",
+    "logs_latest_update": "2026-12-07T16:58:28Z",
     "text_extraction_latest_update": "2026-07-22T01:52:24.575839Z"
   }
 }

@@ -46,13 +46,13 @@
       }
     },
     {
-      "description": "Member(s) request name added as sponsor: Cromer, Gilreath",
+      "description": "Member(s) request name added as sponsor: Cromer, Gilreath, Morgan, Lastinger, Huff, Burns, Chumley, Kilmartin, Beach, D. Mitchell, McCabe, Pedalino, Vaughan",
       "date": "2026-04-22",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:58:20Z"
+        "log_file_created": "2026-12-07T16:58:30Z"
       }
     },
     {
@@ -62,16 +62,6 @@
       "classification": [
         "committee-passage-favorable"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:58:20Z"
-      }
-    },
-    {
-      "description": "Member(s) request name added as sponsor: Morgan, Lastinger, Huff, Burns, Chumley, Kilmartin, Beach, D.Mitchell, McCabe, Pedalino, Vaughan",
-      "date": "2026-04-22",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-21T18:58:20Z"
@@ -356,11 +346,11 @@
       "organization_id": null
     },
     {
-      "name": "G.M. Smith",
+      "name": "G.M.\u00a0Smith",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"G.M. Smith\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"G.M.\\u00a0Smith\"}",
       "organization_id": null
     },
     {
@@ -372,11 +362,11 @@
       "organization_id": null
     },
     {
-      "name": "W. Newton",
+      "name": "W.\u00a0Newton",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W. Newton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"W.\\u00a0Newton\"}",
       "organization_id": null
     },
     {
@@ -492,11 +482,11 @@
       "organization_id": null
     },
     {
-      "name": "D. Mitchell",
+      "name": "D.\u00a0Mitchell",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"D. Mitchell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"D.\\u00a0Mitchell\"}",
       "organization_id": null
     },
     {
@@ -670,7 +660,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:20Z",
+    "logs_latest_update": "2026-12-07T16:58:30Z",
     "text_extraction_latest_update": "2026-07-21T22:09:21.915798Z"
   }
 }
