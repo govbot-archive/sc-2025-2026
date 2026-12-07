@@ -89,6 +89,7 @@
     "division_id": "ocd-division/country:us/state:sc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-07T16:58:30Z"
+    "logs_latest_update": "2026-12-07T16:58:30Z",
+    "text_extraction_latest_update": "2026-12-07T16:59:27.830645Z"
   }
 }
