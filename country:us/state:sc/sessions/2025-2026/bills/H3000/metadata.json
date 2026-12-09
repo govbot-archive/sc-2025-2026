@@ -4,7 +4,7 @@
   "title": "House Seat Assignments",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
-    "concurrent resolution"
+    "resolution"
   ],
   "subject": [],
   "abstracts": [
